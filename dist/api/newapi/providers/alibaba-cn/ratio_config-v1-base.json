@@ -1,6 +1,7 @@
 {
   "data": {
     "billing_expr": {
+      "antdigital/Ling-3.1-flash": "tier(\"standard\", p * 0.299808 + cr * 0.059962 + c * 0.899425)",
       "qwen-deep-research": "tier(\"standard\", p * 7.742 + c * 23.367)",
       "qwen-doc-turbo": "tier(\"standard\", p * 0.087 + c * 0.144)",
       "qwen-flash": "len <= 128000 ? tier(\"0_128k\", p * 0.022 + cr * 0.0044 + cc * 0.0275 + c * 0.216) : len <= 256000 ? tier(\"128k_256k\", p * 0.087 + cr * 0.0174 + cc * 0.10875 + c * 0.861) : tier(\"256k_plus\", p * 0.173 + cr * 0.0346 + cc * 0.21625 + c * 1.721)",
@@ -39,6 +40,7 @@
       "tongyi-intent-detect-v3": "tier(\"standard\", p * 0.058 + c * 0.144)"
     },
     "billing_mode": {
+      "antdigital/Ling-3.1-flash": "tiered_expr",
       "qwen-deep-research": "tiered_expr",
       "qwen-doc-turbo": "tiered_expr",
       "qwen-flash": "tiered_expr",
