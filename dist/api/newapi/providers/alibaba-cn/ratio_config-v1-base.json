@@ -1,12 +1,12 @@
 {
   "data": {
     "billing_expr": {
-      "antdigital/Ling-3.1-flash": "tier(\"standard\", p * 0.299808 + cr * 0.059962 + c * 0.899425)",
+      "ZHIPU/GLM-5.3-Flash": "tier(\"standard\", p * 0.11985 + cr * 0.034457 + c * 0.419476)",
+      "antdigital/Ling-3.1-flash": "tier(\"standard\", p * 0.075031 + cr * 0.015006 + c * 0.225093)",
       "qwen-deep-research": "tier(\"standard\", p * 7.742 + c * 23.367)",
       "qwen-doc-turbo": "tier(\"standard\", p * 0.087 + c * 0.144)",
       "qwen-flash": "len <= 128000 ? tier(\"0_128k\", p * 0.022 + cr * 0.0044 + cc * 0.0275 + c * 0.216) : len <= 256000 ? tier(\"128k_256k\", p * 0.087 + cr * 0.0174 + cc * 0.10875 + c * 0.861) : tier(\"256k_plus\", p * 0.173 + cr * 0.0346 + cc * 0.21625 + c * 1.721)",
       "qwen-long": "tier(\"standard\", p * 0.072 + c * 0.287)",
-      "qwen-math-turbo": "tier(\"standard\", p * 0.287 + c * 0.861)",
       "qwen-max": "tier(\"standard\", p * 0.345 + c * 1.377)",
       "qwen-mt-plus": "tier(\"standard\", p * 0.259 + c * 0.775)",
       "qwen-plus": "param(\"enable_thinking\") == true ? (len <= 128000 ? tier(\"thinking_0_128k\", p * 0.115 + cr * 0.023 + cc * 0.144 + c * 1.147) : len <= 256000 ? tier(\"thinking_128k_256k\", p * 0.345 + cr * 0.069 + cc * 0.43125 + c * 3.441) : tier(\"thinking_256k_plus\", p * 0.689 + cr * 0.1378 + cc * 0.86125 + c * 9.175)) : (len <= 128000 ? tier(\"0_128k\", p * 0.115 + cr * 0.023 + cc * 0.144 + c * 0.287) : len <= 256000 ? tier(\"128k_256k\", p * 0.345 + cr * 0.069 + cc * 0.43125 + c * 2.868) : tier(\"256k_plus\", p * 0.689 + cr * 0.1378 + cc * 0.86125 + c * 6.881))",
@@ -14,7 +14,6 @@
       "qwen-vl-ocr": "tier(\"standard\", p * 0.043 + c * 0.072)",
       "qwen3-coder-flash": "len <= 32000 ? tier(\"0_32k\", p * 0.144 + cr * 0.0288 + cc * 0.18 + c * 0.574) : len <= 128000 ? tier(\"32k_128k\", p * 0.216 + cr * 0.0432 + cc * 0.27 + c * 0.861) : len <= 256000 ? tier(\"128k_256k\", p * 0.359 + cr * 0.0718 + cc * 0.44875 + c * 1.434) : tier(\"256k_plus\", p * 0.717 + cr * 0.1434 + cc * 0.89625 + c * 3.584)",
       "qwen3-omni-flash": "tier(\"standard\", p * 0.258 + ai * 2.265 + c * 0.989 + ao * 8.974)",
-      "qwen3-vl-30b-a3b": "param(\"enable_thinking\") == true ? tier(\"thinking\", p * 0.108 + c * 1.076) : tier(\"standard\", p * 0.108 + c * 0.431)",
       "qwen3-vl-plus": "len <= 32000 ? tier(\"0_32k\", p * 0.143353 + cr * 0.028671 + cc * 0.179191 + c * 1.433525) : len <= 128000 ? tier(\"32k_128k\", p * 0.215 + cr * 0.043 + cc * 0.26875 + c * 2.15) : tier(\"128k_plus\", p * 0.43 + cr * 0.086 + cc * 0.5375 + c * 4.301)",
       "qwen3.5-122b-a10b": "len <= 128000 ? tier(\"0_128k\", p * 0.119773 + c * 0.958184) : tier(\"128k_plus\", p * 0.299433 + c * 2.395461)",
       "qwen3.5-27b": "len <= 128000 ? tier(\"0_128k\", p * 0.08983 + c * 0.718638) : tier(\"128k_plus\", p * 0.269489 + c * 2.155915)",
@@ -28,7 +27,7 @@
       "qwen3.6-plus": "len <= 256000 ? tier(\"0_256k\", p * 0.276 + cr * 0.0276 + cc * 0.345 + c * 1.651) : tier(\"256k_plus\", p * 1.101 + cr * 0.1101 + cc * 1.37625 + c * 6.602)",
       "qwen3.7-flash": "len <= 32000 ? tier(\"0_32k\", p * 0.02962 + cr * 0.005924 + cc * 0.03703 + c * 0.1185) : len <= 256000 ? tier(\"32k_256k\", p * 0.08887 + cr * 0.017774 + cc * 0.11109 + c * 0.35549) : tier(\"256k_plus\", p * 0.17774 + cr * 0.035548 + cc * 0.22218 + c * 0.71098)",
       "qwen3.7-max": "tier(\"standard\", p * 1.65 + cr * 0.33 + cc * 2.0625 + c * 4.951)",
-      "qwen3.7-plus": "len <= 256000 ? tier(\"0_256k\", p * 0.276 + cr * 0.0552 + cc * 0.345 + c * 1.101) : tier(\"256k_plus\", p * 0.826 + cr * 0.1652 + cc * 1.0325 + c * 3.301)",
+      "qwen3.7-plus": "len <= 256000 ? tier(\"0_256k\", p * 0.2208 + cr * 0.04416 + cc * 0.276 + c * 0.8808) : tier(\"256k_plus\", p * 0.6608 + cr * 0.13216 + cc * 0.826 + c * 2.6408)",
       "qwen3.8-flash": "tier(\"standard\", p * 0.11875 + cr * 0.014844 + cc * 0.185547 + c * 0.40073)",
       "qwen3.8-max": "tier(\"standard\", p * 1.77744 + cr * 0.22218 + cc * 2.22179 + c * 5.33231)",
       "qwen3.8-omni-flash": "tier(\"standard\", p * 0.113 + cr * 0.014 + c * 0.382)",
@@ -37,15 +36,17 @@
       "siliconflow/deepseek-v3-0324": "tier(\"standard\", p * 0.25 + c * 1)",
       "siliconflow/deepseek-v3.1-terminus": "tier(\"standard\", p * 0.27 + c * 1)",
       "siliconflow/deepseek-v3.2": "tier(\"standard\", p * 0.27 + c * 0.42)",
-      "tongyi-intent-detect-v3": "tier(\"standard\", p * 0.058 + c * 0.144)"
+      "stepfun/step-3.7-flash": "tier(\"standard\", p * 0.202247 + cr * 0.040449 + c * 1.213485)",
+      "tongyi-intent-detect-v3": "tier(\"standard\", p * 0.058 + c * 0.144)",
+      "xiaomi/mimo-v2.6-pro-ultraspeed": "tier(\"standard\", p * 4.494387 + cr * 0.037453 + c * 8.988775)"
     },
     "billing_mode": {
+      "ZHIPU/GLM-5.3-Flash": "tiered_expr",
       "antdigital/Ling-3.1-flash": "tiered_expr",
       "qwen-deep-research": "tiered_expr",
       "qwen-doc-turbo": "tiered_expr",
       "qwen-flash": "tiered_expr",
       "qwen-long": "tiered_expr",
-      "qwen-math-turbo": "tiered_expr",
       "qwen-max": "tiered_expr",
       "qwen-mt-plus": "tiered_expr",
       "qwen-plus": "tiered_expr",
@@ -53,7 +54,6 @@
       "qwen-vl-ocr": "tiered_expr",
       "qwen3-coder-flash": "tiered_expr",
       "qwen3-omni-flash": "tiered_expr",
-      "qwen3-vl-30b-a3b": "tiered_expr",
       "qwen3-vl-plus": "tiered_expr",
       "qwen3.5-122b-a10b": "tiered_expr",
       "qwen3.5-27b": "tiered_expr",
@@ -76,7 +76,9 @@
       "siliconflow/deepseek-v3-0324": "tiered_expr",
       "siliconflow/deepseek-v3.1-terminus": "tiered_expr",
       "siliconflow/deepseek-v3.2": "tiered_expr",
-      "tongyi-intent-detect-v3": "tiered_expr"
+      "stepfun/step-3.7-flash": "tiered_expr",
+      "tongyi-intent-detect-v3": "tiered_expr",
+      "xiaomi/mimo-v2.6-pro-ultraspeed": "tiered_expr"
     }
   },
   "message": "",

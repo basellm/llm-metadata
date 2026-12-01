@@ -16,6 +16,98 @@
     "id": "alibaba",
     "lobeIcon": "Qwen.Color",
     "models": {
+      "ZHIPU/GLM-5.2": {
+        "attachment": false,
+        "canonical_model_id": "zhipuai/glm-5.2",
+        "cost": {
+          "cache_read": 0.26,
+          "input": 1.4,
+          "output": 4.4
+        },
+        "description": "長期コーディングエージェントと 100 万トークンコンテキスト作業向けのオープン GLM フラッグシップモデル",
+        "family": "glm",
+        "id": "ZHIPU/GLM-5.2",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-06-13",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.2",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          },
+          {
+            "type": "effort",
+            "values": [
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-06-13",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "ZHIPU/GLM-5.3": {
+        "attachment": false,
+        "canonical_model_id": "zhipuai/glm-5.3",
+        "cost": {
+          "cache_read": 0.26,
+          "input": 1.4,
+          "output": 4.4
+        },
+        "description": "長期コーディング、エージェント、複雑なプロジェクト遂行向けの GLM フラッグシップモデル",
+        "family": "glm",
+        "id": "ZHIPU/GLM-5.3",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-08-14",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.3",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-08-14",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "mindlab/macaron-v1-tall": {
         "attachment": false,
         "canonical_model_id": "mindlab/macaron-v1-tall",
@@ -266,6 +358,36 @@
         "temperature": true,
         "tool_call": true
       },
+      "qwen-flash-character": {
+        "attachment": false,
+        "cost": {
+          "cache_read": 0.01,
+          "input": 0.05,
+          "output": 0.4
+        },
+        "description": "多言語のキャラクターチャット向け、高速・低コストのQwenロールプレイングモデル",
+        "family": "qwen-flash",
+        "id": "qwen-flash-character",
+        "last_updated": "2026-01-13",
+        "limit": {
+          "context": 32768,
+          "output": 32768
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen Flash Character",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-01-13",
+        "temperature": true,
+        "tool_call": false
+      },
       "qwen-max": {
         "attachment": false,
         "cost": {
@@ -297,6 +419,62 @@
         "structured_output": true,
         "temperature": true,
         "tool_call": true
+      },
+      "qwen-mt-flash": {
+        "attachment": false,
+        "cost": {
+          "input": 0.16,
+          "output": 0.49
+        },
+        "description": "用語とフォーマットを制御できる、92言語対応の高速・低コスト翻訳モデル",
+        "id": "qwen-mt-flash",
+        "last_updated": "2025-11-11",
+        "limit": {
+          "context": 16384,
+          "output": 8192
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen-MT Flash",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2025-11-11",
+        "temperature": true,
+        "tool_call": false
+      },
+      "qwen-mt-lite": {
+        "attachment": false,
+        "cost": {
+          "input": 0.12,
+          "output": 0.36
+        },
+        "description": "リアルタイムかつ低コストの用途向け、32言語対応の軽量翻訳モデル",
+        "id": "qwen-mt-lite",
+        "last_updated": "2025-11-19",
+        "limit": {
+          "context": 16384,
+          "output": 8192
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen-MT Lite",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2025-11-19",
+        "temperature": true,
+        "tool_call": false
       },
       "qwen-mt-plus": {
         "attachment": false,
@@ -389,6 +567,37 @@
         "structured_output": true,
         "temperature": true,
         "tool_call": true
+      },
+      "qwen-plus-character": {
+        "attachment": false,
+        "cost": {
+          "cache_read": 0.1,
+          "input": 0.5,
+          "output": 1.4
+        },
+        "description": "一貫したペルソナと共感的な対話によるキャラクターチャット向けQwenロールプレイングモデル",
+        "family": "qwen-plus",
+        "id": "qwen-plus-character",
+        "last_updated": "2026-01-30",
+        "limit": {
+          "context": 131072,
+          "output": 32768
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen Plus Character",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-01-30",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": false
       },
       "qwen-plus-character-ja": {
         "attachment": false,
@@ -1572,13 +1781,61 @@
     "id": "alibaba-cn",
     "lobeIcon": "Qwen.Color",
     "models": {
+      "ZHIPU/GLM-5.3-Flash": {
+        "attachment": true,
+        "canonical_model_id": "zhipuai/glm-5.3-flash",
+        "cost": {
+          "cache_read": 0.034457,
+          "input": 0.11985,
+          "output": 0.419476
+        },
+        "description": "効率的なコーディングと長期エージェントタスク向けのネイティブマルチモーダル GLM モデル",
+        "family": "glm-flash",
+        "id": "ZHIPU/GLM-5.3-Flash",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-08-26",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.3-Flash",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-08-26",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "antdigital/Ling-3.1-flash": {
         "attachment": false,
         "canonical_model_id": "inclusionai/ling-3.1-flash",
         "cost": {
-          "cache_read": 0.059962,
-          "input": 0.299808,
-          "output": 0.899425
+          "cache_read": 0.015006,
+          "input": 0.075031,
+          "output": 0.225093
         },
         "description": "低遅延の支援、抽出、定型業務の自動化向けの効率的なモデル",
         "family": "ling-flash",
@@ -1673,6 +1930,7 @@
       },
       "qwen-flash": {
         "attachment": false,
+        "canonical_model_id": "alibaba/qwen-flash",
         "cost": {
           "cache_read": 0.0044,
           "cache_write": 0.0275,
@@ -1766,39 +2024,9 @@
         "temperature": true,
         "tool_call": false
       },
-      "qwen-math-turbo": {
-        "attachment": false,
-        "cost": {
-          "input": 0.287,
-          "output": 0.861
-        },
-        "description": "高速なチャット、抽出、大量ワークロード向けの効率的な Qwen モデル",
-        "family": "qwen-math-turbo",
-        "id": "qwen-math-turbo",
-        "knowledge": "2024-04",
-        "last_updated": "2024-09-19",
-        "limit": {
-          "context": 4096,
-          "output": 3072
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Qwen Math Turbo",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2024-09-19",
-        "status": "deprecated",
-        "temperature": true,
-        "tool_call": true
-      },
       "qwen-max": {
         "attachment": false,
+        "canonical_model_id": "alibaba/qwen-max",
         "cost": {
           "input": 0.345,
           "output": 1.377
@@ -1809,7 +2037,7 @@
         "knowledge": "2024-04",
         "last_updated": "2025-01-25",
         "limit": {
-          "context": 131072,
+          "context": 32768,
           "output": 8192
         },
         "modalities": {
@@ -1830,15 +2058,15 @@
       },
       "qwen-mt-plus": {
         "attachment": false,
+        "canonical_model_id": "alibaba/qwen-mt-plus",
         "cost": {
           "input": 0.259,
           "output": 0.775
         },
-        "description": "多言語変換、ローカライズ、言語横断ワークフロー向けの翻訳モデル",
+        "description": "用語制御と92言語対応を備えた、Qwenのフラッグシップ翻訳モデル",
         "family": "qwen-mt-plus",
         "id": "qwen-mt-plus",
-        "knowledge": "2024-04",
-        "last_updated": "2025-01",
+        "last_updated": "2025-07-24",
         "limit": {
           "context": 16384,
           "output": 8192
@@ -1851,15 +2079,16 @@
             "text"
           ]
         },
-        "name": "Qwen-MT Plus",
+        "name": "Qwen MT Plus",
         "open_weights": false,
         "reasoning": false,
-        "release_date": "2025-01",
+        "release_date": "2025-07-24",
         "temperature": true,
         "tool_call": false
       },
       "qwen-plus": {
         "attachment": false,
+        "canonical_model_id": "alibaba/qwen-plus",
         "cost": {
           "cache_read": 0.023,
           "cache_write": 0.144,
@@ -2015,6 +2244,7 @@
       },
       "qwen3-coder-flash": {
         "attachment": false,
+        "canonical_model_id": "alibaba/qwen3-coder-flash",
         "cost": {
           "cache_read": 0.0288,
           "cache_write": 0.18,
@@ -2119,42 +2349,9 @@
         "temperature": true,
         "tool_call": true
       },
-      "qwen3-vl-30b-a3b": {
-        "attachment": true,
-        "cost": {
-          "input": 0.108,
-          "output": 0.431,
-          "reasoning": 1.076
-        },
-        "description": "視覚推論、文書理解、エージェントタスク向けの Qwen 視覚言語モデル",
-        "family": "qwen-vl",
-        "id": "qwen3-vl-30b-a3b",
-        "knowledge": "2025-04",
-        "last_updated": "2025-04",
-        "limit": {
-          "context": 131072,
-          "output": 32768
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Qwen3-VL 30B-A3B",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [],
-        "release_date": "2025-04",
-        "status": "deprecated",
-        "temperature": true,
-        "tool_call": true
-      },
       "qwen3-vl-plus": {
         "attachment": true,
+        "canonical_model_id": "alibaba/qwen3-vl-plus",
         "cost": {
           "cache_read": 0.028671,
           "cache_write": 0.179191,
@@ -2377,6 +2574,7 @@
       },
       "qwen3.5-397b-a17b": {
         "attachment": true,
+        "canonical_model_id": "alibaba/qwen3.5-397b-a17b",
         "cost": {
           "input": 0.172,
           "output": 1.032,
@@ -2393,11 +2591,11 @@
             }
           ]
         },
-        "description": "視覚推論、文書理解、エージェントタスク向けの Qwen 視覚言語モデル",
+        "description": "ビジュアルエージェントと長期の技術タスク向けの大規模オープン Qwen マルチモーダル MoE モデル",
         "family": "qwen",
         "id": "qwen3.5-397b-a17b",
         "knowledge": "2025-04",
-        "last_updated": "2026-02-16",
+        "last_updated": "2026-02-15",
         "limit": {
           "context": 262144,
           "output": 65536
@@ -2424,7 +2622,7 @@
             "type": "budget_tokens"
           }
         ],
-        "release_date": "2026-02-16",
+        "release_date": "2026-02-15",
         "status": "deprecated",
         "structured_output": true,
         "temperature": true,
@@ -2432,6 +2630,7 @@
       },
       "qwen3.5-flash": {
         "attachment": true,
+        "canonical_model_id": "alibaba/qwen3.5-flash",
         "cost": {
           "input": 0.029,
           "output": 0.287,
@@ -2498,6 +2697,7 @@
       },
       "qwen3.5-plus": {
         "attachment": true,
+        "canonical_model_id": "alibaba/qwen3.5-plus",
         "cost": {
           "input": 0.115,
           "output": 0.688,
@@ -2710,6 +2910,7 @@
       },
       "qwen3.6-plus": {
         "attachment": true,
+        "canonical_model_id": "alibaba/qwen3.6-plus",
         "cost": {
           "cache_read": 0.0276,
           "cache_write": 0.345,
@@ -2734,7 +2935,7 @@
             }
           ]
         },
-        "description": "視覚推論、文書理解、エージェントタスク向けの Qwen 視覚言語モデル",
+        "description": "100 万トークン規模のエージェントおよび文書タスク向けの旧世代 Qwen マルチモーダル主力モデル",
         "family": "qwen-plus",
         "id": "qwen3.6-plus",
         "knowledge": "2025-04",
@@ -2883,22 +3084,22 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.7-plus",
         "cost": {
-          "cache_read": 0.0552,
-          "cache_write": 0.345,
+          "cache_read": 0.04416,
+          "cache_write": 0.276,
           "context_over_200k": {
-            "cache_read": 0.1652,
-            "cache_write": 1.0325,
-            "input": 0.826,
-            "output": 3.301
+            "cache_read": 0.13216,
+            "cache_write": 0.826,
+            "input": 0.6608,
+            "output": 2.6408
           },
-          "input": 0.276,
-          "output": 1.101,
+          "input": 0.2208,
+          "output": 0.8808,
           "tiers": [
             {
-              "cache_read": 0.1652,
-              "cache_write": 1.0325,
-              "input": 0.826,
-              "output": 3.301,
+              "cache_read": 0.13216,
+              "cache_write": 0.826,
+              "input": 0.6608,
+              "output": 2.6408,
               "tier": {
                 "size": 256000,
                 "type": "context"
@@ -3160,11 +3361,12 @@
       },
       "siliconflow/deepseek-r1-0528": {
         "attachment": false,
+        "canonical_model_id": "deepseek/deepseek-r1-0528",
         "cost": {
           "input": 0.5,
           "output": 2.18
         },
-        "description": "多段階分析、数学、コーディング、ツール利用向けの DeepSeek 推論モデル",
+        "description": "数学、コーディング、推論を改善した、2025年5月のDeepSeek R1アップデート",
         "family": "deepseek-r",
         "id": "siliconflow/deepseek-r1-0528",
         "last_updated": "2025-11-25",
@@ -3181,7 +3383,7 @@
           ]
         },
         "name": "siliconflow/deepseek-r1-0528",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [],
         "release_date": "2025-05-28",
@@ -3191,11 +3393,12 @@
       },
       "siliconflow/deepseek-v3-0324": {
         "attachment": false,
+        "canonical_model_id": "deepseek/deepseek-v3-0324",
         "cost": {
           "input": 0.25,
           "output": 1
         },
-        "description": "指示追従、コーディング、分析向けの DeepSeek チャットモデル",
+        "description": "推論とコーディングを改善した、2025年3月のDeepSeek-V3チェックポイント",
         "family": "deepseek",
         "id": "siliconflow/deepseek-v3-0324",
         "last_updated": "2025-11-25",
@@ -3212,9 +3415,9 @@
           ]
         },
         "name": "siliconflow/deepseek-v3-0324",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": false,
-        "release_date": "2024-12-26",
+        "release_date": "2025-03-24",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -3256,14 +3459,16 @@
       },
       "siliconflow/deepseek-v3.2": {
         "attachment": false,
+        "canonical_model_id": "deepseek/deepseek-v3.2",
         "cost": {
           "input": 0.27,
           "output": 0.42
         },
-        "description": "指示追従、コーディング、分析向けの DeepSeek チャットモデル",
+        "description": "思考モードと非思考モード、スパースアテンション、ツール使用に対応するハイブリッド推論DeepSeekモデル",
         "family": "deepseek",
         "id": "siliconflow/deepseek-v3.2",
-        "last_updated": "2025-12-03",
+        "knowledge": "2024-07",
+        "last_updated": "2025-12-01",
         "limit": {
           "context": 163840,
           "output": 65536
@@ -3277,15 +3482,63 @@
           ]
         },
         "name": "siliconflow/deepseek-v3.2",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
           {
             "type": "toggle"
           }
         ],
-        "release_date": "2025-12-03",
+        "release_date": "2025-12-01",
         "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "stepfun/step-3.7-flash": {
+        "attachment": true,
+        "canonical_model_id": "stepfun/step-3.7-flash",
+        "cost": {
+          "cache_read": 0.040449,
+          "input": 0.202247,
+          "output": 1.213485
+        },
+        "description": "より高速なエージェント、コーディング、マルチモーダルプロンプト向けの StepFun 新世代 Flash モデル",
+        "family": "step-flash",
+        "id": "stepfun/step-3.7-flash",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "knowledge": "2026-03-01",
+        "last_updated": "2026-05-29",
+        "limit": {
+          "context": 262144,
+          "input": 262144,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Step 3.7 Flash",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        ],
+        "release_date": "2026-05-29",
         "temperature": true,
         "tool_call": true
       },
@@ -3318,6 +3571,48 @@
         "release_date": "2024-01",
         "temperature": true,
         "tool_call": false
+      },
+      "xiaomi/mimo-v2.6-pro-ultraspeed": {
+        "attachment": true,
+        "canonical_model_id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+        "cost": {
+          "cache_read": 0.037453,
+          "input": 4.494387,
+          "output": 8.988775
+        },
+        "description": "強力なマルチモーダル推論とエージェント実行向けの MiMo Pro モデル",
+        "family": "mimo-pro",
+        "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-09-22",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "MiMo-V2.6-Pro-UltraSpeed",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
+        "release_date": "2026-09-22",
+        "temperature": false,
+        "tool_call": true
       }
     },
     "name": "Alibaba (China)",
@@ -3724,7 +4019,7 @@
         "type": "video"
       },
       "qwen-image-2.0": {
-        "attachment": false,
+        "attachment": true,
         "cost": {
           "input": 0,
           "output": 0
@@ -3739,7 +4034,8 @@
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "image"
@@ -3757,7 +4053,7 @@
         "type": "image"
       },
       "qwen-image-2.0-pro": {
-        "attachment": false,
+        "attachment": true,
         "cost": {
           "input": 0,
           "output": 0
@@ -3772,7 +4068,8 @@
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "image"
@@ -4143,7 +4440,7 @@
         "tool_call": true
       },
       "wan2.7-image": {
-        "attachment": false,
+        "attachment": true,
         "cost": {
           "input": 0,
           "output": 0
@@ -4157,7 +4454,8 @@
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "image"
@@ -4175,7 +4473,7 @@
         "type": "image"
       },
       "wan2.7-image-pro": {
-        "attachment": false,
+        "attachment": true,
         "cost": {
           "input": 0,
           "output": 0
@@ -4189,7 +4487,8 @@
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "image"
@@ -4331,7 +4630,7 @@
         "type": "video"
       },
       "qwen-image-2.0": {
-        "attachment": false,
+        "attachment": true,
         "cost": {
           "input": 0,
           "output": 0
@@ -4346,7 +4645,8 @@
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "image"
@@ -4364,7 +4664,7 @@
         "type": "image"
       },
       "qwen-image-2.0-pro": {
-        "attachment": false,
+        "attachment": true,
         "cost": {
           "input": 0,
           "output": 0
@@ -4379,7 +4679,8 @@
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "image"
@@ -4750,7 +5051,7 @@
         "tool_call": true
       },
       "wan2.7-image": {
-        "attachment": false,
+        "attachment": true,
         "cost": {
           "input": 0,
           "output": 0
@@ -4764,7 +5065,8 @@
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "image"
@@ -4782,7 +5084,7 @@
         "type": "image"
       },
       "wan2.7-image-pro": {
-        "attachment": false,
+        "attachment": true,
         "cost": {
           "input": 0,
           "output": 0
@@ -4796,7 +5098,8 @@
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "image"
@@ -5361,26 +5664,6 @@
           "output": 25
         },
         "description": "最難関の推論、コーディング、長期エージェント向けの最上位 Claude Opus ティア",
-        "experimental": {
-          "modes": {
-            "fast": {
-              "cost": {
-                "cache_read": 1,
-                "cache_write": 12.5,
-                "input": 10,
-                "output": 50
-              },
-              "provider": {
-                "body": {
-                  "speed": "fast"
-                },
-                "headers": {
-                  "anthropic-beta": "fast-mode-2026-02-01"
-                }
-              }
-            }
-          }
-        },
         "family": "claude-opus",
         "id": "claude-opus-4-8",
         "knowledge": "2026-01",
@@ -5556,97 +5839,6 @@
         "release_date": "2026-09-22",
         "structured_output": true,
         "temperature": false,
-        "tool_call": true
-      },
-      "claude-sonnet-4-5": {
-        "attachment": true,
-        "canonical_model_id": "anthropic/claude-sonnet-4-5",
-        "cost": {
-          "cache_read": 0.3,
-          "cache_write": 3.75,
-          "input": 3,
-          "output": 15
-        },
-        "description": "コーディング、分析、エージェントワークフロー、コスト管理のバランスに優れた Claude モデル",
-        "family": "claude-sonnet",
-        "id": "claude-sonnet-4-5",
-        "knowledge": "2025-01-31",
-        "last_updated": "2025-09-29",
-        "limit": {
-          "context": 200000,
-          "output": 64000
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Claude Sonnet 4.5 (latest)",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          },
-          {
-            "min": 1024,
-            "type": "budget_tokens"
-          }
-        ],
-        "release_date": "2025-09-29",
-        "status": "deprecated",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "claude-sonnet-4-5-20250929": {
-        "attachment": true,
-        "cost": {
-          "cache_read": 0.3,
-          "cache_write": 3.75,
-          "input": 3,
-          "output": 15
-        },
-        "description": "コーディング、分析、エージェントワークフロー、コスト管理のバランスに優れた Claude モデル",
-        "family": "claude-sonnet",
-        "id": "claude-sonnet-4-5-20250929",
-        "knowledge": "2025-01-31",
-        "last_updated": "2025-09-29",
-        "limit": {
-          "context": 200000,
-          "output": 64000
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Claude Sonnet 4.5",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          },
-          {
-            "min": 1024,
-            "type": "budget_tokens"
-          }
-        ],
-        "release_date": "2025-09-29",
-        "status": "deprecated",
-        "structured_output": true,
-        "temperature": true,
         "tool_call": true
       },
       "claude-sonnet-4-6": {
@@ -9987,7 +10179,7 @@
       "priority": 10
     },
     "currency": "CNY",
-    "doc": "https://platform.minimaxi.com/docs/guides/quickstart",
+    "doc": "https://platform.minimax.cn/docs/guides/quickstart-preparation",
     "env": [
       "MINIMAX_API_KEY"
     ],
@@ -11311,6 +11503,7 @@
         "open_weights": false,
         "reasoning": false,
         "release_date": "2025-07-30",
+        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -11344,6 +11537,7 @@
         "open_weights": true,
         "reasoning": false,
         "release_date": "2024-05-29",
+        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -11390,49 +11584,6 @@
         ],
         "release_date": "2026-10-17",
         "status": "beta",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "glm-5-2": {
-        "attachment": false,
-        "canonical_model_id": "zhipuai/glm-5.2",
-        "cost": {
-          "cache_read": 0.14,
-          "input": 1.4,
-          "output": 4.4
-        },
-        "description": "長期コーディングエージェントと 100 万トークンコンテキスト作業向けのオープン GLM フラッグシップモデル",
-        "family": "glm",
-        "id": "glm-5-2",
-        "last_updated": "2026-06-13",
-        "limit": {
-          "context": 1048576,
-          "output": 131072
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GLM-5.2",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "none",
-              "high",
-              "max"
-            ]
-          }
-        ],
-        "release_date": "2026-06-13",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -12131,49 +12282,6 @@
         "temperature": true,
         "tool_call": true
       },
-      "zai-glm-5-2": {
-        "attachment": false,
-        "canonical_model_id": "zhipuai/glm-5.2",
-        "cost": {
-          "cache_read": 0.14,
-          "input": 1.4,
-          "output": 4.4
-        },
-        "description": "長期コーディングエージェントと 100 万トークンコンテキスト作業向けのオープン GLM フラッグシップモデル",
-        "family": "glm",
-        "id": "zai-glm-5-2",
-        "last_updated": "2026-06-13",
-        "limit": {
-          "context": 1048576,
-          "output": 131072
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GLM-5.2",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "none",
-              "high",
-              "max"
-            ]
-          }
-        ],
-        "release_date": "2026-06-13",
-        "status": "deprecated",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
       "zai-glm-5-3": {
         "attachment": false,
         "canonical_model_id": "zhipuai/glm-5.3",
@@ -12270,7 +12378,7 @@
       "cacheWrite1h": 2,
       "priority": 20
     },
-    "doc": "https://platform.moonshot.ai/docs/api/chat",
+    "doc": "https://platform.kimi.ai/docs/api/chat",
     "env": [
       "MOONSHOT_API_KEY"
     ],
@@ -12557,7 +12665,7 @@
       "priority": 10
     },
     "currency": "CNY",
-    "doc": "https://platform.moonshot.cn/docs/api/chat",
+    "doc": "https://platform.kimi.com/docs/api/chat",
     "env": [
       "MOONSHOT_API_KEY"
     ],
@@ -12843,7 +12951,7 @@
   },
   "morph": {
     "api": "https://api.morphllm.com/v1",
-    "doc": "https://docs.morphllm.com/api-reference/introduction",
+    "doc": "https://docs.morphllm.com/introduction",
     "env": [
       "MORPH_API_KEY"
     ],
@@ -16290,6 +16398,7 @@
           }
         ],
         "release_date": "2026-08-07",
+        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -16339,6 +16448,7 @@
           }
         ],
         "release_date": "2026-08-07",
+        "status": "deprecated",
         "structured_output": true,
         "temperature": false,
         "tool_call": true
@@ -17222,6 +17332,7 @@
           }
         ],
         "release_date": "2026-10-17",
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -17269,6 +17380,7 @@
           }
         ],
         "release_date": "2026-10-17",
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -17316,6 +17428,7 @@
           }
         ],
         "release_date": "2026-04-02",
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -17360,6 +17473,7 @@
           }
         ],
         "release_date": "2026-08-14",
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -17405,6 +17519,7 @@
           }
         ],
         "release_date": "2026-08-26",
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -17452,6 +17567,7 @@
           }
         ],
         "release_date": "2026-02-18",
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -17483,6 +17599,7 @@
         "open_weights": true,
         "reasoning": false,
         "release_date": "2026-02-18",
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       }
@@ -17734,6 +17851,56 @@
           }
         ],
         "release_date": "2026-05-29",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "step-5": {
+        "attachment": true,
+        "canonical_model_id": "stepfun/step-5",
+        "cost": {
+          "cache_read": 0.10504,
+          "input": 1.05043,
+          "output": 3.00124
+        },
+        "description": "エージェント業務、コーディング、専門タスク向けのStepFunのフラッグシップモデル。テキスト、画像、動画のネイティブ入力と1M-tokenコンテキストウィンドウに対応",
+        "family": "step",
+        "id": "step-5",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-11-30",
+        "limit": {
+          "context": 1000000,
+          "input": 1000000,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Step 5",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-30",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -18096,6 +18263,56 @@
         "temperature": true,
         "tool_call": true
       },
+      "step-5": {
+        "attachment": true,
+        "canonical_model_id": "stepfun/step-5",
+        "cost": {
+          "cache_read": 0.1,
+          "input": 1,
+          "output": 2.7
+        },
+        "description": "エージェント業務、コーディング、専門タスク向けのStepFunのフラッグシップモデル。テキスト、画像、動画のネイティブ入力と1M-tokenコンテキストウィンドウに対応",
+        "family": "step",
+        "id": "step-5",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-11-30",
+        "limit": {
+          "context": 1000000,
+          "input": 1000000,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Step 5",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-30",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "step-5-preview": {
         "attachment": true,
         "canonical_model_id": "stepfun/step-5-preview",
@@ -18374,6 +18591,51 @@
         "temperature": true,
         "tool_call": true
       },
+      "step-5": {
+        "attachment": true,
+        "canonical_model_id": "stepfun/step-5",
+        "description": "エージェント業務、コーディング、専門タスク向けのStepFunのフラッグシップモデル。テキスト、画像、動画のネイティブ入力と1M-tokenコンテキストウィンドウに対応",
+        "family": "step",
+        "id": "step-5",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-11-30",
+        "limit": {
+          "context": 1000000,
+          "input": 1000000,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Step 5",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-30",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "step-5-preview": {
         "attachment": true,
         "canonical_model_id": "stepfun/step-5-preview",
@@ -18558,6 +18820,51 @@
           }
         ],
         "release_date": "2026-05-29",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "step-5": {
+        "attachment": true,
+        "canonical_model_id": "stepfun/step-5",
+        "description": "エージェント業務、コーディング、専門タスク向けのStepFunのフラッグシップモデル。テキスト、画像、動画のネイティブ入力と1M-tokenコンテキストウィンドウに対応",
+        "family": "step",
+        "id": "step-5",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-11-30",
+        "limit": {
+          "context": 1000000,
+          "input": 1000000,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Step 5",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-30",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -19220,6 +19527,7 @@
           }
         ],
         "release_date": "2026-07-06",
+        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -19266,6 +19574,7 @@
           }
         ],
         "release_date": "2026-07-06",
+        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -20241,6 +20550,7 @@
           }
         ],
         "release_date": "2026-07-06",
+        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -22153,7 +22463,7 @@
         "last_updated": "2026-11-12",
         "limit": {
           "context": 1048576,
-          "output": 131072
+          "output": 262144
         },
         "modalities": {
           "input": [
@@ -22200,7 +22510,7 @@
         "last_updated": "2026-11-12",
         "limit": {
           "context": 1048576,
-          "output": 131072
+          "output": 262144
         },
         "modalities": {
           "input": [
@@ -22554,36 +22864,6 @@
     "id": "upstage",
     "lobeIcon": "Upstage.Color",
     "models": {
-      "solar-mini": {
-        "attachment": false,
-        "cost": {
-          "input": 0.15,
-          "output": 0.15
-        },
-        "description": "低遅延の支援、抽出、定型業務の自動化向けの効率的なモデル",
-        "family": "solar-mini",
-        "id": "solar-mini",
-        "knowledge": "2024-09",
-        "last_updated": "2025-04-22",
-        "limit": {
-          "context": 32768,
-          "output": 4096
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "solar-mini",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2024-06-12",
-        "temperature": true,
-        "tool_call": true
-      },
       "solar-mini4": {
         "attachment": false,
         "canonical_model_id": "upstage/solar-mini4",
@@ -22628,87 +22908,6 @@
         ],
         "release_date": "2026-09-22",
         "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "solar-pro2": {
-        "attachment": false,
-        "canonical_model_id": "upstage/solar-pro2",
-        "cost": {
-          "input": 0.25,
-          "output": 0.25
-        },
-        "description": "高度な分析、コーディング、本番エージェントワークフロー向けのフラッグシップモデル",
-        "family": "solar-pro",
-        "id": "solar-pro2",
-        "knowledge": "2025-03",
-        "last_updated": "2025-05-20",
-        "limit": {
-          "context": 65536,
-          "output": 8192
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "solar-pro2",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "minimal",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2025-05-20",
-        "temperature": true,
-        "tool_call": true
-      },
-      "solar-pro3": {
-        "attachment": false,
-        "canonical_model_id": "upstage/solar-pro3",
-        "cost": {
-          "input": 0.25,
-          "output": 0.25
-        },
-        "description": "高度な分析、コーディング、本番エージェントワークフロー向けのフラッグシップモデル",
-        "family": "solar-pro",
-        "id": "solar-pro3",
-        "knowledge": "2025-03",
-        "last_updated": "2026-03-23",
-        "limit": {
-          "context": 131072,
-          "output": 8192
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "solar-pro3",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2026-01-26",
         "temperature": true,
         "tool_call": true
       },
@@ -26897,50 +27096,6 @@
     "id": "zhipuai-coding-plan",
     "lobeIcon": "Zhipu.Color",
     "models": {
-      "glm-4.6v": {
-        "attachment": true,
-        "canonical_model_id": "zhipuai/glm-4.6v",
-        "cost": {
-          "cache_read": 0,
-          "cache_write": 0,
-          "input": 0,
-          "output": 0
-        },
-        "description": "視覚推論、文書理解、マルチモーダルエージェント向けの GLM ビジョンモデル",
-        "family": "glmv",
-        "id": "glm-4.6v",
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "knowledge": "2025-04",
-        "last_updated": "2025-12-08",
-        "limit": {
-          "context": 128000,
-          "output": 32768
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GLM-4.6V",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          }
-        ],
-        "release_date": "2025-12-08",
-        "status": "deprecated",
-        "temperature": true,
-        "tool_call": true
-      },
       "glm-5.3": {
         "attachment": false,
         "canonical_model_id": "zhipuai/glm-5.3",
@@ -27032,53 +27187,6 @@
           }
         ],
         "release_date": "2026-08-26",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "glm-5.3-highspeed": {
-        "attachment": false,
-        "canonical_model_id": "zhipuai/glm-5.3",
-        "cost": {
-          "cache_read": 0,
-          "cache_write": 0,
-          "input": 0,
-          "output": 0
-        },
-        "description": "長期コーディング、エージェント、複雑なプロジェクト遂行向けの GLM フラッグシップモデル",
-        "family": "glm",
-        "id": "glm-5.3-highspeed",
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "last_updated": "2026-08-14",
-        "limit": {
-          "context": 1000000,
-          "output": 131072
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GLM-5.3 Highspeed",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "high",
-              "max"
-            ]
-          }
-        ],
-        "release_date": "2026-08-14",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true

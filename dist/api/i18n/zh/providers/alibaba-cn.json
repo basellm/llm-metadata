@@ -16,13 +16,61 @@
   "id": "alibaba-cn",
   "lobeIcon": "Qwen.Color",
   "models": {
+    "ZHIPU/GLM-5.3-Flash": {
+      "attachment": true,
+      "canonical_model_id": "zhipuai/glm-5.3-flash",
+      "cost": {
+        "cache_read": 0.034457,
+        "input": 0.11985,
+        "output": 0.419476
+      },
+      "description": "原生多模态 GLM 模型，面向高效编程与长程智能体任务",
+      "family": "glm-flash",
+      "id": "ZHIPU/GLM-5.3-Flash",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-08-26",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-5.3-Flash",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-08-26",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "antdigital/Ling-3.1-flash": {
       "attachment": false,
       "canonical_model_id": "inclusionai/ling-3.1-flash",
       "cost": {
-        "cache_read": 0.059962,
-        "input": 0.299808,
-        "output": 0.899425
+        "cache_read": 0.015006,
+        "input": 0.075031,
+        "output": 0.225093
       },
       "description": "高效模型，面向低延迟辅助、信息抽取与日常自动化",
       "family": "ling-flash",
@@ -117,6 +165,7 @@
     },
     "qwen-flash": {
       "attachment": false,
+      "canonical_model_id": "alibaba/qwen-flash",
       "cost": {
         "cache_read": 0.0044,
         "cache_write": 0.0275,
@@ -210,39 +259,9 @@
       "temperature": true,
       "tool_call": false
     },
-    "qwen-math-turbo": {
-      "attachment": false,
-      "cost": {
-        "input": 0.287,
-        "output": 0.861
-      },
-      "description": "高效的 Qwen 模型，面向快速对话、信息抽取与高吞吐负载",
-      "family": "qwen-math-turbo",
-      "id": "qwen-math-turbo",
-      "knowledge": "2024-04",
-      "last_updated": "2024-09-19",
-      "limit": {
-        "context": 4096,
-        "output": 3072
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Qwen Math Turbo",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2024-09-19",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
     "qwen-max": {
       "attachment": false,
+      "canonical_model_id": "alibaba/qwen-max",
       "cost": {
         "input": 0.345,
         "output": 1.377
@@ -253,7 +272,7 @@
       "knowledge": "2024-04",
       "last_updated": "2025-01-25",
       "limit": {
-        "context": 131072,
+        "context": 32768,
         "output": 8192
       },
       "modalities": {
@@ -274,15 +293,15 @@
     },
     "qwen-mt-plus": {
       "attachment": false,
+      "canonical_model_id": "alibaba/qwen-mt-plus",
       "cost": {
         "input": 0.259,
         "output": 0.775
       },
-      "description": "翻译模型，面向多语言转换、本地化与跨语言工作流",
+      "description": "Qwen 旗舰翻译模型，支持术语控制和 92 种语言",
       "family": "qwen-mt-plus",
       "id": "qwen-mt-plus",
-      "knowledge": "2024-04",
-      "last_updated": "2025-01",
+      "last_updated": "2025-07-24",
       "limit": {
         "context": 16384,
         "output": 8192
@@ -295,15 +314,16 @@
           "text"
         ]
       },
-      "name": "Qwen-MT Plus",
+      "name": "Qwen MT Plus",
       "open_weights": false,
       "reasoning": false,
-      "release_date": "2025-01",
+      "release_date": "2025-07-24",
       "temperature": true,
       "tool_call": false
     },
     "qwen-plus": {
       "attachment": false,
+      "canonical_model_id": "alibaba/qwen-plus",
       "cost": {
         "cache_read": 0.023,
         "cache_write": 0.144,
@@ -459,6 +479,7 @@
     },
     "qwen3-coder-flash": {
       "attachment": false,
+      "canonical_model_id": "alibaba/qwen3-coder-flash",
       "cost": {
         "cache_read": 0.0288,
         "cache_write": 0.18,
@@ -563,42 +584,9 @@
       "temperature": true,
       "tool_call": true
     },
-    "qwen3-vl-30b-a3b": {
-      "attachment": true,
-      "cost": {
-        "input": 0.108,
-        "output": 0.431,
-        "reasoning": 1.076
-      },
-      "description": "Qwen 视觉语言模型，面向视觉推理、文档理解与智能体任务",
-      "family": "qwen-vl",
-      "id": "qwen3-vl-30b-a3b",
-      "knowledge": "2025-04",
-      "last_updated": "2025-04",
-      "limit": {
-        "context": 131072,
-        "output": 32768
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Qwen3-VL 30B-A3B",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [],
-      "release_date": "2025-04",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
     "qwen3-vl-plus": {
       "attachment": true,
+      "canonical_model_id": "alibaba/qwen3-vl-plus",
       "cost": {
         "cache_read": 0.028671,
         "cache_write": 0.179191,
@@ -821,6 +809,7 @@
     },
     "qwen3.5-397b-a17b": {
       "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.5-397b-a17b",
       "cost": {
         "input": 0.172,
         "output": 1.032,
@@ -837,11 +826,11 @@
           }
         ]
       },
-      "description": "Qwen 视觉语言模型，面向视觉推理、文档理解与智能体任务",
+      "description": "大规模开源 Qwen 多模态 MoE 模型，面向视觉智能体与长程技术任务",
       "family": "qwen",
       "id": "qwen3.5-397b-a17b",
       "knowledge": "2025-04",
-      "last_updated": "2026-02-16",
+      "last_updated": "2026-02-15",
       "limit": {
         "context": 262144,
         "output": 65536
@@ -868,7 +857,7 @@
           "type": "budget_tokens"
         }
       ],
-      "release_date": "2026-02-16",
+      "release_date": "2026-02-15",
       "status": "deprecated",
       "structured_output": true,
       "temperature": true,
@@ -876,6 +865,7 @@
     },
     "qwen3.5-flash": {
       "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.5-flash",
       "cost": {
         "input": 0.029,
         "output": 0.287,
@@ -942,6 +932,7 @@
     },
     "qwen3.5-plus": {
       "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.5-plus",
       "cost": {
         "input": 0.115,
         "output": 0.688,
@@ -1154,6 +1145,7 @@
     },
     "qwen3.6-plus": {
       "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.6-plus",
       "cost": {
         "cache_read": 0.0276,
         "cache_write": 0.345,
@@ -1178,7 +1170,7 @@
           }
         ]
       },
-      "description": "Qwen 视觉语言模型，面向视觉推理、文档理解与智能体任务",
+      "description": "早期版本的 Qwen 多模态主力模型，面向百万 token 的智能体与文档任务",
       "family": "qwen-plus",
       "id": "qwen3.6-plus",
       "knowledge": "2025-04",
@@ -1327,22 +1319,22 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.7-plus",
       "cost": {
-        "cache_read": 0.0552,
-        "cache_write": 0.345,
+        "cache_read": 0.04416,
+        "cache_write": 0.276,
         "context_over_200k": {
-          "cache_read": 0.1652,
-          "cache_write": 1.0325,
-          "input": 0.826,
-          "output": 3.301
+          "cache_read": 0.13216,
+          "cache_write": 0.826,
+          "input": 0.6608,
+          "output": 2.6408
         },
-        "input": 0.276,
-        "output": 1.101,
+        "input": 0.2208,
+        "output": 0.8808,
         "tiers": [
           {
-            "cache_read": 0.1652,
-            "cache_write": 1.0325,
-            "input": 0.826,
-            "output": 3.301,
+            "cache_read": 0.13216,
+            "cache_write": 0.826,
+            "input": 0.6608,
+            "output": 2.6408,
             "tier": {
               "size": 256000,
               "type": "context"
@@ -1604,11 +1596,12 @@
     },
     "siliconflow/deepseek-r1-0528": {
       "attachment": false,
+      "canonical_model_id": "deepseek/deepseek-r1-0528",
       "cost": {
         "input": 0.5,
         "output": 2.18
       },
-      "description": "DeepSeek 推理模型，面向多步分析、数学、编程与工具调用",
+      "description": "2025 年 5 月的 DeepSeek R1 更新版，数学、编码和推理能力有所提升",
       "family": "deepseek-r",
       "id": "siliconflow/deepseek-r1-0528",
       "last_updated": "2025-11-25",
@@ -1625,7 +1618,7 @@
         ]
       },
       "name": "siliconflow/deepseek-r1-0528",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [],
       "release_date": "2025-05-28",
@@ -1635,11 +1628,12 @@
     },
     "siliconflow/deepseek-v3-0324": {
       "attachment": false,
+      "canonical_model_id": "deepseek/deepseek-v3-0324",
       "cost": {
         "input": 0.25,
         "output": 1
       },
-      "description": "DeepSeek 对话模型，面向指令遵循、编程与分析",
+      "description": "DeepSeek-V3 的 2025 年 3 月检查点版本，推理和编码能力有所提升",
       "family": "deepseek",
       "id": "siliconflow/deepseek-v3-0324",
       "last_updated": "2025-11-25",
@@ -1656,9 +1650,9 @@
         ]
       },
       "name": "siliconflow/deepseek-v3-0324",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": false,
-      "release_date": "2024-12-26",
+      "release_date": "2025-03-24",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -1700,14 +1694,16 @@
     },
     "siliconflow/deepseek-v3.2": {
       "attachment": false,
+      "canonical_model_id": "deepseek/deepseek-v3.2",
       "cost": {
         "input": 0.27,
         "output": 0.42
       },
-      "description": "DeepSeek 对话模型，面向指令遵循、编程与分析",
+      "description": "混合推理 DeepSeek 模型，支持思考和非思考模式、稀疏注意力及工具使用",
       "family": "deepseek",
       "id": "siliconflow/deepseek-v3.2",
-      "last_updated": "2025-12-03",
+      "knowledge": "2024-07",
+      "last_updated": "2025-12-01",
       "limit": {
         "context": 163840,
         "output": 65536
@@ -1721,15 +1717,63 @@
         ]
       },
       "name": "siliconflow/deepseek-v3.2",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
           "type": "toggle"
         }
       ],
-      "release_date": "2025-12-03",
+      "release_date": "2025-12-01",
       "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "stepfun/step-3.7-flash": {
+      "attachment": true,
+      "canonical_model_id": "stepfun/step-3.7-flash",
+      "cost": {
+        "cache_read": 0.040449,
+        "input": 0.202247,
+        "output": 1.213485
+      },
+      "description": "阶跃星辰更新的 Flash 模型，面向更快的智能体、编程与多模态提示",
+      "family": "step-flash",
+      "id": "stepfun/step-3.7-flash",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2026-03-01",
+      "last_updated": "2026-05-29",
+      "limit": {
+        "context": 262144,
+        "input": 262144,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Step 3.7 Flash",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-05-29",
       "temperature": true,
       "tool_call": true
     },
@@ -1762,6 +1806,48 @@
       "release_date": "2024-01",
       "temperature": true,
       "tool_call": false
+    },
+    "xiaomi/mimo-v2.6-pro-ultraspeed": {
+      "attachment": true,
+      "canonical_model_id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+      "cost": {
+        "cache_read": 0.037453,
+        "input": 4.494387,
+        "output": 8.988775
+      },
+      "description": "MiMo Pro 模型，具备强大的多模态推理与智能体执行能力",
+      "family": "mimo-pro",
+      "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-09-22",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MiMo-V2.6-Pro-UltraSpeed",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-09-22",
+      "temperature": false,
+      "tool_call": true
     }
   },
   "name": "Alibaba (China)",

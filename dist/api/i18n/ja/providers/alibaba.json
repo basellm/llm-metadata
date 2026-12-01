@@ -15,6 +15,98 @@
   "id": "alibaba",
   "lobeIcon": "Qwen.Color",
   "models": {
+    "ZHIPU/GLM-5.2": {
+      "attachment": false,
+      "canonical_model_id": "zhipuai/glm-5.2",
+      "cost": {
+        "cache_read": 0.26,
+        "input": 1.4,
+        "output": 4.4
+      },
+      "description": "長期コーディングエージェントと 100 万トークンコンテキスト作業向けのオープン GLM フラッグシップモデル",
+      "family": "glm",
+      "id": "ZHIPU/GLM-5.2",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-06-13",
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-5.2",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-06-13",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "ZHIPU/GLM-5.3": {
+      "attachment": false,
+      "canonical_model_id": "zhipuai/glm-5.3",
+      "cost": {
+        "cache_read": 0.26,
+        "input": 1.4,
+        "output": 4.4
+      },
+      "description": "長期コーディング、エージェント、複雑なプロジェクト遂行向けの GLM フラッグシップモデル",
+      "family": "glm",
+      "id": "ZHIPU/GLM-5.3",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-08-14",
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-5.3",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-08-14",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "mindlab/macaron-v1-tall": {
       "attachment": false,
       "canonical_model_id": "mindlab/macaron-v1-tall",
@@ -265,6 +357,36 @@
       "temperature": true,
       "tool_call": true
     },
+    "qwen-flash-character": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.05,
+        "output": 0.4
+      },
+      "description": "多言語のキャラクターチャット向け、高速・低コストのQwenロールプレイングモデル",
+      "family": "qwen-flash",
+      "id": "qwen-flash-character",
+      "last_updated": "2026-01-13",
+      "limit": {
+        "context": 32768,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen Flash Character",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-01-13",
+      "temperature": true,
+      "tool_call": false
+    },
     "qwen-max": {
       "attachment": false,
       "cost": {
@@ -296,6 +418,62 @@
       "structured_output": true,
       "temperature": true,
       "tool_call": true
+    },
+    "qwen-mt-flash": {
+      "attachment": false,
+      "cost": {
+        "input": 0.16,
+        "output": 0.49
+      },
+      "description": "用語とフォーマットを制御できる、92言語対応の高速・低コスト翻訳モデル",
+      "id": "qwen-mt-flash",
+      "last_updated": "2025-11-11",
+      "limit": {
+        "context": 16384,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen-MT Flash",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2025-11-11",
+      "temperature": true,
+      "tool_call": false
+    },
+    "qwen-mt-lite": {
+      "attachment": false,
+      "cost": {
+        "input": 0.12,
+        "output": 0.36
+      },
+      "description": "リアルタイムかつ低コストの用途向け、32言語対応の軽量翻訳モデル",
+      "id": "qwen-mt-lite",
+      "last_updated": "2025-11-19",
+      "limit": {
+        "context": 16384,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen-MT Lite",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2025-11-19",
+      "temperature": true,
+      "tool_call": false
     },
     "qwen-mt-plus": {
       "attachment": false,
@@ -388,6 +566,37 @@
       "structured_output": true,
       "temperature": true,
       "tool_call": true
+    },
+    "qwen-plus-character": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0.1,
+        "input": 0.5,
+        "output": 1.4
+      },
+      "description": "一貫したペルソナと共感的な対話によるキャラクターチャット向けQwenロールプレイングモデル",
+      "family": "qwen-plus",
+      "id": "qwen-plus-character",
+      "last_updated": "2026-01-30",
+      "limit": {
+        "context": 131072,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen Plus Character",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-01-30",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": false
     },
     "qwen-plus-character-ja": {
       "attachment": false,
