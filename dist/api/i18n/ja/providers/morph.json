@@ -182,6 +182,55 @@
       "temperature": true,
       "tool_call": true
     },
+    "morph-ergo": {
+      "attachment": false,
+      "canonical_model_id": "amazon/ergo-1.0",
+      "cost": {
+        "cache_read": 0.03,
+        "input": 1,
+        "output": 3
+      },
+      "description": "ソフトウェアエンジニアリングや長時間にわたる専門的な作業に対応する、オープンウェイトのエージェント型推論モデル",
+      "family": "ergo",
+      "id": "morph-ergo",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2026-05",
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ergo 1.0",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-01",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "morph-glm52-744b": {
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.2",

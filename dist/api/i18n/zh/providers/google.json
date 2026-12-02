@@ -123,7 +123,7 @@
       "cost": {
         "cache_read": 0.03,
         "input": 0.3,
-        "input_audio": 1,
+        "input_audio": 0.3,
         "output": 2.5
       },
       "description": "快速型 Gemini 主力模型，适合对延迟与价格敏感的多模态应用",
@@ -284,25 +284,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemini-2.5-pro",
       "cost": {
-        "cache_read": 0.125,
-        "context_over_200k": {
-          "cache_read": 0.25,
-          "input": 2.5,
-          "output": 15
-        },
-        "input": 1.25,
-        "output": 10,
-        "tiers": [
-          {
-            "cache_read": 0.25,
-            "input": 2.5,
-            "output": 15,
-            "tier": {
-              "size": 200000,
-              "type": "context"
-            }
-          }
-        ]
+        "cache_read": 0.075,
+        "input": 0.75,
+        "output": 3.75
       },
       "description": "Google 成熟可靠的推理模型，面向编程、数学与多模态分析",
       "family": "gemini-pro",
@@ -1095,10 +1079,10 @@
       "attachment": true,
       "canonical_model_id": "google/gemini-4-argon",
       "cost": {
-        "cache_read": 0.1,
-        "input": 2,
-        "input_audio": 2,
-        "output": 10
+        "cache_read": 0.2,
+        "input": 4,
+        "input_audio": 4,
+        "output": 20
       },
       "description": "Google 旗舰级推理模型，适用于复杂软件工程、深度数学与科学，以及长程自主智能体",
       "family": "gemini",
@@ -1143,10 +1127,10 @@
       "attachment": true,
       "canonical_model_id": "google/gemini-4-carbon",
       "cost": {
-        "cache_read": 0.1,
-        "input": 2,
-        "input_audio": 2,
-        "output": 10
+        "cache_read": 0.2,
+        "input": 4,
+        "input_audio": 4,
+        "output": 20
       },
       "description": "Google 最强大的推理模型，适用于复杂软件工程、深度数学与科学、高事实准确性以及长周期自主代理",
       "family": "gemini",

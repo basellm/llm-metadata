@@ -731,7 +731,6 @@
         "description": "ソフトウェアエージェント、リポジトリ編集、コード推論向けの Qwen コーディングモデル",
         "family": "qwen-coder-flash",
         "id": "qwen3-coder-flash",
-        "knowledge": "2025-04",
         "last_updated": "2025-07-28",
         "limit": {
           "context": 1000000,
@@ -804,7 +803,6 @@
         "description": "視覚推論、文書理解、エージェントタスク向けの Qwen 視覚言語モデル",
         "family": "qwen-vl",
         "id": "qwen3-vl-30b-a3b",
-        "knowledge": "2025-04",
         "last_updated": "2025-04",
         "limit": {
           "context": 131072,
@@ -868,7 +866,6 @@
         "description": "視覚推論、文書理解、エージェントタスク向けの Qwen 視覚言語モデル",
         "family": "qwen-vl-plus",
         "id": "qwen3-vl-plus",
-        "knowledge": "2025-04",
         "last_updated": "2025-09-23",
         "limit": {
           "context": 262144,
@@ -1108,6 +1105,81 @@
         "temperature": true,
         "tool_call": true
       },
+      "qwen3.5-omni-flash": {
+        "attachment": true,
+        "canonical_model_id": "alibaba/qwen3.5-omni-flash",
+        "cost": {
+          "input": 0.4,
+          "input_audio": 3,
+          "output": 2.2,
+          "output_audio": 11.9
+        },
+        "description": "テキスト、画像、音声、動画の理解とテキスト・音声出力に対応する、より高速で低コストなQwen3.5オムニモデル",
+        "family": "qwen-omni-flash",
+        "id": "qwen3.5-omni-flash",
+        "last_updated": "2026-03-30",
+        "limit": {
+          "context": 262144,
+          "input": 196608,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        },
+        "name": "Qwen3.5 Omni Flash",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-03-30",
+        "temperature": true,
+        "tool_call": true
+      },
+      "qwen3.5-omni-plus": {
+        "attachment": true,
+        "canonical_model_id": "alibaba/qwen3.5-omni-plus",
+        "cost": {
+          "input": 1.4,
+          "input_audio": 11,
+          "output": 8.3,
+          "output_audio": 44
+        },
+        "description": "テキスト、画像、音声、動画の理解とテキスト・音声出力に対応するQwen3.5オムニモデル",
+        "family": "qwen-omni",
+        "id": "qwen3.5-omni-plus",
+        "last_updated": "2026-03-30",
+        "limit": {
+          "context": 262144,
+          "input": 196608,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        },
+        "name": "Qwen3.5 Omni Plus",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-03-30",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "qwen3.5-plus": {
         "attachment": true,
         "cost": {
@@ -1135,7 +1207,6 @@
         "description": "視覚推論、文書理解、エージェントタスク向けの Qwen 視覚言語モデル",
         "family": "qwen-plus",
         "id": "qwen3.5-plus",
-        "knowledge": "2025-04",
         "last_updated": "2026-02-16",
         "limit": {
           "context": 1000000,
@@ -1337,7 +1408,6 @@
         "description": "100 万トークン規模のエージェントおよび文書タスク向けの旧世代 Qwen マルチモーダル主力モデル",
         "family": "qwen-plus",
         "id": "qwen3.6-plus",
-        "knowledge": "2025-04",
         "last_updated": "2026-04-02",
         "limit": {
           "context": 1000000,
@@ -1511,7 +1581,6 @@
         "interleaved": {
           "field": "reasoning_content"
         },
-        "knowledge": "2025-04",
         "last_updated": "2026-06-04",
         "limit": {
           "context": 1000000,
@@ -2286,7 +2355,6 @@
         "description": "ソフトウェアエージェント、リポジトリ編集、コード推論向けの Qwen コーディングモデル",
         "family": "qwen-coder-flash",
         "id": "qwen3-coder-flash",
-        "knowledge": "2025-04",
         "last_updated": "2025-07-28",
         "limit": {
           "context": 1000000,
@@ -2383,7 +2451,6 @@
         "description": "視覚推論、文書理解、エージェントタスク向けの Qwen 視覚言語モデル",
         "family": "qwen-vl-plus",
         "id": "qwen3-vl-plus",
-        "knowledge": "2025-04",
         "last_updated": "2025-09-23",
         "limit": {
           "context": 262144,
@@ -2594,7 +2661,6 @@
         "description": "ビジュアルエージェントと長期の技術タスク向けの大規模オープン Qwen マルチモーダル MoE モデル",
         "family": "qwen",
         "id": "qwen3.5-397b-a17b",
-        "knowledge": "2025-04",
         "last_updated": "2026-02-15",
         "limit": {
           "context": 262144,
@@ -2662,7 +2728,6 @@
         "interleaved": {
           "field": "reasoning_content"
         },
-        "knowledge": "2025-04",
         "last_updated": "2026-09-22",
         "limit": {
           "context": 1000000,
@@ -2729,7 +2794,6 @@
         "interleaved": {
           "field": "reasoning_content"
         },
-        "knowledge": "2025-04",
         "last_updated": "2026-09-22",
         "limit": {
           "context": 1000000,
@@ -2938,7 +3002,6 @@
         "description": "100 万トークン規模のエージェントおよび文書タスク向けの旧世代 Qwen マルチモーダル主力モデル",
         "family": "qwen-plus",
         "id": "qwen3.6-plus",
-        "knowledge": "2025-04",
         "last_updated": "2026-04-02",
         "limit": {
           "context": 1000000,
@@ -3110,7 +3173,6 @@
         "description": "長文コンテキストエージェント、視覚入力、コーディング向けのマルチモーダル Qwen 主力モデル",
         "family": "qwen-plus",
         "id": "qwen3.7-plus",
-        "knowledge": "2025-04",
         "last_updated": "2026-06-02",
         "limit": {
           "context": 1000000,
@@ -3424,11 +3486,12 @@
       },
       "siliconflow/deepseek-v3.1-terminus": {
         "attachment": false,
+        "canonical_model_id": "deepseek/deepseek-v3.1-terminus",
         "cost": {
           "input": 0.27,
           "output": 1
         },
-        "description": "指示追従、コーディング、分析向けの DeepSeek チャットモデル",
+        "description": "ハイブリッド推論モデルDeepSeek-V3.1のアップデート。より安定した言語出力と、より強力なコード・検索エージェントを実現",
         "family": "deepseek",
         "id": "siliconflow/deepseek-v3.1-terminus",
         "last_updated": "2025-11-25",
@@ -3445,14 +3508,14 @@
           ]
         },
         "name": "siliconflow/deepseek-v3.1-terminus",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
           {
             "type": "toggle"
           }
         ],
-        "release_date": "2025-09-29",
+        "release_date": "2025-09-22",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -3646,7 +3709,6 @@
         "description": "視覚推論、文書理解、エージェントタスク向けの Qwen 視覚言語モデル",
         "family": "qwen-plus",
         "id": "qwen3.5-plus",
-        "knowledge": "2025-04",
         "last_updated": "2026-02-16",
         "limit": {
           "context": 1000000,
@@ -3686,7 +3748,6 @@
         "description": "視覚推論、文書理解、エージェントタスク向けの Qwen 視覚言語モデル",
         "family": "qwen-plus",
         "id": "qwen3.6-plus",
-        "knowledge": "2025-04",
         "last_updated": "2026-04-02",
         "limit": {
           "context": 1000000,
@@ -3726,7 +3787,6 @@
         "description": "長文コンテキストエージェント、視覚入力、コーディング向けのマルチモーダル Qwen 主力モデル",
         "family": "qwen-plus",
         "id": "qwen3.7-plus",
-        "knowledge": "2025-04",
         "last_updated": "2026-06-02",
         "limit": {
           "context": 1000000,
@@ -3788,7 +3848,6 @@
         "description": "視覚推論、文書理解、エージェントタスク向けの Qwen 視覚言語モデル",
         "family": "qwen-plus",
         "id": "qwen3.5-plus",
-        "knowledge": "2025-04",
         "last_updated": "2026-02-16",
         "limit": {
           "context": 1000000,
@@ -3827,7 +3886,6 @@
         "description": "視覚推論、文書理解、エージェントタスク向けの Qwen 視覚言語モデル",
         "family": "qwen-plus",
         "id": "qwen3.6-plus",
-        "knowledge": "2025-04",
         "last_updated": "2026-04-02",
         "limit": {
           "context": 1000000,
@@ -3867,7 +3925,6 @@
         "description": "長文コンテキストエージェント、視覚入力、コーディング向けのマルチモーダル Qwen 主力モデル",
         "family": "qwen-plus",
         "id": "qwen3.7-plus",
-        "knowledge": "2025-04",
         "last_updated": "2026-06-02",
         "limit": {
           "context": 1000000,
@@ -3901,7 +3958,7 @@
     "subscription": true
   },
   "alibaba-token-plan": {
-    "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+    "api": "https://token-plan.maas.qwencloudapi.com/compatible-mode/v1",
     "billing": {
       "priority": 3,
       "thinkingToggle": {
@@ -3942,7 +3999,7 @@
         "name": "HappyHorse 1.1 Image-to-Video",
         "open_weights": false,
         "provider": {
-          "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com",
+          "api": "https://token-plan.maas.qwencloudapi.com",
           "npm": "@ai-sdk/alibaba"
         },
         "reasoning": false,
@@ -3976,7 +4033,7 @@
         "name": "HappyHorse 1.1 Reference-to-Video",
         "open_weights": false,
         "provider": {
-          "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com",
+          "api": "https://token-plan.maas.qwencloudapi.com",
           "npm": "@ai-sdk/alibaba"
         },
         "reasoning": false,
@@ -4009,7 +4066,7 @@
         "name": "HappyHorse 1.1 Text-to-Video",
         "open_weights": false,
         "provider": {
-          "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com",
+          "api": "https://token-plan.maas.qwencloudapi.com",
           "npm": "@ai-sdk/alibaba"
         },
         "reasoning": false,
@@ -4044,7 +4101,7 @@
         "name": "Qwen Image 2.0",
         "open_weights": false,
         "provider": {
-          "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/api/v1"
+          "api": "https://token-plan.maas.qwencloudapi.com/api/v1"
         },
         "reasoning": false,
         "release_date": "2026-03-03",
@@ -4078,7 +4135,7 @@
         "name": "Qwen Image 2.0 Pro",
         "open_weights": false,
         "provider": {
-          "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/api/v1"
+          "api": "https://token-plan.maas.qwencloudapi.com/api/v1"
         },
         "reasoning": false,
         "release_date": "2026-03-03",
@@ -4148,7 +4205,6 @@
         "interleaved": {
           "field": "reasoning_content"
         },
-        "knowledge": "2025-04",
         "last_updated": "2026-04-02",
         "limit": {
           "context": 1000000,
@@ -4241,7 +4297,6 @@
         "interleaved": {
           "field": "reasoning_content"
         },
-        "knowledge": "2025-04",
         "last_updated": "2026-06-02",
         "limit": {
           "context": 1000000,
@@ -4464,7 +4519,7 @@
         "name": "Wan2.7 Image",
         "open_weights": false,
         "provider": {
-          "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/api/v1"
+          "api": "https://token-plan.maas.qwencloudapi.com/api/v1"
         },
         "reasoning": false,
         "release_date": "2026-05-29",
@@ -4497,7 +4552,7 @@
         "name": "Wan2.7 Image Pro",
         "open_weights": false,
         "provider": {
-          "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/api/v1"
+          "api": "https://token-plan.maas.qwencloudapi.com/api/v1"
         },
         "reasoning": false,
         "release_date": "2026-05-29",
@@ -4511,7 +4566,7 @@
     "subscription": true
   },
   "alibaba-token-plan-cn": {
-    "api": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    "api": "https://token-plan.maas.qianwenaiapi.com/compatible-mode/v1",
     "billing": {
       "priority": 2,
       "thinkingToggle": {
@@ -4553,7 +4608,7 @@
         "name": "HappyHorse 1.1 Image-to-Video",
         "open_weights": false,
         "provider": {
-          "api": "https://token-plan.cn-beijing.maas.aliyuncs.com",
+          "api": "https://token-plan.maas.qianwenaiapi.com",
           "npm": "@ai-sdk/alibaba"
         },
         "reasoning": false,
@@ -4587,7 +4642,7 @@
         "name": "HappyHorse 1.1 Reference-to-Video",
         "open_weights": false,
         "provider": {
-          "api": "https://token-plan.cn-beijing.maas.aliyuncs.com",
+          "api": "https://token-plan.maas.qianwenaiapi.com",
           "npm": "@ai-sdk/alibaba"
         },
         "reasoning": false,
@@ -4620,7 +4675,7 @@
         "name": "HappyHorse 1.1 Text-to-Video",
         "open_weights": false,
         "provider": {
-          "api": "https://token-plan.cn-beijing.maas.aliyuncs.com",
+          "api": "https://token-plan.maas.qianwenaiapi.com",
           "npm": "@ai-sdk/alibaba"
         },
         "reasoning": false,
@@ -4655,7 +4710,7 @@
         "name": "Qwen Image 2.0",
         "open_weights": false,
         "provider": {
-          "api": "https://token-plan.cn-beijing.maas.aliyuncs.com/api/v1"
+          "api": "https://token-plan.maas.qianwenaiapi.com/api/v1"
         },
         "reasoning": false,
         "release_date": "2026-03-03",
@@ -4689,7 +4744,7 @@
         "name": "Qwen Image 2.0 Pro",
         "open_weights": false,
         "provider": {
-          "api": "https://token-plan.cn-beijing.maas.aliyuncs.com/api/v1"
+          "api": "https://token-plan.maas.qianwenaiapi.com/api/v1"
         },
         "reasoning": false,
         "release_date": "2026-03-03",
@@ -4759,7 +4814,6 @@
         "interleaved": {
           "field": "reasoning_content"
         },
-        "knowledge": "2025-04",
         "last_updated": "2026-04-02",
         "limit": {
           "context": 1000000,
@@ -4852,7 +4906,6 @@
         "interleaved": {
           "field": "reasoning_content"
         },
-        "knowledge": "2025-04",
         "last_updated": "2026-06-02",
         "limit": {
           "context": 1000000,
@@ -5075,7 +5128,7 @@
         "name": "Wan2.7 Image",
         "open_weights": false,
         "provider": {
-          "api": "https://token-plan.cn-beijing.maas.aliyuncs.com/api/v1"
+          "api": "https://token-plan.maas.qianwenaiapi.com/api/v1"
         },
         "reasoning": false,
         "release_date": "2026-05-29",
@@ -5108,7 +5161,7 @@
         "name": "Wan2.7 Image Pro",
         "open_weights": false,
         "provider": {
-          "api": "https://token-plan.cn-beijing.maas.aliyuncs.com/api/v1"
+          "api": "https://token-plan.maas.qianwenaiapi.com/api/v1"
         },
         "reasoning": false,
         "release_date": "2026-05-29",
@@ -7453,7 +7506,7 @@
         "cost": {
           "cache_read": 0.03,
           "input": 0.3,
-          "input_audio": 1,
+          "input_audio": 0.3,
           "output": 2.5
         },
         "description": "遅延と価格が重視されるマルチモーダルアプリ向けの高速 Gemini 主力モデル",
@@ -7614,25 +7667,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemini-2.5-pro",
         "cost": {
-          "cache_read": 0.125,
-          "context_over_200k": {
-            "cache_read": 0.25,
-            "input": 2.5,
-            "output": 15
-          },
-          "input": 1.25,
-          "output": 10,
-          "tiers": [
-            {
-              "cache_read": 0.25,
-              "input": 2.5,
-              "output": 15,
-              "tier": {
-                "size": 200000,
-                "type": "context"
-              }
-            }
-          ]
+          "cache_read": 0.075,
+          "input": 0.75,
+          "output": 3.75
         },
         "description": "コーディング、数学、マルチモーダル分析で実績のある Google の推論モデル",
         "family": "gemini-pro",
@@ -8425,10 +8462,10 @@
         "attachment": true,
         "canonical_model_id": "google/gemini-4-argon",
         "cost": {
-          "cache_read": 0.1,
-          "input": 2,
-          "input_audio": 2,
-          "output": 10
+          "cache_read": 0.2,
+          "input": 4,
+          "input_audio": 4,
+          "output": 20
         },
         "description": "複雑なソフトウェアエンジニアリング、深い数学・科学、長期的な自律エージェント向けのGoogleのフラッグシップ推論モデル",
         "family": "gemini",
@@ -8473,10 +8510,10 @@
         "attachment": true,
         "canonical_model_id": "google/gemini-4-carbon",
         "cost": {
-          "cache_read": 0.1,
-          "input": 2,
-          "input_audio": 2,
-          "output": 10
+          "cache_read": 0.2,
+          "input": 4,
+          "input_audio": 4,
+          "output": 20
         },
         "description": "複雑なソフトウェアエンジニアリング、深い数学・科学、高い事実精度、長期的な自律型エージェントに対応するGoogleの最も高性能な推論モデル",
         "family": "gemini",
@@ -12367,6 +12404,48 @@
         "structured_output": true,
         "temperature": true,
         "tool_call": true
+      },
+      "zai-glm-5-4": {
+        "attachment": false,
+        "canonical_model_id": "zhipuai/glm-5.4",
+        "cost": {
+          "cache_read": 0.14,
+          "input": 1.4,
+          "output": 4.4
+        },
+        "description": "コーディング、エージェント、複雑なプロジェクト遂行向けのマルチモーダルGLMフラッグシップモデル",
+        "family": "glm",
+        "id": "zai-glm-5-4",
+        "last_updated": "2026-11-23",
+        "limit": {
+          "context": 1048576,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.4",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-23",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
       }
     },
     "name": "Mistral",
@@ -12472,13 +12551,13 @@
       },
       "kimi-k2.7-code-highspeed": {
         "attachment": true,
-        "canonical_model_id": "moonshotai/kimi-k2.7-code",
+        "canonical_model_id": "moonshotai/kimi-k2.7-code-highspeed",
         "cost": {
           "cache_read": 0.38,
           "input": 1.9,
           "output": 8
         },
-        "description": "コーディング特化の Kimi モデル。長期のリポジトリ作業に強く、過度な思考を抑制",
+        "description": "インタラクティブな編集とコーディングエージェントのループ向けにレイテンシを低減したKimi Codeバリアント",
         "family": "kimi-code",
         "id": "kimi-k2.7-code-highspeed",
         "interleaved": {
@@ -12608,14 +12687,14 @@
       },
       "kimi-k3.1-pro-highspeed": {
         "attachment": true,
-        "canonical_model_id": "moonshotai/kimi-k3.1-pro",
+        "canonical_model_id": "moonshotai/kimi-k3.1-pro-highspeed",
         "cost": {
           "cache_read": 0.2,
           "cache_write": 4,
           "input": 4,
           "output": 20
         },
-        "description": "100万トークンのコンテキストウィンドウと常時推論を備え、コーディング、3D制作、金融リサーチに対応するマルチモーダルKimiモデル",
+        "description": "1Mトークンのコンテキストウィンドウと常時推論を備え、より高速に提供されるKimi K3.1 Pro",
         "family": "kimi-pro",
         "id": "kimi-k3.1-pro-highspeed",
         "interleaved": {
@@ -12761,14 +12840,14 @@
       },
       "kimi-k2.7-code-highspeed": {
         "attachment": true,
-        "canonical_model_id": "moonshotai/kimi-k2.7-code",
+        "canonical_model_id": "moonshotai/kimi-k2.7-code-highspeed",
         "cost": {
           "cache_read": 2.6,
           "currency": "CNY",
           "input": 13,
           "output": 54
         },
-        "description": "コーディング特化の Kimi モデル。長期のリポジトリ作業に強く、過度な思考を抑制",
+        "description": "インタラクティブな編集とコーディングエージェントのループ向けにレイテンシを低減したKimi Codeバリアント",
         "family": "kimi-code",
         "id": "kimi-k2.7-code-highspeed",
         "interleaved": {
@@ -12899,14 +12978,14 @@
       },
       "kimi-k3.1-pro-highspeed": {
         "attachment": true,
-        "canonical_model_id": "moonshotai/kimi-k3.1-pro",
+        "canonical_model_id": "moonshotai/kimi-k3.1-pro-highspeed",
         "cost": {
           "cache_read": 0.1944,
           "cache_write": 3.8874,
           "input": 3.8874,
           "output": 20.3342
         },
-        "description": "100万トークンのコンテキストウィンドウと常時推論を備え、コーディング、3D制作、金融リサーチに対応するマルチモーダルKimiモデル",
+        "description": "1Mトークンのコンテキストウィンドウと常時推論を備え、より高速に提供されるKimi K3.1 Pro",
         "family": "kimi-pro",
         "id": "kimi-k3.1-pro-highspeed",
         "interleaved": {
@@ -13129,6 +13208,55 @@
           }
         ],
         "release_date": "2026-07-31",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "morph-ergo": {
+        "attachment": false,
+        "canonical_model_id": "amazon/ergo-1.0",
+        "cost": {
+          "cache_read": 0.03,
+          "input": 1,
+          "output": 3
+        },
+        "description": "ソフトウェアエンジニアリングや長時間にわたる専門的な作業に対応する、オープンウェイトのエージェント型推論モデル",
+        "family": "ergo",
+        "id": "morph-ergo",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "knowledge": "2026-05",
+        "last_updated": "2026-12-01",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Ergo 1.0",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-01",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -13583,41 +13711,6 @@
     "id": "openai",
     "lobeIcon": "OpenAI",
     "models": {
-      "chatgpt-image-latest": {
-        "attachment": true,
-        "cost": {
-          "cache_read": 1.25,
-          "input": 5,
-          "output": 10
-        },
-        "description": "プロンプト主導の生成、編集、ビジュアルデザインワークフロー向けの画像モデル",
-        "family": "gpt-image",
-        "id": "chatgpt-image-latest",
-        "last_updated": "2025-12-16",
-        "limit": {
-          "context": 0,
-          "input": 0,
-          "output": 0
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text",
-            "image"
-          ]
-        },
-        "name": "chatgpt-image-latest",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2025-12-16",
-        "status": "deprecated",
-        "temperature": false,
-        "tool_call": false,
-        "type": "image"
-      },
       "gpt-4.1": {
         "attachment": true,
         "cost": {
@@ -14836,22 +14929,22 @@
         "attachment": true,
         "canonical_model_id": "openai/gpt-5.6-sol",
         "cost": {
-          "cache_read": 0.4,
-          "cache_write": 5,
+          "cache_read": 0.5,
+          "cache_write": 6.25,
           "context_over_200k": {
-            "cache_read": 0.8,
-            "cache_write": 10,
-            "input": 8,
-            "output": 30
+            "cache_read": 1,
+            "cache_write": 12.5,
+            "input": 10,
+            "output": 45
           },
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "tiers": [
             {
-              "cache_read": 0.8,
-              "cache_write": 10,
-              "input": 8,
-              "output": 30,
+              "cache_read": 1,
+              "cache_write": 12.5,
+              "input": 10,
+              "output": 45,
               "tier": {
                 "size": 272000,
                 "type": "context"
@@ -14864,10 +14957,10 @@
           "modes": {
             "fast": {
               "cost": {
-                "cache_read": 0.8,
-                "cache_write": 10,
-                "input": 8,
-                "output": 40
+                "cache_read": 1,
+                "cache_write": 12.5,
+                "input": 10,
+                "output": 60
               },
               "provider": {
                 "body": {
@@ -15037,22 +15130,22 @@
         "attachment": true,
         "canonical_model_id": "openai/gpt-5.6-sol",
         "cost": {
-          "cache_read": 0.4,
-          "cache_write": 5,
+          "cache_read": 0.5,
+          "cache_write": 6.25,
           "context_over_200k": {
-            "cache_read": 0.8,
-            "cache_write": 10,
-            "input": 8,
-            "output": 30
+            "cache_read": 1,
+            "cache_write": 12.5,
+            "input": 10,
+            "output": 45
           },
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "tiers": [
             {
-              "cache_read": 0.8,
-              "cache_write": 10,
-              "input": 8,
-              "output": 30,
+              "cache_read": 1,
+              "cache_write": 12.5,
+              "input": 10,
+              "output": 45,
               "tier": {
                 "size": 272000,
                 "type": "context"
@@ -15065,10 +15158,10 @@
           "modes": {
             "fast": {
               "cost": {
-                "cache_read": 0.8,
-                "cache_write": 10,
-                "input": 8,
-                "output": 40
+                "cache_read": 1,
+                "cache_write": 12.5,
+                "input": 10,
+                "output": 60
               },
               "provider": {
                 "body": {
@@ -15078,10 +15171,10 @@
             },
             "flex": {
               "cost": {
-                "cache_read": 0.2,
-                "cache_write": 2.5,
-                "input": 2,
-                "output": 10
+                "cache_read": 0.25,
+                "cache_write": 3.125,
+                "input": 2.5,
+                "output": 15
               },
               "provider": {
                 "body": {
@@ -16338,22 +16431,22 @@
         "attachment": true,
         "canonical_model_id": "openai/gpt-5.6-sol",
         "cost": {
-          "cache_read": 0.4,
-          "cache_write": 5,
+          "cache_read": 0.5,
+          "cache_write": 6.25,
           "context_over_200k": {
-            "cache_read": 0.8,
-            "cache_write": 10,
-            "input": 8,
-            "output": 30
+            "cache_read": 1,
+            "cache_write": 12.5,
+            "input": 10,
+            "output": 45
           },
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "tiers": [
             {
-              "cache_read": 0.8,
-              "cache_write": 10,
-              "input": 8,
-              "output": 30,
+              "cache_read": 1,
+              "cache_write": 12.5,
+              "input": 10,
+              "output": 45,
               "tier": {
                 "size": 272000,
                 "type": "context"
@@ -16452,72 +16545,6 @@
         "structured_output": true,
         "temperature": false,
         "tool_call": true
-      },
-      "gpt-image-1-mini": {
-        "attachment": true,
-        "description": "プロンプト主導の生成、編集、ビジュアルデザインワークフロー向けの画像モデル",
-        "family": "gpt-image-mini",
-        "id": "gpt-image-1-mini",
-        "last_updated": "2025-09-26",
-        "limit": {
-          "context": 0,
-          "input": 0,
-          "output": 0
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text",
-            "image"
-          ]
-        },
-        "name": "gpt-image-1-mini",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2025-09-26",
-        "status": "deprecated",
-        "temperature": false,
-        "tool_call": false,
-        "type": "image"
-      },
-      "gpt-image-1.5": {
-        "attachment": true,
-        "canonical_model_id": "openai/gpt-image-1.5",
-        "cost": {
-          "cache_read": 1.25,
-          "input": 5,
-          "output": 10
-        },
-        "description": "プロンプト主導の生成、編集、ビジュアルデザインワークフロー向けの画像モデル",
-        "family": "gpt-image",
-        "id": "gpt-image-1.5",
-        "last_updated": "2025-11-25",
-        "limit": {
-          "context": 0,
-          "input": 0,
-          "output": 0
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text",
-            "image"
-          ]
-        },
-        "name": "gpt-image-1.5",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2025-11-25",
-        "status": "deprecated",
-        "temperature": false,
-        "tool_call": false,
-        "type": "image"
       },
       "gpt-image-2": {
         "attachment": true,
@@ -17869,7 +17896,7 @@
         "interleaved": {
           "field": "reasoning_content"
         },
-        "last_updated": "2026-11-30",
+        "last_updated": "2026-12-01",
         "limit": {
           "context": 1000000,
           "input": 1000000,
@@ -17900,7 +17927,7 @@
             ]
           }
         ],
-        "release_date": "2026-11-30",
+        "release_date": "2026-12-01",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -18277,7 +18304,7 @@
         "interleaved": {
           "field": "reasoning_content"
         },
-        "last_updated": "2026-11-30",
+        "last_updated": "2026-12-01",
         "limit": {
           "context": 1000000,
           "input": 1000000,
@@ -18308,7 +18335,7 @@
             ]
           }
         ],
-        "release_date": "2026-11-30",
+        "release_date": "2026-12-01",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -18600,7 +18627,7 @@
         "interleaved": {
           "field": "reasoning_content"
         },
-        "last_updated": "2026-11-30",
+        "last_updated": "2026-12-01",
         "limit": {
           "context": 1000000,
           "input": 1000000,
@@ -18631,7 +18658,7 @@
             ]
           }
         ],
-        "release_date": "2026-11-30",
+        "release_date": "2026-12-01",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -18833,7 +18860,7 @@
         "interleaved": {
           "field": "reasoning_content"
         },
-        "last_updated": "2026-11-30",
+        "last_updated": "2026-12-01",
         "limit": {
           "context": 1000000,
           "input": 1000000,
@@ -18864,7 +18891,7 @@
             ]
           }
         ],
-        "release_date": "2026-11-30",
+        "release_date": "2026-12-01",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -21330,6 +21357,7 @@
           }
         ],
         "release_date": "2025-04-29",
+        "status": "deprecated",
         "temperature": true,
         "tool_call": true
       },
@@ -21361,6 +21389,7 @@
         "open_weights": true,
         "reasoning": false,
         "release_date": "2026-02-24",
+        "status": "deprecated",
         "temperature": true,
         "tool_call": false
       },
@@ -21572,6 +21601,7 @@
         "open_weights": true,
         "reasoning": false,
         "release_date": "2026-02-26",
+        "status": "deprecated",
         "temperature": true,
         "tool_call": false
       },
@@ -22011,6 +22041,7 @@
           }
         ],
         "release_date": "2026-06-04",
+        "status": "deprecated",
         "temperature": true,
         "tool_call": true
       },
@@ -22048,6 +22079,7 @@
           }
         ],
         "release_date": "2026-06-04",
+        "status": "deprecated",
         "temperature": true,
         "tool_call": true
       },
@@ -22305,6 +22337,7 @@
           }
         ],
         "release_date": "2025-08-05",
+        "status": "deprecated",
         "temperature": true,
         "tool_call": true
       },
@@ -22352,6 +22385,7 @@
           }
         ],
         "release_date": "2026-07-15",
+        "status": "deprecated",
         "temperature": true,
         "tool_call": true
       },
@@ -22728,6 +22762,7 @@
           }
         ],
         "release_date": "2026-07-15",
+        "status": "deprecated",
         "temperature": true,
         "tool_call": true
       },
@@ -25161,7 +25196,7 @@
         "knowledge": "2025-04",
         "last_updated": "2025-09-30",
         "limit": {
-          "context": 204800,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -25202,7 +25237,7 @@
         "knowledge": "2025-04",
         "last_updated": "2025-12-08",
         "limit": {
-          "context": 128000,
+          "context": 131072,
           "output": 32768
         },
         "modalities": {
@@ -25244,7 +25279,7 @@
         },
         "last_updated": "2025-12-08",
         "limit": {
-          "context": 128000,
+          "context": 131072,
           "output": 32768
         },
         "modalities": {
@@ -25287,7 +25322,7 @@
         "knowledge": "2025-04",
         "last_updated": "2025-12-22",
         "limit": {
-          "context": 204800,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -25328,7 +25363,7 @@
         "knowledge": "2025-04",
         "last_updated": "2026-01-19",
         "limit": {
-          "context": 200000,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -25369,7 +25404,7 @@
         "knowledge": "2025-04",
         "last_updated": "2026-01-19",
         "limit": {
-          "context": 200000,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -25409,7 +25444,7 @@
         },
         "last_updated": "2026-02-12",
         "limit": {
-          "context": 204800,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -25449,7 +25484,7 @@
         },
         "last_updated": "2026-03-16",
         "limit": {
-          "context": 200000,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -25490,7 +25525,7 @@
         },
         "last_updated": "2026-04-07",
         "limit": {
-          "context": 200000,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -25755,6 +25790,55 @@
         "temperature": true,
         "tool_call": true
       },
+      "glm-5.4": {
+        "attachment": true,
+        "canonical_model_id": "zhipuai/glm-5.4",
+        "cost": {
+          "cache_read": 0.26,
+          "cache_write": 0,
+          "input": 1.4,
+          "output": 4.4
+        },
+        "description": "コーディング、エージェント、複雑なプロジェクト遂行向けのマルチモーダルGLMフラッグシップモデル",
+        "family": "glm",
+        "id": "glm-5.4",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-11-23",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.4",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-23",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "glm-5v-turbo": {
         "attachment": true,
         "canonical_model_id": "zhipuai/glm-5v-turbo",
@@ -25772,7 +25856,7 @@
         },
         "last_updated": "2026-04-01",
         "limit": {
-          "context": 200000,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -25833,7 +25917,7 @@
         "knowledge": "2025-04",
         "last_updated": "2025-12-22",
         "limit": {
-          "context": 204800,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -25874,7 +25958,7 @@
         },
         "last_updated": "2026-03-16",
         "limit": {
-          "context": 200000,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -26416,7 +26500,7 @@
         "knowledge": "2025-04",
         "last_updated": "2025-09-30",
         "limit": {
-          "context": 204800,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -26469,7 +26553,7 @@
         "knowledge": "2025-04",
         "last_updated": "2025-12-08",
         "limit": {
-          "context": 128000,
+          "context": 131072,
           "output": 32768
         },
         "modalities": {
@@ -26511,7 +26595,7 @@
         },
         "last_updated": "2025-12-08",
         "limit": {
-          "context": 128000,
+          "context": 131072,
           "output": 32768
         },
         "modalities": {
@@ -26566,7 +26650,7 @@
         "knowledge": "2025-04",
         "last_updated": "2025-12-22",
         "limit": {
-          "context": 204800,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -26608,7 +26692,7 @@
         "knowledge": "2025-04",
         "last_updated": "2026-01-19",
         "limit": {
-          "context": 200000,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -26650,7 +26734,7 @@
         "knowledge": "2025-04",
         "last_updated": "2026-01-19",
         "limit": {
-          "context": 200000,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -26702,7 +26786,7 @@
         },
         "last_updated": "2026-02-12",
         "limit": {
-          "context": 204800,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -26754,7 +26838,7 @@
         },
         "last_updated": "2026-04-07",
         "limit": {
-          "context": 200000,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {
@@ -27023,6 +27107,55 @@
         "temperature": true,
         "tool_call": true
       },
+      "glm-5.4": {
+        "attachment": true,
+        "canonical_model_id": "zhipuai/glm-5.4",
+        "cost": {
+          "cache_read": 0.29879,
+          "cache_write": 0,
+          "input": 1.19516,
+          "output": 4.18306
+        },
+        "description": "コーディング、エージェント、複雑なプロジェクト遂行向けのマルチモーダルGLMフラッグシップモデル",
+        "family": "glm",
+        "id": "glm-5.4",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-11-23",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.4",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-23",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "glm-5v-turbo": {
         "attachment": true,
         "canonical_model_id": "zhipuai/glm-5v-turbo",
@@ -27052,7 +27185,7 @@
         },
         "last_updated": "2026-04-01",
         "limit": {
-          "context": 200000,
+          "context": 202752,
           "output": 131072
         },
         "modalities": {

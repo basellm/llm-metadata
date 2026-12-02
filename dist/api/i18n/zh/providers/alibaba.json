@@ -730,7 +730,6 @@
       "description": "Qwen 编程模型，面向软件智能体、代码仓库编辑与代码推理",
       "family": "qwen-coder-flash",
       "id": "qwen3-coder-flash",
-      "knowledge": "2025-04",
       "last_updated": "2025-07-28",
       "limit": {
         "context": 1000000,
@@ -803,7 +802,6 @@
       "description": "Qwen 视觉语言模型，面向视觉推理、文档理解与智能体任务",
       "family": "qwen-vl",
       "id": "qwen3-vl-30b-a3b",
-      "knowledge": "2025-04",
       "last_updated": "2025-04",
       "limit": {
         "context": 131072,
@@ -867,7 +865,6 @@
       "description": "Qwen 视觉语言模型，面向视觉推理、文档理解与智能体任务",
       "family": "qwen-vl-plus",
       "id": "qwen3-vl-plus",
-      "knowledge": "2025-04",
       "last_updated": "2025-09-23",
       "limit": {
         "context": 262144,
@@ -1107,6 +1104,81 @@
       "temperature": true,
       "tool_call": true
     },
+    "qwen3.5-omni-flash": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.5-omni-flash",
+      "cost": {
+        "input": 0.4,
+        "input_audio": 3,
+        "output": 2.2,
+        "output_audio": 11.9
+      },
+      "description": "更快速、成本更低的 Qwen3.5 omni 模型，支持文本、图像、音频和视频理解，并输出文本和语音",
+      "family": "qwen-omni-flash",
+      "id": "qwen3.5-omni-flash",
+      "last_updated": "2026-03-30",
+      "limit": {
+        "context": 262144,
+        "input": 196608,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text",
+          "audio"
+        ]
+      },
+      "name": "Qwen3.5 Omni Flash",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-03-30",
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen3.5-omni-plus": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.5-omni-plus",
+      "cost": {
+        "input": 1.4,
+        "input_audio": 11,
+        "output": 8.3,
+        "output_audio": 44
+      },
+      "description": "Qwen3.5 omni 模型，支持文本、图像、音频和视频理解，并输出文本和语音",
+      "family": "qwen-omni",
+      "id": "qwen3.5-omni-plus",
+      "last_updated": "2026-03-30",
+      "limit": {
+        "context": 262144,
+        "input": 196608,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text",
+          "audio"
+        ]
+      },
+      "name": "Qwen3.5 Omni Plus",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-03-30",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "qwen3.5-plus": {
       "attachment": true,
       "cost": {
@@ -1134,7 +1206,6 @@
       "description": "Qwen 视觉语言模型，面向视觉推理、文档理解与智能体任务",
       "family": "qwen-plus",
       "id": "qwen3.5-plus",
-      "knowledge": "2025-04",
       "last_updated": "2026-02-16",
       "limit": {
         "context": 1000000,
@@ -1336,7 +1407,6 @@
       "description": "早期版本的 Qwen 多模态主力模型，面向百万 token 的智能体与文档任务",
       "family": "qwen-plus",
       "id": "qwen3.6-plus",
-      "knowledge": "2025-04",
       "last_updated": "2026-04-02",
       "limit": {
         "context": 1000000,
@@ -1510,7 +1580,6 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "knowledge": "2025-04",
       "last_updated": "2026-06-04",
       "limit": {
         "context": 1000000,
