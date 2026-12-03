@@ -445,6 +445,193 @@
       "temperature": true,
       "tool_call": true
     },
+    "glm-5.3-flashx": {
+      "attachment": true,
+      "canonical_model_id": "zhipuai/glm-5.3-flashx",
+      "cost": {
+        "cache_read": 0.075,
+        "input": 0.37,
+        "output": 1.25
+      },
+      "description": "GLM-5.3-Flash 的高速服务版本，面向编程与智能体工作流",
+      "family": "glm-flash",
+      "id": "glm-5.3-flashx",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-09-18",
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-5.3-FlashX",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-09-18",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "glm-5.4": {
+      "attachment": true,
+      "canonical_model_id": "zhipuai/glm-5.4",
+      "cost": {
+        "cache_read": 0.26,
+        "input": 1.4,
+        "output": 4.4
+      },
+      "description": "面向编码、智能体和复杂项目交付的多模态 GLM 旗舰模型",
+      "family": "glm",
+      "id": "glm-5.4",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-11-23",
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-5.4",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-23",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "hy-mt3-lite": {
+      "attachment": false,
+      "canonical_model_id": "tencent/hy-mt3-1.8b",
+      "cost": {
+        "input": 0.044,
+        "output": 0.177
+      },
+      "description": "Tencent Hy 第三代 1.8B 稠密翻译模型，支持 102 种语言",
+      "family": "hy-mt",
+      "id": "hy-mt3-lite",
+      "last_updated": "2026-11-24",
+      "limit": {
+        "context": 8192,
+        "input": 4096,
+        "output": 4096
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Hy-MT3 Lite",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-11-24",
+      "temperature": true,
+      "tool_call": false
+    },
+    "hy-mt3-plus": {
+      "attachment": false,
+      "canonical_model_id": "tencent/hy-mt3-7b",
+      "cost": {
+        "input": 0.074,
+        "output": 0.295
+      },
+      "description": "Tencent Hy 第三代 7B 稠密翻译模型，支持 102 种语言",
+      "family": "hy-mt",
+      "id": "hy-mt3-plus",
+      "last_updated": "2026-11-24",
+      "limit": {
+        "context": 8192,
+        "input": 4096,
+        "output": 4096
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Hy-MT3 Plus",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-11-24",
+      "temperature": true,
+      "tool_call": false
+    },
+    "hy-mt3-pro": {
+      "attachment": false,
+      "canonical_model_id": "tencent/hy-mt3-30b-a3b",
+      "cost": {
+        "input": 0.074,
+        "output": 0.295
+      },
+      "description": "Tencent Hy 第三代 30B 总参数、3B 激活参数的混合专家翻译模型，支持 102 种语言",
+      "family": "hy-mt",
+      "id": "hy-mt3-pro",
+      "last_updated": "2026-11-24",
+      "limit": {
+        "context": 8192,
+        "input": 4096,
+        "output": 4096
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Hy-MT3 Pro",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-11-24",
+      "temperature": true,
+      "tool_call": false
+    },
     "hy3": {
       "attachment": false,
       "canonical_model_id": "tencent/hy3",
@@ -1101,7 +1288,7 @@
       "last_updated": "2026-06-01",
       "limit": {
         "context": 1048576,
-        "output": 512000
+        "output": 524288
       },
       "modalities": {
         "input": [
@@ -1142,7 +1329,7 @@
       "last_updated": "2026-10-19",
       "limit": {
         "context": 1000000,
-        "output": 512000
+        "output": 524288
       },
       "modalities": {
         "input": [
@@ -1170,6 +1357,103 @@
         }
       ],
       "release_date": "2026-10-19",
+      "temperature": true,
+      "tool_call": true
+    },
+    "minimax-m4": {
+      "attachment": true,
+      "canonical_model_id": "minimax/MiniMax-M4",
+      "cost": {
+        "cache_read": 0.05,
+        "input": 0.8,
+        "output": 3.1
+      },
+      "description": "MiniMax 旗舰级原生多模态模型，适用于长程编码和智能体任务",
+      "family": "minimax-m",
+      "id": "minimax-m4",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-03",
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MiniMax-M4",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-03",
+      "temperature": false,
+      "tool_call": true
+    },
+    "step-5": {
+      "attachment": true,
+      "canonical_model_id": "stepfun/step-5",
+      "cost": {
+        "cache_read": 0.09888,
+        "input": 0.98883,
+        "output": 2.66985
+      },
+      "description": "StepFun 的旗舰模型，适用于智能体工作、编码和专业任务，支持原生文本、图像和视频输入，并提供 1M-token 上下文窗口",
+      "family": "step",
+      "id": "step-5",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1000000,
+        "input": 1000000,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Step 5",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-01",
+      "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
