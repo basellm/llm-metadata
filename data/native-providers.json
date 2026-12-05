@@ -21,7 +21,11 @@
     "meta": { "lobeIcon": "Meta.Color" },
     "llama": { "lobeIcon": "Meta.Color", "notes": "Meta's first-party Llama API (api.llama.com)." },
     "xai": { "lobeIcon": "XAI" },
-    "mistral": { "lobeIcon": "Mistral.Color" },
+    "mistral": {
+      "lobeIcon": "Mistral.Color",
+      "excludeModels": ["^deepseek", "^zai-glm"],
+      "notes": "Hosted third-party models excluded."
+    },
     "cohere": { "lobeIcon": "Cohere.Color" },
     "perplexity": { "lobeIcon": "Perplexity.Color" },
     "deepseek": {
@@ -31,7 +35,7 @@
     "alibaba": {
       "priority": 30,
       "lobeIcon": "Qwen.Color",
-      "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab"],
+      "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab", "^antdigital/", "^siliconflow/", "^stepfun/", "^xiaomi/", "^zhipu/"],
       "thinkingToggle": { "param": "enable_thinking", "value": true },
       "notes": "International Model Studio endpoint; hosted third-party models excluded. Hybrid Qwen models bill thinking-mode output at the reasoning price when enable_thinking=true."
     },
@@ -39,7 +43,7 @@
       "priority": 20,
       "lobeIcon": "Qwen.Color",
       "currency": "CNY",
-      "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab"],
+      "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab", "^antdigital/", "^siliconflow/", "^stepfun/", "^xiaomi/", "^zhipu/"],
       "thinkingToggle": { "param": "enable_thinking", "value": true },
       "notes": "Bailian (China) bills in CNY; upstream figures are USD conversions until per-model CNY overrides land."
     },
@@ -47,7 +51,7 @@
       "priority": 5,
       "lobeIcon": "Qwen.Color",
       "subscription": true,
-      "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab"],
+      "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab", "^antdigital/", "^siliconflow/", "^stepfun/", "^xiaomi/", "^zhipu/"],
       "thinkingToggle": { "param": "enable_thinking", "value": true }
     },
     "alibaba-coding-plan-cn": {
@@ -55,14 +59,14 @@
       "lobeIcon": "Qwen.Color",
       "currency": "CNY",
       "subscription": true,
-      "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab"],
+      "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab", "^antdigital/", "^siliconflow/", "^stepfun/", "^xiaomi/", "^zhipu/"],
       "thinkingToggle": { "param": "enable_thinking", "value": true }
     },
     "alibaba-token-plan": {
       "priority": 3,
       "lobeIcon": "Qwen.Color",
       "subscription": true,
-      "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab"],
+      "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab", "^antdigital/", "^siliconflow/", "^stepfun/", "^xiaomi/", "^zhipu/"],
       "thinkingToggle": { "param": "enable_thinking", "value": true }
     },
     "alibaba-token-plan-cn": {
@@ -70,7 +74,7 @@
       "lobeIcon": "Qwen.Color",
       "currency": "CNY",
       "subscription": true,
-      "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab"],
+      "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab", "^antdigital/", "^siliconflow/", "^stepfun/", "^xiaomi/", "^zhipu/"],
       "thinkingToggle": { "param": "enable_thinking", "value": true }
     },
     "moonshotai": {
@@ -107,7 +111,7 @@
       "priority": 20,
       "lobeIcon": "Doubao.Color",
       "currency": "CNY",
-      "excludeModels": ["^deepseek", "^glm"],
+      "excludeModels": ["^deepseek", "^glm", "^kimi", "^minimax"],
       "notes": "ByteDance's Volcengine Ark (China); keeps only Doubao Seed models. CNY overrides follow the official Ark price list."
     },
     "volcengine-coding-plan": {
@@ -121,14 +125,22 @@
       "priority": 20,
       "lobeIcon": "Hunyuan.Color",
       "currency": "CNY",
-      "notes": "Pay-as-you-go TokenHub platform endpoint (not the Token Plan subscription)."
+      "excludeModels": ["^deepseek", "^glm", "^kimi", "^mimo", "^minimax", "^step"],
+      "notes": "Pay-as-you-go TokenHub platform endpoint (not the Token Plan subscription); keeps only Tencent's own Hunyuan models."
     },
-    "tencent-token-plan": { "priority": 10, "lobeIcon": "Hunyuan.Color", "currency": "CNY", "subscription": true },
+    "tencent-token-plan": {
+      "priority": 10,
+      "lobeIcon": "Hunyuan.Color",
+      "currency": "CNY",
+      "subscription": true,
+      "excludeModels": ["^deepseek", "^glm", "^kimi", "^mimo", "^minimax", "^step"],
+      "notes": "Keeps only Tencent's own Hunyuan models."
+    },
     "tencent-coding-plan": {
       "lobeIcon": "Hunyuan.Color",
       "currency": "CNY",
       "subscription": true,
-      "excludeModels": ["^deepseek", "^glm", "^kimi", "^minimax"],
+      "excludeModels": ["^deepseek", "^glm", "^kimi", "^mimo", "^minimax", "^step"],
       "notes": "Keeps only Tencent's own Hunyuan models."
     },
     "sensenova": {
@@ -141,7 +153,10 @@
     "bailing": { "lobeIcon": "AntGroup.Color", "currency": "CNY", "notes": "Ant Group Ling/Ring models (api.tbox.cn)." },
     "nova": { "lobeIcon": "Nova.Color", "notes": "Amazon's first-party Nova API (api.nova.amazon.com)." },
     "upstage": { "lobeIcon": "Upstage.Color" },
-    "sarvam": {},
+    "sarvam": {
+      "excludeModels": ["^deepseek"],
+      "notes": "Hosted third-party models excluded."
+    },
     "sakana": {},
     "thinkingmachines": {},
     "poolside": { "lobeIcon": "Poolside.Color" },
