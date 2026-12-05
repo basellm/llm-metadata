@@ -18,7 +18,9 @@
       "mimo-v2.6-flash": "tier(\"standard\", p * 0.15013085 + cr * 0.00300262 + c * 0.30026171)",
       "minimax-m-3-0": "len <= 512000 ? tier(\"0_512k\", p * 0.31527479 + cr * 0.06305496 + c * 1.26109917) : tier(\"512k_plus\", p * 0.63054959 + cr * 0.12610992 + c * 2.52219835)",
       "minimax-m3": "len <= 512000 ? tier(\"0_512k\", p * 0.31527479 + cr * 0.06305496 + c * 1.26109917) : tier(\"512k_plus\", p * 0.63054959 + cr * 0.12610992 + c * 2.52219835)",
-      "minimax-m3.1-flash": "tier(\"standard\", p * 0.149716 + cr * 0.014972 + c * 0.598865)"
+      "minimax-m3.1-flash": "tier(\"standard\", p * 0.149716 + cr * 0.014972 + c * 0.598865)",
+      "minimax-m4": "tier(\"standard\", p * 0.749235 + cr * 0.044954 + c * 2.996938)",
+      "step-5": "tier(\"standard\", p * 1.048928 + cr * 0.104893 + c * 2.996938)"
     },
     "billing_mode": {
       "deepseek-v4-pro-0813": "tiered_expr",
@@ -38,7 +40,9 @@
       "mimo-v2.6-flash": "tiered_expr",
       "minimax-m-3-0": "tiered_expr",
       "minimax-m3": "tiered_expr",
-      "minimax-m3.1-flash": "tiered_expr"
+      "minimax-m3.1-flash": "tiered_expr",
+      "minimax-m4": "tiered_expr",
+      "step-5": "tiered_expr"
     }
   },
   "message": "",

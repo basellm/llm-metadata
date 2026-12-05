@@ -735,6 +735,7 @@
       "reasoning": true,
       "reasoning_options": [],
       "release_date": "2026-06-12",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -1036,6 +1037,103 @@
         }
       ],
       "release_date": "2026-10-19",
+      "temperature": true,
+      "tool_call": true
+    },
+    "minimax-m4": {
+      "attachment": true,
+      "canonical_model_id": "minimax/MiniMax-M4",
+      "cost": {
+        "cache_read": 0.044954,
+        "input": 0.749235,
+        "output": 2.996938
+      },
+      "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
+      "family": "minimax-m",
+      "id": "minimax-m4",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-03",
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MiniMax-M4",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-03",
+      "temperature": false,
+      "tool_call": true
+    },
+    "step-5": {
+      "attachment": true,
+      "canonical_model_id": "stepfun/step-5",
+      "cost": {
+        "cache_read": 0.104893,
+        "input": 1.048928,
+        "output": 2.996938
+      },
+      "description": "StepFun's flagship model for agentic work, coding and professional tasks, with native text, image and video input and a 1M-token context window",
+      "family": "step",
+      "id": "step-5",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1000000,
+        "input": 1000000,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Step 5",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-01",
+      "structured_output": true,
       "temperature": true,
       "tool_call": true
     }

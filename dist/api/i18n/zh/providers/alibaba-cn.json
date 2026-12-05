@@ -64,6 +64,54 @@
       "temperature": true,
       "tool_call": true
     },
+    "ZHIPU/GLM-5.4": {
+      "attachment": true,
+      "canonical_model_id": "zhipuai/glm-5.4",
+      "cost": {
+        "cache_read": 0.299694,
+        "input": 1.198775,
+        "output": 4.195713
+      },
+      "description": "面向编码、智能体和复杂项目交付的多模态 GLM 旗舰模型",
+      "family": "glm",
+      "id": "ZHIPU/GLM-5.4",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-11-23",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-5.4",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-23",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "antdigital/Ling-3.1-flash": {
       "attachment": false,
       "canonical_model_id": "inclusionai/ling-3.1-flash",
@@ -1540,6 +1588,61 @@
         }
       ],
       "release_date": "2026-09-17",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen4-35b-a3b": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
+      "cost": {
+        "cache_read": 0.002997,
+        "cache_write": 0.074923,
+        "input": 0.059939,
+        "output": 0.359633
+      },
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+      "family": "qwen",
+      "id": "qwen4-35b-a3b",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 1000000,
+        "input": 991808,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B-A3B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh"
+          ]
+        },
+        {
+          "max": 262144,
+          "min": 1,
+          "type": "budget_tokens"
+        }
+      ],
+      "release_date": "2026-12-04",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
