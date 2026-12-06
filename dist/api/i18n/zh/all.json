@@ -1793,7 +1793,7 @@
           "input": 0.06,
           "output": 0.36
         },
-        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "description": "Qwen 4 小型 MoE（总计 35B，激活 3B），支持视觉、工具调用和推理",
         "family": "qwen",
         "id": "qwen4-35b-a3b",
         "interleaved": {
@@ -1916,6 +1916,51 @@
     "id": "alibaba-cn",
     "lobeIcon": "Qwen.Color",
     "models": {
+      "ZHIPU/GLM-5.3": {
+        "attachment": false,
+        "canonical_model_id": "zhipuai/glm-5.3",
+        "cost": {
+          "cache_read": 0.299373,
+          "input": 1.197492,
+          "output": 4.191221
+        },
+        "description": "GLM 旗舰模型，面向长程编程、智能体与复杂项目交付",
+        "family": "glm",
+        "id": "ZHIPU/GLM-5.3",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-08-14",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.3",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-08-14",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "ZHIPU/GLM-5.3-Flash": {
         "attachment": true,
         "canonical_model_id": "zhipuai/glm-5.3-flash",
@@ -1960,6 +2005,53 @@
           }
         ],
         "release_date": "2026-08-26",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "ZHIPU/GLM-5.3-FlashX": {
+        "attachment": true,
+        "canonical_model_id": "zhipuai/glm-5.3-flashx",
+        "cost": {
+          "cache_read": 0.085321,
+          "input": 0.299373,
+          "output": 1.047805
+        },
+        "description": "GLM-5.3-Flash 的高速服务版本，面向编程与智能体工作流",
+        "family": "glm-flash",
+        "id": "ZHIPU/GLM-5.3-FlashX",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-09-18",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.3-FlashX",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-09-18",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -3501,7 +3593,7 @@
           "input": 0.059939,
           "output": 0.359633
         },
-        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "description": "Qwen 4 小型 MoE（总计 35B，激活 3B），支持视觉、工具调用和推理",
         "family": "qwen",
         "id": "qwen4-35b-a3b",
         "interleaved": {
@@ -3783,6 +3875,53 @@
           }
         ],
         "release_date": "2026-05-29",
+        "temperature": true,
+        "tool_call": true
+      },
+      "stepfun/step-5": {
+        "attachment": true,
+        "canonical_model_id": "stepfun/step-5",
+        "cost": {
+          "cache_read": 0.104781,
+          "input": 1.047805,
+          "output": 2.99373
+        },
+        "description": "StepFun 的旗舰模型，适用于智能体工作、编码和专业任务，支持原生文本、图像和视频输入，并提供 1M-token 上下文窗口",
+        "family": "step",
+        "id": "stepfun/step-5",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-01",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Step 5",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        ],
+        "release_date": "2026-12-01",
         "temperature": true,
         "tool_call": true
       },
@@ -13912,7 +14051,7 @@
           "input": 0.06,
           "output": 0.36
         },
-        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "description": "Qwen 4 小型 MoE（总计 35B，激活 3B），支持视觉、工具调用和推理",
         "family": "qwen",
         "id": "morph-qwen4-35b-a3b",
         "interleaved": {
@@ -14149,7 +14288,7 @@
         },
         "family": "gpt",
         "id": "gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -14200,7 +14339,7 @@
         },
         "family": "gpt-mini",
         "id": "gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -14251,7 +14390,7 @@
         },
         "family": "gpt",
         "id": "gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -14286,7 +14425,7 @@
         "description": "GPT 模型，面向通用推理、写作、编程与工具辅助任务",
         "family": "gpt",
         "id": "gpt-4o-2024-08-06",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -14320,7 +14459,7 @@
         "description": "GPT 模型，面向通用推理、写作、编程与工具辅助任务",
         "family": "gpt",
         "id": "gpt-4o-2024-11-20",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-11-20",
         "limit": {
           "context": 128000,
@@ -14370,7 +14509,7 @@
         },
         "family": "gpt-mini",
         "id": "gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -17026,7 +17165,7 @@
         },
         "family": "o",
         "id": "o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -17070,7 +17209,7 @@
         "description": "高推理强度的 o3 档位，面向高难度技术推理与审慎作答",
         "family": "o-pro",
         "id": "o3-pro",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-06-10",
         "limit": {
           "context": 200000,
