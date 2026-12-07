@@ -45,7 +45,7 @@ export async function loadCatalog(paths) {
         data: filtered.data,
         excludedProviders: filtered.excludedProviders,
         excludedModels: filtered.excludedModels,
-        warnings: filtered.warnings,
+        warnings: [...processor.coverageWarnings(source, overrides), ...filtered.warnings],
         loader,
         processor,
         i18n,

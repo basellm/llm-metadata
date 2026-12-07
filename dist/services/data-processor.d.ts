@@ -30,6 +30,11 @@ export declare class DataProcessor {
     mapSourceToNormalized(source: SourceData): NormalizedData;
     /** 注入手动添加的提供商 */
     injectManualProviders(normalized: NormalizedData, overrides: OverrideConfig): NormalizedData;
+    /**
+     * 覆写与新增相对上游的失配：新增模型已被 models.dev 收录（不再生效，应删除），
+     * 覆写指向 models.dev 未收录的模型（不再生效，仍在售时应改为新增）。
+     */
+    coverageWarnings(source: SourceData, overrides: OverrideConfig): string[];
     /** 处理所有数据 */
     processAllData(normalized: NormalizedData, overrides: OverrideConfig, sourceProviderIds: Set<string>): NormalizedData;
     /**

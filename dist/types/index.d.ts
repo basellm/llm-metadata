@@ -101,7 +101,10 @@ export interface NativeProvidersConfig {
 /** 覆写配置 */
 export interface OverrideConfig {
     providers?: Record<string, Partial<ProviderBase>>;
+    /** 修正 models.dev 已收录的模型（data/overrides/models） */
     models?: Record<string, Partial<Model>>;
+    /** models.dev 未收录的模型（data/additions/models）；上游收录后让位于上游 */
+    additions?: Record<ModelKey, Partial<Model>>;
     /** 可选的文案本地化覆写 */
     i18n?: {
         providers?: Record<string, I18nOverrideEntity>;
