@@ -1,0 +1,300 @@
+{
+  "api": "https://api.kimi.com/coding/v1",
+  "billing": {
+    "owner": "moonshotai",
+    "priority": 4
+  },
+  "doc": "https://www.kimi.com/code/docs/en/kimi-code/models.html",
+  "env": [
+    "KIMI_API_KEY"
+  ],
+  "iconURL": "https://models.dev/logos/kimi-code-plan-cn.svg",
+  "id": "kimi-code-plan-cn",
+  "lobeIcon": "Kimi.Color",
+  "models": {
+    "k3": {
+      "attachment": true,
+      "canonical_model_id": "moonshotai/kimi-k3",
+      "cost": {
+        "cache_read": 0,
+        "cache_write": 0,
+        "input": 0,
+        "output": 0
+      },
+      "description": "1Mコンテキストと常時思考機能を備え、長期的なエージェント業務に対応するマルチモーダルKimiモデル",
+      "family": "kimi",
+      "id": "k3",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-07-16",
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-07-16",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "k3-256k": {
+      "attachment": true,
+      "canonical_model_id": "moonshotai/kimi-k3",
+      "cost": {
+        "cache_read": 0,
+        "cache_write": 0,
+        "input": 0,
+        "output": 0
+      },
+      "description": "256Kコンテキスト版のKimi K3、短いコーディングセッションでのトークン消費を削減",
+      "family": "kimi",
+      "id": "k3-256k",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-07-16",
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3-256K",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-07-16",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "k3.1-pro": {
+      "attachment": true,
+      "canonical_model_id": "moonshotai/kimi-k3.1-pro",
+      "cost": {
+        "cache_read": 0,
+        "cache_write": 0,
+        "input": 0,
+        "output": 0
+      },
+      "description": "100万トークンのコンテキストウィンドウと常時推論を備え、コーディング、3D制作、金融リサーチに対応するマルチモーダルKimiモデル",
+      "family": "kimi-pro",
+      "id": "k3.1-pro",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-10-23",
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3.1 Pro",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-10-23",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "k3.1-pro-highspeed": {
+      "attachment": true,
+      "canonical_model_id": "moonshotai/kimi-k3.1-pro-highspeed",
+      "cost": {
+        "cache_read": 0,
+        "cache_write": 0,
+        "input": 0,
+        "output": 0
+      },
+      "description": "1Mトークンのコンテキストウィンドウと常時推論を備え、より高速に提供されるKimi K3.1 Pro",
+      "family": "kimi-pro",
+      "id": "k3.1-pro-highspeed",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-10-23",
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3.1 Pro Highspeed",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-10-23",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "kimi-for-coding": {
+      "attachment": true,
+      "canonical_model_id": "moonshotai/kimi-k2.8-preview",
+      "cost": {
+        "cache_read": 0,
+        "cache_write": 0,
+        "input": 0,
+        "output": 0
+      },
+      "description": "より効率的な思考と最大1Mコンテキストを備えたKimiのコーディングモデル、Kimi Code経由で利用可能",
+      "family": "kimi",
+      "id": "kimi-for-coding",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-09-11",
+      "limit": {
+        "context": 1048576,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K2.8 Preview",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-09-11",
+      "temperature": false,
+      "tool_call": true
+    },
+    "kimi-for-coding-highspeed": {
+      "attachment": true,
+      "canonical_model_id": "moonshotai/kimi-k2.7-code-highspeed",
+      "cost": {
+        "cache_read": 0,
+        "cache_write": 0,
+        "input": 0,
+        "output": 0
+      },
+      "description": "インタラクティブな編集とコーディングエージェントのループ向けにレイテンシを低減したKimi Codeバリアント",
+      "family": "kimi-code",
+      "id": "kimi-for-coding-highspeed",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2025-01",
+      "last_updated": "2026-06-12",
+      "limit": {
+        "context": 262144,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi For Coding HighSpeed",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [],
+      "release_date": "2026-06-12",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    }
+  },
+  "name": "Kimi For Coding (kimi.com)",
+  "npm": "@ai-sdk/openai-compatible",
+  "subscription": true
+}
