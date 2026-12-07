@@ -126,7 +126,7 @@ export class DataLoader {
   }
 
   /**
-   * 加载目录化覆写（data/overrides/**）。每个文件对应唯一键：
+   * 加载目录化覆写（data/overrides/**）与新增模型（data/additions/models/**）。每个文件对应唯一键：
    * providers/<provider>.json、models/<provider>/<model>.json，
    * i18n/providers/<provider>.json、i18n/models/<provider>/<model>.json。
    */
@@ -136,10 +136,15 @@ export class DataLoader {
     for (const [id, value] of readJsonObjects(join(root, 'providers'))) {
       providers[id] = value as Partial<ProviderBase>;
     }
-    const models: Record<ModelKey, Partial<Model>> = {};
-    for (const [key, value] of readNestedJsonObjects(join(root, 'models'))) {
-      models[key] = sanitizeModelOverride(value);
-    }
+    const readModels = (dir: string): Record<ModelKey, Partial<Model>> => {
+      const out: Record<ModelKey, Partial<Model>> = {};
+      for (const [key, value] of readNestedJsonObjects(dir)) {
+        out[key] = sanitizeModelOverride(value);
+      }
+      return out;
+    };
+    const models = readModels(join(root, 'models'));
+    const additions = readModels(join(this.dataDir, 'additions', 'models'));
     const i18nProviders: Record<string, I18nOverrideEntity> = {};
     for (const [id, value] of readJsonObjects(join(root, 'i18n', 'providers'))) {
       i18nProviders[id] = sanitizeI18nEntity(value);
@@ -148,6 +153,11 @@ export class DataLoader {
     for (const [key, value] of readNestedJsonObjects(join(root, 'i18n', 'models'))) {
       i18nModels[key] = sanitizeI18nEntity(value);
     }
-    return { providers, models, i18n: { providers: i18nProviders, models: i18nModels } };
+    return {
+      providers,
+      models,
+      additions,
+      i18n: { providers: i18nProviders, models: i18nModels },
+    };
   }
 }
