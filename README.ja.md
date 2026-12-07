@@ -61,6 +61,7 @@ npm run build
 
 - `providers` — 許可リスト。未記載のプロバイダーはすべての出力（JSON API、NewAPI、VoAPI、Web UI）から除外され、過去の生成物もビルド時に `dist/api/` から削除されます。
 - `excludeModels` — 大文字小文字を区別しない正規表現。ネイティブプロバイダーのプラットフォームでホストされるサードパーティモデル（例: Alibaba 上で再販される DeepSeek モデル）を除外し、自社モデルのみを保持します。
+- `hfOrgs` — ベンダーがオープンウェイトを公開している HuggingFace 組織（大文字小文字を区別しない。例: `deepseek-ai`）。NewAPI メタデータ同期（`/api/newapi/models.json`）には、サードパーティのホストだけが提供するベンダーのオープンウェイトモデルも、ベンダーの名前とアイコンで掲載されます。対象となるモデル ID は、少なくとも 2 つの上流プロバイダーがこれらの組織の名前空間で掲載し（サードパーティのファインチューンを除外するため）、少なくとも 3 つがその ID をそのまま掲載し、その多くがオープンウェイトとしているものです。これらのエントリには機能タグと既定の説明が付きますが、価格は付きません。ホストの価格はベンダーの公式価格ではないためです。他の出力には含まれず、ネイティブプロバイダーが公開する ID を置き換えることもありません。件数は `manifest.json` の `stats.hostedModels` に記録されます。
 - `priority` — 同一ベンダーの複数エンドポイント（例: `zai` と `zhipuai`）間で同名モデルが競合した場合の解決に使用。集約 NewAPI 出力では値が大きい方が優先され、同値の場合はプロバイダー ID 順になります。`/api/newapi/providers/<id>/` 配下のプロバイダー別ファイルには常にそのプロバイダー自身の価格が保持されます。
 - `owner` — models.dev の `canonical_model_id` におけるそのエンドポイント自社モデルのベンダー接頭辞（既定はプロバイダー ID）。例: `zai` は `zhipuai`、`volcengine` は `bytedance-seed`。集約 NewAPI 出力では同名モデルは常にまずベンダー自身の従量課金エンドポイントに帰属し、`priority` は残りの候補の並び順にのみ使われます。そのため、サードパーティモデルをホストする高優先度のプラットフォーム（例: Tencent TokenHub 上の DeepSeek）がベンダーの公式価格を上書きすることはありません。競合するモデル ID をホスティング側が価格付けした場合は、ビルドがマニフェストの警告として報告します。
 - `currency` — エンドポイントの請求通貨（既定 `USD`）。プロバイダー JSON と `providers.json` に `currency` として出力されます。モデル価格との関係は [請求通貨](#請求通貨) を参照。
@@ -331,4 +332,5 @@ data/
 - モデル上書きの許可キー（サニタイズ対象）: `id`, `name`, `description`, `family`, `status`, `reasoning`, `tool_call`, `structured_output`, `attachment`, `temperature`, `knowledge`, `release_date`, `last_updated`, `open_weights`, `modalities`, `limit`, `cost`。`$comment` などのキーは破棄されるため、メンテナー用メモとして安全に使えます。
 - オーバーライドは models.dev が収録しているモデルを修正するものです。models.dev が収録していないモデル ID へのオーバーライドは無視され、`manifest.json` の警告に記録されます。
 - models.dev が収録していないモデルは、`data/additions/models/<provider>/<model>.json` に完全なエントリとして記述します。許可キーは同じです（例: `data/additions/models/minimax/MiniMax-H3.json`）。models.dev がそのモデル ID を収録していない間だけ公開され、収録後は models.dev のエントリが優先されます。その際、ビルドはこの追加ファイルを削除できると警告します。
+- `"aliasOf": "<モデル ID>"` を持つ追加モデルは、同じプロバイダーで models.dev が収録しているモデルについて、ベンダー自身のページが示すバージョン名または旧名です（例: `data/additions/models/deepseek/deepseek-v4-pro-0813.json`）。そのモデルの処理済みエントリ（価格を含む）を土台とするため、価格は models.dev とオーバーライドに追従します。ファイル内の他のフィールドはその上に適用されます。models.dev が対象モデルを収録しなくなると、このエイリアスは無視され、警告が出ます。
 - オーバーライドは `data/overrides/**`、追加モデルは `data/additions/models/**` から読み込みます。

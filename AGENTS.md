@@ -24,7 +24,9 @@ The README is the reference for the data model, billing expressions and override
   only goes stale at the next price change.
 - `data/overrides/models` corrects models that models.dev lists. A model that models.dev
   doesn't list goes in `data/additions/models`, and models.dev's entry replaces it as soon
-  as models.dev lists the same ID. Never add a model that models.dev already lists.
+  as models.dev lists the same ID. Never add a model that models.dev already lists. An ID
+  that the vendor's page gives as the version or former name of a listed model is an
+  addition with `aliasOf`, which takes that model's entry and price.
 - Only first-party providers are listed (`data/native-providers.json`). Aggregators,
   resellers and relays are out of scope.
 - A change that can touch pricing is compared with `price-diff` against a build of `main`,

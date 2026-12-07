@@ -114,17 +114,24 @@ export class DataProcessor {
       processedModels[modelId] = this.processModel(modelData, modelId, providerId, overrides);
     }
 
-    // 注入上游未收录的新增模型；上游一旦收录同 ID 模型即以上游为准
-    for (const [modelKey, addition] of Object.entries(overrides.additions || {})) {
+    // 注入上游未收录的新增模型；上游一旦收录同 ID 模型即以上游为准。
+    // 别名以同供应商上游模型处理后的条目为底，价格随上游变化而不复制
+    for (const [modelKey, { aliasOf, ...addition }] of Object.entries(overrides.additions || {})) {
       const [provId, modId] = modelKey.split('/') as [string, string];
       if (provId !== providerId || processedModels[modId]) continue;
 
-      const baseName = addition.name || modId;
-      const created: Model = {
-        id: modId,
-        name: baseName,
-        description: this.generateDefaultDescription(baseName, providerId),
-      };
+      let created: Model;
+      if (aliasOf !== undefined) {
+        if (!Object.hasOwn(provider.models || {}, aliasOf)) continue;
+        created = { ...structuredClone(processedModels[aliasOf]!), id: modId };
+      } else {
+        const baseName = addition.name || modId;
+        created = {
+          id: modId,
+          name: baseName,
+          description: this.generateDefaultDescription(baseName, providerId),
+        };
+      }
       processedModels[modId] = this.applyEnglishI18n(
         this.applyModelOverride(created, addition),
         overrides.i18n?.models?.[modelKey as ModelKey],
@@ -173,6 +180,7 @@ export class DataProcessor {
 
   /**
    * 覆写与新增相对上游的失配：新增模型已被 models.dev 收录（不再生效，应删除），
+   * 别名指向 models.dev 未收录的模型（不再生效），
    * 覆写指向 models.dev 未收录的模型（不再生效，仍在售时应改为新增）。
    */
   coverageWarnings(source: SourceData, overrides: OverrideConfig): string[] {
@@ -180,12 +188,22 @@ export class DataProcessor {
       const [providerId, modelId] = key.split('/') as [string, string];
       return Object.hasOwn(source[providerId]?.models ?? {}, modelId);
     };
+    const additions = Object.entries(overrides.additions ?? {});
     return [
-      ...Object.keys(overrides.additions ?? {})
-        .filter(listed)
+      ...additions
+        .filter(([key]) => listed(key))
         .map(
-          (key) =>
+          ([key]) =>
             `additions: ${key}: models.dev now lists this model, so the addition is ignored; delete data/additions/models/${key}.json`,
+        ),
+      ...additions
+        .filter(
+          ([key, { aliasOf }]) =>
+            aliasOf !== undefined && !listed(`${key.split('/')[0]}/${aliasOf}`),
+        )
+        .map(
+          ([key, { aliasOf }]) =>
+            `additions: ${key}: aliasOf "${aliasOf}" isn't a model models.dev lists for this provider, so the addition is ignored`,
         ),
       ...Object.keys(overrides.models ?? {})
         .filter((key) => !listed(key))

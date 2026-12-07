@@ -103,6 +103,11 @@ export interface NativeProviderRule extends ProviderBillingRule {
   currency?: Currency;
   /** 订阅套餐端点（Token Plan / Coding Plan）：随供应商输出，Web UI 不列出 */
   subscription?: boolean;
+  /**
+   * 该厂商发布开放权重的 HuggingFace 组织（不区分大小写，如 "deepseek-ai"）。
+   * 第三方托管的同名模型据此归属该厂商，仅进入 NewAPI 元数据同步、不含价格。
+   */
+  hfOrgs?: string[];
   /** 维护备注（构建时忽略） */
   notes?: string;
 }
@@ -115,13 +120,19 @@ export interface NativeProvidersConfig {
   providers: Record<string, NativeProviderRule>;
 }
 
+/**
+ * 新增模型。aliasOf 指向同一供应商在 models.dev 收录的模型 ID（官方注明的版本号或旧名），
+ * 新增模型以其处理后的条目为底（含价格），其余字段在其上覆写。
+ */
+export type ModelAddition = Partial<Model> & { aliasOf?: string };
+
 /** 覆写配置 */
 export interface OverrideConfig {
   providers?: Record<string, Partial<ProviderBase>>;
   /** 修正 models.dev 已收录的模型（data/overrides/models） */
   models?: Record<string, Partial<Model>>;
   /** models.dev 未收录的模型（data/additions/models）；上游收录后让位于上游 */
-  additions?: Record<ModelKey, Partial<Model>>;
+  additions?: Record<ModelKey, ModelAddition>;
   /** 可选的文案本地化覆写 */
   i18n?: {
     providers?: Record<string, I18nOverrideEntity>;
@@ -295,6 +306,8 @@ export interface BuildStats {
   models: number;
   excludedProviders: number;
   excludedModels: number;
+  /** 归属原生厂商、仅进入 NewAPI 元数据同步的第三方托管开放权重模型数 */
+  hostedModels: number;
   filesChanged: number;
   dryRun: boolean;
 }

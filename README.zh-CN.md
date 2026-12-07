@@ -61,6 +61,7 @@ npm run build
 
 - `providers`——白名单。未列出的供应商会从所有输出（JSON API、NewAPI、VoAPI、Web UI）中移除，其历史产物也会在构建时从 `dist/api/` 清理。
 - `excludeModels`——不区分大小写的正则，用于剔除原生供应商平台上托管的第三方模型（例如阿里平台上转售的 DeepSeek 模型），只保留自研模型。
+- `hfOrgs`——厂商发布开放权重的 HuggingFace 组织（不区分大小写，如 `deepseek-ai`）。NewAPI 元数据同步（`/api/newapi/models.json`）会额外列出该厂商只由第三方托管的开放权重模型，归属该厂商的名称和图标。一个模型 ID 需同时满足：至少两家上游供应商以这些组织的命名空间列出它（以此排除第三方微调），至少三家列出这个确切 ID，且其中多数标记为开放权重。这些条目带能力标签和默认描述，但不带价格，因为托管商的价格不是厂商的官方价。其他输出都不包含它们，它们也不会替换原生供应商已发布的 ID；`manifest.json` 的 `stats.hostedModels` 记录其数量。
 - `priority`——解决同一厂商多端点（如 `zai` 与 `zhipuai`）在聚合 NewAPI 输出中的同名模型冲突；数值大者胜出，相同时按供应商 ID 排序。`/api/newapi/providers/<id>/` 下的按供应商文件始终保留该供应商自己的价格。
 - `owner`——该端点自研模型在 models.dev `canonical_model_id` 中的厂商前缀（缺省为供应商 ID），例如 `zai` 为 `zhipuai`、`volcengine` 为 `bytedance-seed`。聚合 NewAPI 输出中同名模型始终先归属原厂的按量付费端点，`priority` 只对其余候选排序，因此托管第三方模型的高优先级平台（如腾讯 TokenHub 上的 DeepSeek）不会再覆盖原厂官方价格。若托管方仍为有冲突的模型 ID 定价，构建会在清单警告中报告。
 - `currency`——端点的结算货币（默认 `USD`），会作为 `currency` 字段输出到供应商 JSON 与 `providers.json`。与模型价格的关系见[结算货币](#结算货币)。
@@ -330,4 +331,5 @@ data/
 - 模型覆写字段白名单（会进行清洗）：`id`、`name`、`description`、`family`、`status`、`reasoning`、`tool_call`、`structured_output`、`attachment`、`temperature`、`knowledge`、`release_date`、`last_updated`、`open_weights`、`modalities`、`limit`、`cost`。`$comment` 等键会被丢弃，可安全用作维护备注。
 - 覆写只修正 models.dev 已收录的模型。指向 models.dev 未收录模型 ID 的覆写会被忽略，并列入 `manifest.json` 的警告。
 - models.dev 未收录的模型写入 `data/additions/models/<provider>/<model>.json`，作为完整条目，字段白名单相同（例如 `data/additions/models/minimax/MiniMax-H3.json`）。它只在 models.dev 未收录该模型 ID 时发布；models.dev 一旦收录，以 models.dev 的条目为准，构建会提示该新增文件可以删除。
+- 带 `"aliasOf": "<模型 ID>"` 的新增模型，是厂商官方页面为同一供应商下 models.dev 已收录模型给出的版本号或旧名（例如 `data/additions/models/deepseek/deepseek-v4-pro-0813.json`）。它以该模型处理后的条目为底（含价格），价格随 models.dev 与覆写变化；文件中的其他字段在其上覆写。models.dev 不再收录目标模型时，该别名被忽略并提示。
 - 覆写从 `data/overrides/**` 读取，新增模型从 `data/additions/models/**` 读取。

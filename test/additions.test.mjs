@@ -50,6 +50,24 @@ test('an override only corrects models that models.dev lists', () => {
   assert.equal(providers.acme.models.missing, undefined);
 });
 
+test('an alias carries the listed model it names, price included', () => {
+  const providers = processCatalog({
+    additions: { 'acme/listed-0813': { aliasOf: 'listed', name: 'Listed 0813' } },
+  });
+  const alias = providers.acme.models['listed-0813'];
+  assert.equal(alias.id, 'listed-0813');
+  assert.equal(alias.name, 'Listed 0813');
+  assert.deepEqual(alias.cost, providers.acme.models.listed.cost);
+  assert.notEqual(alias.cost, providers.acme.models.listed.cost);
+});
+
+test('an alias of a model models.dev does not list is ignored and reported', () => {
+  const overrides = { additions: { 'acme/orphan': { aliasOf: 'gone' } } };
+  assert.equal(processCatalog(overrides).acme.models.orphan, undefined);
+  const [warning] = processor.coverageWarnings(source, overrides);
+  assert.match(warning, /^additions: acme\/orphan: aliasOf "gone" isn't a model models\.dev lists/);
+});
+
 test('stale additions and orphaned overrides are reported', () => {
   const warnings = processor.coverageWarnings(source, {
     models: { 'acme/listed': {}, 'acme/gone': {} },
