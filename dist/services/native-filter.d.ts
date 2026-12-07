@@ -19,8 +19,13 @@ export declare class NativeFilter {
     private readonly excludePatterns;
     private readonly providerRules;
     private readonly providerCurrencies;
+    private readonly hfOrgOwners;
     private readonly configWarnings;
     constructor(config: NativeProvidersConfig | null);
+    /** 登记厂商的 HuggingFace 组织（小写）；非法值或已归属其他厂商的组织丢弃并警告 */
+    private registerHfOrgs;
+    /** HuggingFace 组织（小写）→ 发布其开放权重的原生供应商 ID */
+    getHfOrgOwners(): ReadonlyMap<string, string>;
     /** 校验供应商级计费规则，非法字段丢弃并警告 */
     private sanitizeBillingRule;
     /** 非 USD 货币兑美元汇率（每 1 USD 对应的货币数量） */

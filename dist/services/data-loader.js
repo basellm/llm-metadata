@@ -119,15 +119,18 @@ export class DataLoader {
         for (const [id, value] of readJsonObjects(join(root, 'providers'))) {
             providers[id] = value;
         }
-        const readModels = (dir) => {
-            const out = {};
-            for (const [key, value] of readNestedJsonObjects(dir)) {
-                out[key] = sanitizeModelOverride(value);
-            }
-            return out;
-        };
-        const models = readModels(join(root, 'models'));
-        const additions = readModels(join(this.dataDir, 'additions', 'models'));
+        const models = {};
+        for (const [key, value] of readNestedJsonObjects(join(root, 'models'))) {
+            models[key] = sanitizeModelOverride(value);
+        }
+        const additions = {};
+        for (const [key, value] of readNestedJsonObjects(join(this.dataDir, 'additions', 'models'))) {
+            const { aliasOf } = value;
+            additions[key] = {
+                ...sanitizeModelOverride(value),
+                ...(typeof aliasOf === 'string' && aliasOf && { aliasOf }),
+            };
+        }
         const i18nProviders = {};
         for (const [id, value] of readJsonObjects(join(root, 'i18n', 'providers'))) {
             i18nProviders[id] = sanitizeI18nEntity(value);

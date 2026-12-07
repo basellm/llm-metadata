@@ -14,6 +14,7 @@ export class NativeFilter {
     excludePatterns = new Map();
     providerRules = {};
     providerCurrencies = new Map();
+    hfOrgOwners = new Map();
     configWarnings = [];
     constructor(config) {
         this.config = config;
@@ -44,6 +45,7 @@ export class NativeFilter {
             if (rule.subscription !== undefined && typeof rule.subscription !== 'boolean') {
                 this.configWarnings.push(`native-providers: invalid subscription "${String(rule.subscription)}" for "${providerId}" (must be a boolean; ignored)`);
             }
+            this.registerHfOrgs(providerId, rule.hfOrgs);
         }
         for (const [currency, rate] of Object.entries(config.exchangeRates || {})) {
             if (currency.startsWith('$'))
@@ -59,6 +61,28 @@ export class NativeFilter {
                 this.configWarnings.push(`native-providers: "${providerId}" bills in ${currency} but exchangeRates.${currency} is missing (USD outputs will skip its prices)`);
             }
         }
+    }
+    /** 登记厂商的 HuggingFace 组织（小写）；非法值或已归属其他厂商的组织丢弃并警告 */
+    registerHfOrgs(providerId, orgs) {
+        if (orgs === undefined)
+            return;
+        if (!Array.isArray(orgs)) {
+            this.configWarnings.push(`native-providers: invalid hfOrgs for "${providerId}" (must be an array of organization names; ignored)`);
+            return;
+        }
+        for (const org of orgs) {
+            const key = typeof org === 'string' ? org.trim().toLowerCase() : '';
+            const owner = this.hfOrgOwners.get(key);
+            if (!key || key.includes('/') || (owner !== undefined && owner !== providerId)) {
+                this.configWarnings.push(`native-providers: invalid hfOrgs entry "${String(org)}" for "${providerId}" (must be a unique organization name; ignored)`);
+                continue;
+            }
+            this.hfOrgOwners.set(key, providerId);
+        }
+    }
+    /** HuggingFace 组织（小写）→ 发布其开放权重的原生供应商 ID */
+    getHfOrgOwners() {
+        return this.hfOrgOwners;
     }
     /** 校验供应商级计费规则，非法字段丢弃并警告 */
     sanitizeBillingRule(providerId, rule) {

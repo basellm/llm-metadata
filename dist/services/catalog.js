@@ -4,6 +4,7 @@ import { ensureDirSync } from '../utils/file-utils.js';
 import { stableStringify } from '../utils/object-utils.js';
 import { DataLoader } from './data-loader.js';
 import { DataProcessor } from './data-processor.js';
+import { collectHostedModels } from './hosted-models.js';
 import { I18nService } from './i18n-service.js';
 import { NativeFilter } from './native-filter.js';
 const SOURCE_URL = 'https://models.dev/api.json';
@@ -36,6 +37,7 @@ export async function loadCatalog(paths) {
     const filtered = nativeFilter.apply(processed);
     console.log(`Native filter: kept ${Object.keys(filtered.data.providers).length} provider(s), ` +
         `excluded ${filtered.excludedProviders} provider(s) and ${filtered.excludedModels} hosted model(s)`);
+    const hosted = processor.processAllData(collectHostedModels(source, filtered.data, nativeFilter.getHfOrgOwners()), {}, new Set());
     return {
         source,
         overrides,
@@ -43,6 +45,7 @@ export async function loadCatalog(paths) {
         nativeConfig,
         nativeFilter,
         data: filtered.data,
+        hosted,
         excludedProviders: filtered.excludedProviders,
         excludedModels: filtered.excludedModels,
         warnings: [...processor.coverageWarnings(source, overrides), ...filtered.warnings],

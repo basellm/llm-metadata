@@ -23,16 +23,12 @@ export class NewApiBuilder {
     /**
      * 构建 NewAPI 元数据同步载荷。
      * 同名模型跨供应商时归属唯一供应商（与价格配置同一归属顺序），无模型的供应商不输出。
+     * hosted 中的托管开放权重模型只补充原生供应商未发布的 ID。
      */
-    buildSyncPayload(allModelsData, tagMap) {
+    buildSyncPayload(allModelsData, tagMap, hosted) {
         const models = [];
         const vendorsWithModels = new Set();
-        const sources = rankModelSources(Object.values(allModelsData.providers).map(NewApiBuilder.asRatioConfigProvider));
-        for (const [modelId, [source]] of sources) {
-            const provider = source && allModelsData.providers[source.id];
-            const model = provider?.models[modelId];
-            if (!provider || !model)
-                continue;
+        const add = (provider, modelId, model) => {
             vendorsWithModels.add(provider.id);
             models.push({
                 model_name: modelId,
@@ -44,6 +40,22 @@ export class NewApiBuilder {
                 name_rule: 0,
                 icon: model.icon || provider.lobeIcon || '',
             });
+        };
+        const sources = rankModelSources(Object.values(allModelsData.providers).map(NewApiBuilder.asRatioConfigProvider));
+        for (const [modelId, [source]] of sources) {
+            const provider = source && allModelsData.providers[source.id];
+            const model = provider?.models[modelId];
+            if (provider && model)
+                add(provider, modelId, model);
+        }
+        const published = new Set(models.map((model) => model.model_name));
+        for (const provider of Object.values(hosted?.providers ?? {})) {
+            if (!allModelsData.providers[provider.id])
+                continue;
+            for (const [modelId, model] of Object.entries(provider.models)) {
+                if (!published.has(modelId))
+                    add(provider, modelId, model);
+            }
         }
         const vendors = [...vendorsWithModels]
             .sort((a, b) => a.localeCompare(b))

@@ -75,9 +75,9 @@ class Builder {
         return changes;
     }
     /** 写入 NewAPI 元数据同步载荷（vendors + models）并返回变更数 */
-    writeNewApiSync(outDir, builder, dataset, tagMap, dryRun) {
+    writeNewApiSync(outDir, builder, dataset, hosted, tagMap, dryRun) {
         ensureDirSync(outDir);
-        const payload = builder.buildSyncPayload(dataset, tagMap);
+        const payload = builder.buildSyncPayload(dataset, tagMap, hosted);
         let changes = 0;
         for (const [name, data] of [
             ['vendors.json', payload.vendors],
@@ -159,9 +159,10 @@ class Builder {
         const tagMapFor = (locale) => ({
             ...(catalog.i18n.getApiMessages(locale).capability_labels || {}),
         });
-        changes += this.writeNewApiSync(newapiDir, newApiBuilder, enData, tagMapFor('en'), dryRun);
+        const hostedFor = (locale) => catalog.processor.localizeNormalizedData(catalog.hosted, overrides, locale).data;
+        changes += this.writeNewApiSync(newapiDir, newApiBuilder, enData, hostedFor('en'), tagMapFor('en'), dryRun);
         for (const [locale, dataset] of localized) {
-            changes += this.writeNewApiSync(join(i18nDir, locale, 'newapi'), newApiBuilder, dataset, tagMapFor(locale), dryRun);
+            changes += this.writeNewApiSync(join(i18nDir, locale, 'newapi'), newApiBuilder, dataset, hostedFor(locale), tagMapFor(locale), dryRun);
         }
         // NewAPI 价格配置（聚合 + 按供应商，并清理已被过滤供应商的目录）
         const priceConfig = newApiBuilder.buildPriceConfig(allModelsData);
@@ -220,6 +221,7 @@ class Builder {
                 models: indexes.models.length,
                 excludedProviders: catalog.excludedProviders,
                 excludedModels: catalog.excludedModels,
+                hostedModels: Object.values(catalog.hosted.providers).reduce((sum, provider) => sum + Object.keys(provider.models).length, 0),
                 filesChanged: changes,
                 dryRun,
             },

@@ -32,6 +32,7 @@ export declare class DataProcessor {
     injectManualProviders(normalized: NormalizedData, overrides: OverrideConfig): NormalizedData;
     /**
      * 覆写与新增相对上游的失配：新增模型已被 models.dev 收录（不再生效，应删除），
+     * 别名指向 models.dev 未收录的模型（不再生效），
      * 覆写指向 models.dev 未收录的模型（不再生效，仍在售时应改为新增）。
      */
     coverageWarnings(source: SourceData, overrides: OverrideConfig): string[];

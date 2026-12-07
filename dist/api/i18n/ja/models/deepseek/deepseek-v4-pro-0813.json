@@ -1,0 +1,105 @@
+{
+  "attachment": false,
+  "canonical_model_id": "deepseek/deepseek-v4-pro-0813",
+  "cost": {
+    "cache_read": 0.022,
+    "currency_options": {
+      "CNY": {
+        "cache_read": 0.15,
+        "input": 4.5,
+        "output": 13.5,
+        "reasoning": 13.5,
+        "schedule": {
+          "fallback": "off_peak",
+          "timezone": "UTC",
+          "windows": [
+            {
+              "cache_read": 0.3,
+              "hours": [
+                "01:00-04:00",
+                "06:00-10:00"
+              ],
+              "input": 9,
+              "name": "peak",
+              "output": 27,
+              "reasoning": 27,
+              "weekdays": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "input": 0.66,
+    "output": 1.98,
+    "reasoning": 1.98,
+    "schedule": {
+      "fallback": "off_peak",
+      "timezone": "UTC",
+      "windows": [
+        {
+          "cache_read": 0.044,
+          "hours": [
+            "01:00-04:00",
+            "06:00-10:00"
+          ],
+          "input": 1.32,
+          "name": "peak",
+          "output": 3.96,
+          "reasoning": 3.96,
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    }
+  },
+  "description": "100 万トークンのコンテキストと思考／非思考モードに対応した DeepSeek V4 Pro のスナップショット",
+  "family": "deepseek-pro",
+  "id": "deepseek-v4-pro-0813",
+  "interleaved": {
+    "field": "reasoning_content"
+  },
+  "last_updated": "2026-08-22",
+  "limit": {
+    "context": 1048576,
+    "output": 393216
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "DeepSeek-V4-Pro-0813",
+  "open_weights": true,
+  "reasoning": true,
+  "reasoning_options": [
+    {
+      "type": "toggle"
+    },
+    {
+      "type": "effort",
+      "values": [
+        "low",
+        "high",
+        "max"
+      ]
+    }
+  ],
+  "release_date": "2026-08-13",
+  "structured_output": true,
+  "temperature": true,
+  "tool_call": true
+}
