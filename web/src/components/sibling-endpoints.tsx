@@ -27,9 +27,7 @@ interface Sibling {
 }
 
 type SiblingsState =
-  | { status: 'loading' }
-  | { status: 'error' }
-  | { status: 'ready'; siblings: Sibling[] };
+  { status: 'loading' } | { status: 'error' } | { status: 'ready'; siblings: Sibling[] };
 
 /** 同一模型 ID 在其他已列出原生端点上的条目（地区版本），按供应商名排序 */
 function useSiblings(

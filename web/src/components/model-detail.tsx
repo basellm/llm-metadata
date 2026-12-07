@@ -67,12 +67,7 @@ const NUMERIC_CELL = 'text-right font-mono text-[13px] tabular-nums';
 /** 能力项：字段未定义（未知）时不展示，避免误报“不支持” */
 const FEATURES: ReadonlyArray<{
   field:
-    | 'reasoning'
-    | 'tool_call'
-    | 'structured_output'
-    | 'attachment'
-    | 'temperature'
-    | 'open_weights';
+    'reasoning' | 'tool_call' | 'structured_output' | 'attachment' | 'temperature' | 'open_weights';
   icon: LucideIcon;
   labelKey: MessageKey;
 }> = [

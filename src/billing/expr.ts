@@ -31,8 +31,7 @@ export type BillingExprUnit = 'token' | 'image';
 
 /** 生成结果：expr 为 null 表示该模型无法以表达式计费（原因见 warnings） */
 export type BillingExprResult =
-  | { expr: string; unit: BillingExprUnit; warnings: string[] }
-  | { expr: null; warnings: string[] };
+  { expr: string; unit: BillingExprUnit; warnings: string[] } | { expr: null; warnings: string[] };
 
 /** 含货币换算的生成结果 */
 export type ModelBillingExprResult = BillingExprResult & {
