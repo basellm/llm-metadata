@@ -71,6 +71,12 @@ export class NativeFilter {
             else
                 warn('priority', 'must be a number');
         }
+        if (rule.owner !== undefined) {
+            if (typeof rule.owner === 'string' && rule.owner)
+                sanitized.owner = rule.owner;
+            else
+                warn('owner', 'must be a non-empty string');
+        }
         if (rule.thinkingToggle !== undefined) {
             const { param, value } = rule.thinkingToggle ?? {};
             if (typeof param === 'string' &&

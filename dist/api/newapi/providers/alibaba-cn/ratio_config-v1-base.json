@@ -1,11 +1,6 @@
 {
   "data": {
     "billing_expr": {
-      "ZHIPU/GLM-5.3": "tier(\"standard\", p * 1.197492 + cr * 0.299373 + c * 4.191221)",
-      "ZHIPU/GLM-5.3-Flash": "tier(\"standard\", p * 0.11985 + cr * 0.034457 + c * 0.419476)",
-      "ZHIPU/GLM-5.3-FlashX": "tier(\"standard\", p * 0.299373 + cr * 0.085321 + c * 1.047805)",
-      "ZHIPU/GLM-5.4": "tier(\"standard\", p * 1.198775 + cr * 0.299694 + c * 4.195713)",
-      "antdigital/Ling-3.1-flash": "tier(\"standard\", p * 0.075031 + cr * 0.015006 + c * 0.225093)",
       "qwen-deep-research": "tier(\"standard\", p * 7.742 + c * 23.367)",
       "qwen-doc-turbo": "tier(\"standard\", p * 0.087 + c * 0.144)",
       "qwen-flash": "len <= 128000 ? tier(\"0_128k\", p * 0.022 + cr * 0.0044 + cc * 0.0275 + c * 0.216) : len <= 256000 ? tier(\"128k_256k\", p * 0.087 + cr * 0.0174 + cc * 0.10875 + c * 0.861) : tier(\"256k_plus\", p * 0.173 + cr * 0.0346 + cc * 0.21625 + c * 1.721)",
@@ -36,21 +31,9 @@
       "qwen3.8-omni-flash": "tier(\"standard\", p * 0.113 + cr * 0.014 + c * 0.382)",
       "qwen4-35b-a3b": "tier(\"standard\", p * 0.059939 + cr * 0.002997 + cc * 0.074923 + c * 0.359633)",
       "qwen4-max": "tier(\"standard\", p * 1.497163 + cr * 0.074858 + cc * 1.871454 + c * 4.491489)",
-      "siliconflow/deepseek-r1-0528": "tier(\"standard\", p * 0.5 + c * 2.18)",
-      "siliconflow/deepseek-v3-0324": "tier(\"standard\", p * 0.25 + c * 1)",
-      "siliconflow/deepseek-v3.1-terminus": "tier(\"standard\", p * 0.27 + c * 1)",
-      "siliconflow/deepseek-v3.2": "tier(\"standard\", p * 0.27 + c * 0.42)",
-      "stepfun/step-3.7-flash": "tier(\"standard\", p * 0.202247 + cr * 0.040449 + c * 1.213485)",
-      "stepfun/step-5": "tier(\"standard\", p * 1.047805 + cr * 0.104781 + c * 2.99373)",
-      "tongyi-intent-detect-v3": "tier(\"standard\", p * 0.058 + c * 0.144)",
-      "xiaomi/mimo-v2.6-pro-ultraspeed": "tier(\"standard\", p * 4.494387 + cr * 0.037453 + c * 8.988775)"
+      "tongyi-intent-detect-v3": "tier(\"standard\", p * 0.058 + c * 0.144)"
     },
     "billing_mode": {
-      "ZHIPU/GLM-5.3": "tiered_expr",
-      "ZHIPU/GLM-5.3-Flash": "tiered_expr",
-      "ZHIPU/GLM-5.3-FlashX": "tiered_expr",
-      "ZHIPU/GLM-5.4": "tiered_expr",
-      "antdigital/Ling-3.1-flash": "tiered_expr",
       "qwen-deep-research": "tiered_expr",
       "qwen-doc-turbo": "tiered_expr",
       "qwen-flash": "tiered_expr",
@@ -81,14 +64,7 @@
       "qwen3.8-omni-flash": "tiered_expr",
       "qwen4-35b-a3b": "tiered_expr",
       "qwen4-max": "tiered_expr",
-      "siliconflow/deepseek-r1-0528": "tiered_expr",
-      "siliconflow/deepseek-v3-0324": "tiered_expr",
-      "siliconflow/deepseek-v3.1-terminus": "tiered_expr",
-      "siliconflow/deepseek-v3.2": "tiered_expr",
-      "stepfun/step-3.7-flash": "tiered_expr",
-      "stepfun/step-5": "tiered_expr",
-      "tongyi-intent-detect-v3": "tiered_expr",
-      "xiaomi/mimo-v2.6-pro-ultraspeed": "tiered_expr"
+      "tongyi-intent-detect-v3": "tiered_expr"
     }
   },
   "message": "",

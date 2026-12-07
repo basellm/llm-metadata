@@ -13,7 +13,7 @@ export declare class NewApiBuilder {
     private static asRatioConfigProvider;
     /**
      * 构建 NewAPI 元数据同步载荷。
-     * 同名模型跨供应商时按优先级归属唯一供应商，无模型的供应商不输出。
+     * 同名模型跨供应商时归属唯一供应商（与价格配置同一归属顺序），无模型的供应商不输出。
      */
     buildSyncPayload(allModelsData: NormalizedData, tagMap?: Record<string, string>): NewApiSyncPayload;
     /** 构建 NewAPI 价格配置（可选按提供商过滤）：每个可定价模型一条 tiered_expr 表达式 */

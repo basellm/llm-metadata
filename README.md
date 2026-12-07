@@ -45,7 +45,7 @@ Catalog: `data/native-providers.json`
   "providers": {
     "openai": { "lobeIcon": "OpenAI", "cacheWrite12h": 2.5 },
     "anthropic": { "lobeIcon": "Claude.Color", "cacheWrite1h": 2 },
-    "zai": { "priority": 20, "lobeIcon": "ZAI" },
+    "zai": { "priority": 20, "owner": "zhipuai", "lobeIcon": "ZAI" },
     "zai-coding-plan": { "priority": 5, "lobeIcon": "ZAI", "subscription": true },
     "zhipuai": { "priority": 10, "lobeIcon": "Zhipu.Color", "currency": "CNY" },
     "alibaba": {
@@ -60,9 +60,10 @@ Catalog: `data/native-providers.json`
 - `providers` — allowlist. Providers not listed here are dropped from every output (JSON API, NewAPI, VoAPI, web UI), and their previously generated files are pruned from `dist/api/`.
 - `excludeModels` — case-insensitive regexes that drop third-party models hosted on a native provider (e.g., DeepSeek models resold on Alibaba's platform), keeping only the provider's own models.
 - `priority` — resolves model-ID conflicts across regional/plan endpoints of the same vendor (e.g., `zai` vs `zhipuai`) in the aggregated NewAPI outputs; the highest value wins, ties break by provider ID. Per-provider files under `/api/newapi/providers/<id>/` always keep that provider's own prices.
+- `owner` — the vendor prefix of the endpoint's own models in models.dev `canonical_model_id` (default: the provider ID), e.g. `zhipuai` for `zai`, `bytedance-seed` for `volcengine`. In the aggregated NewAPI outputs a model ID always goes to its owner's pay-as-you-go endpoints first, and `priority` only orders the remaining candidates, so a higher-priority platform hosting a third-party model (e.g., DeepSeek on Tencent TokenHub) can never override the vendor's official price. When a hosting provider still ends up pricing a contested model ID, the build reports it in the manifest warnings.
 - `currency` — the endpoint's billing currency (default `USD`); emitted as `currency` on the provider JSON and in `providers.json`. See [Billing currencies](#billing-currencies) for how it interacts with model prices.
 - `subscription` — marks a prepaid-plan endpoint (Token Plan / Coding Plan): usage is drawn down from a subscription quota, so the upstream per-token prices are `0` and carry no information. Emitted as `subscription: true` on the provider JSON and in `providers.json`; the web UI does not list these endpoints, while the JSON API and the NewAPI/VoAPI outputs keep them.
-- `priority`, `thinkingToggle`, `cacheWrite1h`, `cacheWrite12h` are also emitted together as `billing` on the provider JSON and in `providers.json`, so clients (including the web UI) can regenerate new-api expressions themselves.
+- `priority`, `owner`, `thinkingToggle`, `cacheWrite1h`, `cacheWrite12h` are also emitted together as `billing` on the provider JSON and in `providers.json`, so clients (including the web UI) can regenerate new-api expressions themselves.
 - `exchangeRates` — currency units per 1 USD, used to normalize non-USD costs (e.g., CNY) into the USD coefficients of NewAPI billing expressions and VoAPI prices. Models with an unknown currency are skipped from pricing outputs with a build warning.
 - `thinkingToggle` — request-body field (gjson path) and value that switch the provider's hybrid models into thinking mode. When a model's `cost.reasoning` differs from `cost.output`, the expression bills completion tokens at the reasoning price behind `param("<param>") == <value>`. Without it the output price applies and the build warns.
 - `cacheWrite1h` / `cacheWrite12h` — long-lived prompt-cache write price as a multiple of the same tier's input price (Anthropic and Kimi 1-hour TTL: 2; OpenAI GPT-5.6+ 12-hour TTL: 2.5). On models with a `cache_write` price (the short-lived write: Anthropic and Kimi 5 minutes, OpenAI 30 minutes) a `cc1h` / `cc12h` term is emitted next to `cc`, so every TTL is priced explicitly instead of through new-api's built-in fallback multiple; the model page lists these prices next to the cache write price. `cc12h` needs a new-api build that supports it; new-api fills `cc1h` only from Anthropic-format usage, so Kimi 1-hour writes are split out only on its Anthropic-compatible endpoint.

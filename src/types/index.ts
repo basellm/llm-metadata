@@ -16,6 +16,8 @@ export interface ModelBase {
   icon?: string;
   /** 模型系列（models.dev family，如 "qwen"、"claude-opus"） */
   family?: string;
+  /** models.dev 规范模型 ID（"<原厂>/<模型>"，如 "deepseek/deepseek-v4-pro"） */
+  canonical_model_id?: string;
   /** 生命周期状态（models.dev status，如 "deprecated"、"beta"）；缺省为正常可用 */
   status?: string;
   release_date?: string;

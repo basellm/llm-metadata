@@ -19,7 +19,7 @@
     },
     "google": { "lobeIcon": "Gemini.Color" },
     "meta": { "lobeIcon": "Meta.Color" },
-    "llama": { "lobeIcon": "Meta.Color", "notes": "Meta's first-party Llama API (api.llama.com)." },
+    "llama": { "owner": "meta", "lobeIcon": "Meta.Color", "notes": "Meta's first-party Llama API (api.llama.com)." },
     "xai": { "lobeIcon": "XAI" },
     "mistral": {
       "lobeIcon": "Mistral.Color",
@@ -41,6 +41,7 @@
     },
     "alibaba-cn": {
       "priority": 20,
+      "owner": "alibaba",
       "lobeIcon": "Qwen.Color",
       "currency": "CNY",
       "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab", "^antdigital/", "^siliconflow/", "^stepfun/", "^xiaomi/", "^zhipu/"],
@@ -49,6 +50,7 @@
     },
     "alibaba-coding-plan": {
       "priority": 5,
+      "owner": "alibaba",
       "lobeIcon": "Qwen.Color",
       "subscription": true,
       "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab", "^antdigital/", "^siliconflow/", "^stepfun/", "^xiaomi/", "^zhipu/"],
@@ -56,6 +58,7 @@
     },
     "alibaba-coding-plan-cn": {
       "priority": 4,
+      "owner": "alibaba",
       "lobeIcon": "Qwen.Color",
       "currency": "CNY",
       "subscription": true,
@@ -64,6 +67,7 @@
     },
     "alibaba-token-plan": {
       "priority": 3,
+      "owner": "alibaba",
       "lobeIcon": "Qwen.Color",
       "subscription": true,
       "excludeModels": ["^deepseek", "^glm", "^kimi", "^llama", "^meta-llama", "^minimax", "^moonshot", "^abab", "^antdigital/", "^siliconflow/", "^stepfun/", "^xiaomi/", "^zhipu/"],
@@ -71,6 +75,7 @@
     },
     "alibaba-token-plan-cn": {
       "priority": 2,
+      "owner": "alibaba",
       "lobeIcon": "Qwen.Color",
       "currency": "CNY",
       "subscription": true,
@@ -85,30 +90,32 @@
     },
     "moonshotai-cn": {
       "priority": 10,
+      "owner": "moonshotai",
       "lobeIcon": "Moonshot",
       "currency": "CNY",
       "cacheWrite1h": 2,
       "notes": "kimi-k3 1-hour prompt cache writes cost 2x base input (5-minute writes are the cache_write price). new-api splits out 1-hour writes only from Anthropic-format usage."
     },
-    "kimi-for-coding": { "priority": 5, "lobeIcon": "Kimi.Color", "subscription": true },
-    "zai": { "priority": 20, "lobeIcon": "ZAI", "notes": "Z.AI international endpoint; preferred USD pricing for GLM models." },
+    "kimi-for-coding": { "priority": 5, "owner": "moonshotai", "lobeIcon": "Kimi.Color", "subscription": true },
+    "zai": { "priority": 20, "owner": "zhipuai", "lobeIcon": "ZAI", "notes": "Z.AI international endpoint; preferred USD pricing for GLM models." },
     "zhipuai": { "priority": 10, "lobeIcon": "Zhipu.Color", "currency": "CNY" },
-    "zai-coding-plan": { "priority": 5, "lobeIcon": "ZAI", "subscription": true },
-    "zhipuai-coding-plan": { "priority": 4, "lobeIcon": "Zhipu.Color", "currency": "CNY", "subscription": true },
+    "zai-coding-plan": { "priority": 5, "owner": "zhipuai", "lobeIcon": "ZAI", "subscription": true },
+    "zhipuai-coding-plan": { "priority": 4, "owner": "zhipuai", "lobeIcon": "Zhipu.Color", "currency": "CNY", "subscription": true },
     "minimax": { "priority": 20, "lobeIcon": "Minimax.Color" },
-    "minimax-cn": { "priority": 10, "lobeIcon": "Minimax.Color", "currency": "CNY" },
-    "minimax-coding-plan": { "priority": 5, "lobeIcon": "Minimax.Color", "subscription": true },
-    "minimax-cn-coding-plan": { "priority": 4, "lobeIcon": "Minimax.Color", "currency": "CNY", "subscription": true },
-    "stepfun-ai": { "priority": 20, "lobeIcon": "Stepfun", "notes": "StepFun global endpoint." },
+    "minimax-cn": { "priority": 10, "owner": "minimax", "lobeIcon": "Minimax.Color", "currency": "CNY" },
+    "minimax-coding-plan": { "priority": 5, "owner": "minimax", "lobeIcon": "Minimax.Color", "subscription": true },
+    "minimax-cn-coding-plan": { "priority": 4, "owner": "minimax", "lobeIcon": "Minimax.Color", "currency": "CNY", "subscription": true },
+    "stepfun-ai": { "priority": 20, "owner": "stepfun", "lobeIcon": "Stepfun", "notes": "StepFun global endpoint." },
     "stepfun": { "priority": 10, "lobeIcon": "Stepfun", "currency": "CNY" },
-    "stepfun-ai-step-plan": { "priority": 5, "lobeIcon": "Stepfun", "subscription": true },
-    "stepfun-step-plan": { "priority": 4, "lobeIcon": "Stepfun", "currency": "CNY", "subscription": true },
+    "stepfun-ai-step-plan": { "priority": 5, "owner": "stepfun", "lobeIcon": "Stepfun", "subscription": true },
+    "stepfun-step-plan": { "priority": 4, "owner": "stepfun", "lobeIcon": "Stepfun", "currency": "CNY", "subscription": true },
     "xiaomi": { "priority": 20, "lobeIcon": "XiaomiMiMo" },
-    "xiaomi-token-plan-ams": { "lobeIcon": "XiaomiMiMo", "subscription": true },
-    "xiaomi-token-plan-cn": { "lobeIcon": "XiaomiMiMo", "currency": "CNY", "subscription": true },
-    "xiaomi-token-plan-sgp": { "lobeIcon": "XiaomiMiMo", "subscription": true },
+    "xiaomi-token-plan-ams": { "owner": "xiaomi", "lobeIcon": "XiaomiMiMo", "subscription": true },
+    "xiaomi-token-plan-cn": { "owner": "xiaomi", "lobeIcon": "XiaomiMiMo", "currency": "CNY", "subscription": true },
+    "xiaomi-token-plan-sgp": { "owner": "xiaomi", "lobeIcon": "XiaomiMiMo", "subscription": true },
     "volcengine": {
       "priority": 20,
+      "owner": "bytedance-seed",
       "lobeIcon": "Doubao.Color",
       "currency": "CNY",
       "excludeModels": ["^deepseek", "^glm", "^kimi", "^minimax"],
@@ -116,6 +123,7 @@
     },
     "volcengine-coding-plan": {
       "priority": 5,
+      "owner": "bytedance-seed",
       "lobeIcon": "Doubao.Color",
       "currency": "CNY",
       "subscription": true,
@@ -123,6 +131,7 @@
     },
     "tencent-tokenhub": {
       "priority": 20,
+      "owner": "tencent",
       "lobeIcon": "Hunyuan.Color",
       "currency": "CNY",
       "excludeModels": ["^deepseek", "^glm", "^kimi", "^mimo", "^minimax", "^step"],
@@ -130,6 +139,7 @@
     },
     "tencent-token-plan": {
       "priority": 10,
+      "owner": "tencent",
       "lobeIcon": "Hunyuan.Color",
       "currency": "CNY",
       "subscription": true,
@@ -137,6 +147,7 @@
       "notes": "Keeps only Tencent's own Hunyuan models."
     },
     "tencent-coding-plan": {
+      "owner": "tencent",
       "lobeIcon": "Hunyuan.Color",
       "currency": "CNY",
       "subscription": true,
@@ -149,9 +160,9 @@
       "excludeModels": ["^deepseek", "^glm", "^kimi"],
       "notes": "SenseTime's SenseNova platform (China); keeps only SenseNova models."
     },
-    "longcat": { "lobeIcon": "LongCat.Color" },
-    "bailing": { "lobeIcon": "AntGroup.Color", "currency": "CNY", "notes": "Ant Group Ling/Ring models (api.tbox.cn)." },
-    "nova": { "lobeIcon": "Nova.Color", "notes": "Amazon's first-party Nova API (api.nova.amazon.com)." },
+    "longcat": { "owner": "meituan", "lobeIcon": "LongCat.Color" },
+    "bailing": { "owner": "inclusionai", "lobeIcon": "AntGroup.Color", "currency": "CNY", "notes": "Ant Group Ling/Ring models (api.tbox.cn)." },
+    "nova": { "owner": "amazon", "lobeIcon": "Nova.Color", "notes": "Amazon's first-party Nova API (api.nova.amazon.com)." },
     "upstage": { "lobeIcon": "Upstage.Color" },
     "sarvam": {
       "excludeModels": ["^deepseek"],
@@ -163,6 +174,7 @@
     "inception": { "lobeIcon": "Inception" },
     "morph": { "lobeIcon": "Morph.Color" },
     "arcee": {
+      "owner": "arcee-ai",
       "lobeIcon": "Arcee",
       "excludeModels": ["^[^/]+/"],
       "notes": "Arcee's own Trinity models; namespaced third-party IDs (vendor/model) are hosted models."

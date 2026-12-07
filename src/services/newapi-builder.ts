@@ -1,7 +1,7 @@
 import type { NewApiDeployment } from '../billing/deployment.js';
 import {
   buildRatioConfig,
-  sortByPriority,
+  rankModelSources,
   type RatioConfigProvider,
   type RatioConfigResult,
 } from '../billing/ratio-config.js';
@@ -30,42 +30,40 @@ export class NewApiBuilder {
       id: provider.id,
       models: provider.models || {},
       ...(provider.billing ? { billing: provider.billing } : {}),
+      ...(provider.subscription ? { subscription: true } : {}),
     };
   }
 
   /**
    * 构建 NewAPI 元数据同步载荷。
-   * 同名模型跨供应商时按优先级归属唯一供应商，无模型的供应商不输出。
+   * 同名模型跨供应商时归属唯一供应商（与价格配置同一归属顺序），无模型的供应商不输出。
    */
   buildSyncPayload(
     allModelsData: NormalizedData,
     tagMap?: Record<string, string>,
   ): NewApiSyncPayload {
     const models: NewApiModel[] = [];
-    const claimedModels = new Set<string>();
     const vendorsWithModels = new Set<string>();
 
-    const ordered = sortByPriority(
+    const sources = rankModelSources(
       Object.values(allModelsData.providers).map(NewApiBuilder.asRatioConfigProvider),
     );
-    for (const { id: providerId } of ordered) {
-      const provider = allModelsData.providers[providerId];
-      for (const [modelId, model] of Object.entries(provider.models || {})) {
-        if (claimedModels.has(modelId)) continue;
-        claimedModels.add(modelId);
-        vendorsWithModels.add(providerId);
+    for (const [modelId, [source]] of sources) {
+      const provider = source && allModelsData.providers[source.id];
+      const model = provider?.models[modelId];
+      if (!provider || !model) continue;
+      vendorsWithModels.add(provider.id);
 
-        models.push({
-          model_name: modelId,
-          description: model.description || '',
-          tags: buildModelTags(model, tagMap).join(','),
-          vendor_name: provider.name || providerId,
-          endpoints: null,
-          status: 1,
-          name_rule: 0,
-          icon: model.icon || provider.lobeIcon || '',
-        });
-      }
+      models.push({
+        model_name: modelId,
+        description: model.description || '',
+        tags: buildModelTags(model, tagMap).join(','),
+        vendor_name: provider.name || provider.id,
+        endpoints: null,
+        status: 1,
+        name_rule: 0,
+        icon: model.icon || provider.lobeIcon || '',
+      });
     }
 
     const vendors: NewApiVendor[] = [...vendorsWithModels]

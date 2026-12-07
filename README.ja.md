@@ -45,7 +45,7 @@ npm run build
   "providers": {
     "openai": { "lobeIcon": "OpenAI", "cacheWrite12h": 2.5 },
     "anthropic": { "lobeIcon": "Claude.Color", "cacheWrite1h": 2 },
-    "zai": { "priority": 20, "lobeIcon": "ZAI" },
+    "zai": { "priority": 20, "owner": "zhipuai", "lobeIcon": "ZAI" },
     "zai-coding-plan": { "priority": 5, "lobeIcon": "ZAI", "subscription": true },
     "zhipuai": { "priority": 10, "lobeIcon": "Zhipu.Color", "currency": "CNY" },
     "alibaba": {
@@ -60,9 +60,10 @@ npm run build
 - `providers` — 許可リスト。未記載のプロバイダーはすべての出力（JSON API、NewAPI、VoAPI、Web UI）から除外され、過去の生成物もビルド時に `dist/api/` から削除されます。
 - `excludeModels` — 大文字小文字を区別しない正規表現。ネイティブプロバイダーのプラットフォームでホストされるサードパーティモデル（例: Alibaba 上で再販される DeepSeek モデル）を除外し、自社モデルのみを保持します。
 - `priority` — 同一ベンダーの複数エンドポイント（例: `zai` と `zhipuai`）間で同名モデルが競合した場合の解決に使用。集約 NewAPI 出力では値が大きい方が優先され、同値の場合はプロバイダー ID 順になります。`/api/newapi/providers/<id>/` 配下のプロバイダー別ファイルには常にそのプロバイダー自身の価格が保持されます。
+- `owner` — models.dev の `canonical_model_id` におけるそのエンドポイント自社モデルのベンダー接頭辞（既定はプロバイダー ID）。例: `zai` は `zhipuai`、`volcengine` は `bytedance-seed`。集約 NewAPI 出力では同名モデルは常にまずベンダー自身の従量課金エンドポイントに帰属し、`priority` は残りの候補の並び順にのみ使われます。そのため、サードパーティモデルをホストする高優先度のプラットフォーム（例: Tencent TokenHub 上の DeepSeek）がベンダーの公式価格を上書きすることはありません。競合するモデル ID をホスティング側が価格付けした場合は、ビルドがマニフェストの警告として報告します。
 - `currency` — エンドポイントの請求通貨（既定 `USD`）。プロバイダー JSON と `providers.json` に `currency` として出力されます。モデル価格との関係は [請求通貨](#請求通貨) を参照。
 - `subscription` — 前払いプラン型エンドポイント（Token Plan / Coding Plan）を示します。利用量はサブスクリプションのクォータから差し引かれるため、上流のトークン単価は `0` で情報を持ちません。プロバイダー JSON と `providers.json` に `subscription: true` として出力され、Web UI はこれらのエンドポイントを一覧に表示しません（JSON API と NewAPI/VoAPI の出力には残ります）。
-- `priority`、`thinkingToggle`、`cacheWrite1h`、`cacheWrite12h` はまとめて `billing` としてプロバイダー JSON と `providers.json` にも出力され、クライアント（Web UI を含む）が new-api の式を自ら再生成できます。
+- `priority`、`owner`、`thinkingToggle`、`cacheWrite1h`、`cacheWrite12h` はまとめて `billing` としてプロバイダー JSON と `providers.json` にも出力され、クライアント（Web UI を含む）が new-api の式を自ら再生成できます。
 - `exchangeRates` — 1 USD あたりの通貨単位。非 USD 価格（例: 人民元）を NewAPI 課金式の USD 係数および VoAPI 価格へ正規化するために使用します。レート未設定の通貨は価格出力からスキップされ、ビルド警告が出ます。
 - `thinkingToggle` — そのプロバイダーのハイブリッド推論モデルを思考モードに切り替えるリクエストボディのフィールド（gjson パス）と値。モデルの `cost.reasoning` が `cost.output` と異なる場合、式は `param("<param>") == <value>` を条件に出力トークンを reasoning 価格で課金します。未設定なら output 価格が適用され、ビルド警告が出ます。
 - `cacheWrite1h` / `cacheWrite12h` — 長期プロンプトキャッシュ書き込み価格を同じ段階の入力価格の倍率で指定（Anthropic と Kimi の 1 時間 TTL は 2、OpenAI GPT-5.6+ の 12 時間 TTL は 2.5）。`cache_write` 価格（短期書き込み価格：Anthropic と Kimi は 5 分、OpenAI は 30 分）を持つモデルでは `cc` の隣に `cc1h` / `cc12h` 項を出力し、new-api 組み込みのフォールバック倍率に頼らずすべての TTL を明示的に課金します。モデルページではキャッシュ書込価格の横にこれらの価格を表示します。`cc12h` には対応する new-api バージョンが必要です。new-api は Anthropic 形式の使用量からのみ `cc1h` を取り出すため、Kimi の 1 時間書き込みは Anthropic 互換エンドポイントでのみ個別に課金されます。

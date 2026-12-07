@@ -18,6 +18,8 @@ export interface Model {
   description?: string;
   /** 模型系列（如 "qwen"） */
   family?: string;
+  /** models.dev 规范模型 ID（"<原厂>/<模型>"），用于聚合价格中同名模型的原厂归属 */
+  canonical_model_id?: string;
   /** 生命周期状态（"deprecated" / "beta"），缺省为正常可用 */
   status?: string;
   release_date?: string;
@@ -46,7 +48,7 @@ export interface Provider {
   currency?: string;
   /** 订阅套餐端点（Token Plan / Coding Plan）：用量从预付额度抵扣，逐 token 价目不适用 */
   subscription?: boolean;
-  /** new-api 计费规则（思考开关、长效缓存写倍数、聚合优先级） */
+  /** new-api 计费规则（思考开关、长效缓存写倍数、聚合优先级与原厂前缀） */
   billing?: ProviderBillingRule;
   models: Record<string, Model>;
 }

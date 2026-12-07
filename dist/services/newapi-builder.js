@@ -1,4 +1,4 @@
-import { buildRatioConfig, sortByPriority, } from '../billing/ratio-config.js';
+import { buildRatioConfig, rankModelSources, } from '../billing/ratio-config.js';
 import { buildModelTags } from '../utils/format-utils.js';
 /**
  * NewAPI 构建服务。
@@ -17,35 +17,33 @@ export class NewApiBuilder {
             id: provider.id,
             models: provider.models || {},
             ...(provider.billing ? { billing: provider.billing } : {}),
+            ...(provider.subscription ? { subscription: true } : {}),
         };
     }
     /**
      * 构建 NewAPI 元数据同步载荷。
-     * 同名模型跨供应商时按优先级归属唯一供应商，无模型的供应商不输出。
+     * 同名模型跨供应商时归属唯一供应商（与价格配置同一归属顺序），无模型的供应商不输出。
      */
     buildSyncPayload(allModelsData, tagMap) {
         const models = [];
-        const claimedModels = new Set();
         const vendorsWithModels = new Set();
-        const ordered = sortByPriority(Object.values(allModelsData.providers).map(NewApiBuilder.asRatioConfigProvider));
-        for (const { id: providerId } of ordered) {
-            const provider = allModelsData.providers[providerId];
-            for (const [modelId, model] of Object.entries(provider.models || {})) {
-                if (claimedModels.has(modelId))
-                    continue;
-                claimedModels.add(modelId);
-                vendorsWithModels.add(providerId);
-                models.push({
-                    model_name: modelId,
-                    description: model.description || '',
-                    tags: buildModelTags(model, tagMap).join(','),
-                    vendor_name: provider.name || providerId,
-                    endpoints: null,
-                    status: 1,
-                    name_rule: 0,
-                    icon: model.icon || provider.lobeIcon || '',
-                });
-            }
+        const sources = rankModelSources(Object.values(allModelsData.providers).map(NewApiBuilder.asRatioConfigProvider));
+        for (const [modelId, [source]] of sources) {
+            const provider = source && allModelsData.providers[source.id];
+            const model = provider?.models[modelId];
+            if (!provider || !model)
+                continue;
+            vendorsWithModels.add(provider.id);
+            models.push({
+                model_name: modelId,
+                description: model.description || '',
+                tags: buildModelTags(model, tagMap).join(','),
+                vendor_name: provider.name || provider.id,
+                endpoints: null,
+                status: 1,
+                name_rule: 0,
+                icon: model.icon || provider.lobeIcon || '',
+            });
         }
         const vendors = [...vendorsWithModels]
             .sort((a, b) => a.localeCompare(b))
