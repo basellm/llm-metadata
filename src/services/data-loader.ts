@@ -6,6 +6,7 @@ import type {
   I18nOverrideEntity,
   I18nTextMap,
   Model,
+  ModelAddition,
   ModelKey,
   NativeProvidersConfig,
   OverrideConfig,
@@ -136,15 +137,18 @@ export class DataLoader {
     for (const [id, value] of readJsonObjects(join(root, 'providers'))) {
       providers[id] = value as Partial<ProviderBase>;
     }
-    const readModels = (dir: string): Record<ModelKey, Partial<Model>> => {
-      const out: Record<ModelKey, Partial<Model>> = {};
-      for (const [key, value] of readNestedJsonObjects(dir)) {
-        out[key] = sanitizeModelOverride(value);
-      }
-      return out;
-    };
-    const models = readModels(join(root, 'models'));
-    const additions = readModels(join(this.dataDir, 'additions', 'models'));
+    const models: Record<ModelKey, Partial<Model>> = {};
+    for (const [key, value] of readNestedJsonObjects(join(root, 'models'))) {
+      models[key] = sanitizeModelOverride(value);
+    }
+    const additions: Record<ModelKey, ModelAddition> = {};
+    for (const [key, value] of readNestedJsonObjects(join(this.dataDir, 'additions', 'models'))) {
+      const { aliasOf } = value;
+      additions[key] = {
+        ...sanitizeModelOverride(value),
+        ...(typeof aliasOf === 'string' && aliasOf && { aliasOf }),
+      };
+    }
     const i18nProviders: Record<string, I18nOverrideEntity> = {};
     for (const [id, value] of readJsonObjects(join(root, 'i18n', 'providers'))) {
       i18nProviders[id] = sanitizeI18nEntity(value);

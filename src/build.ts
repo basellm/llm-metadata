@@ -117,11 +117,12 @@ class Builder {
     outDir: string,
     builder: NewApiBuilder,
     dataset: NormalizedData,
+    hosted: NormalizedData,
     tagMap: Record<string, string>,
     dryRun: boolean,
   ): number {
     ensureDirSync(outDir);
-    const payload = builder.buildSyncPayload(dataset, tagMap);
+    const payload = builder.buildSyncPayload(dataset, tagMap, hosted);
     let changes = 0;
     for (const [name, data] of [
       ['vendors.json', payload.vendors],
@@ -221,12 +222,22 @@ class Builder {
     const tagMapFor = (locale: string): Record<string, string> => ({
       ...(catalog.i18n.getApiMessages(locale).capability_labels || {}),
     });
-    changes += this.writeNewApiSync(newapiDir, newApiBuilder, enData, tagMapFor('en'), dryRun);
+    const hostedFor = (locale: string): NormalizedData =>
+      catalog.processor.localizeNormalizedData(catalog.hosted, overrides, locale).data;
+    changes += this.writeNewApiSync(
+      newapiDir,
+      newApiBuilder,
+      enData,
+      hostedFor('en'),
+      tagMapFor('en'),
+      dryRun,
+    );
     for (const [locale, dataset] of localized) {
       changes += this.writeNewApiSync(
         join(i18nDir, locale, 'newapi'),
         newApiBuilder,
         dataset,
+        hostedFor(locale),
         tagMapFor(locale),
         dryRun,
       );
@@ -307,6 +318,10 @@ class Builder {
         models: indexes.models.length,
         excludedProviders: catalog.excludedProviders,
         excludedModels: catalog.excludedModels,
+        hostedModels: Object.values(catalog.hosted.providers).reduce(
+          (sum, provider) => sum + Object.keys(provider.models).length,
+          0,
+        ),
         filesChanged: changes,
         dryRun,
       },

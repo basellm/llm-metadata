@@ -12,6 +12,7 @@ import { ensureDirSync } from '../utils/file-utils.js';
 import { stableStringify } from '../utils/object-utils.js';
 import { DataLoader } from './data-loader.js';
 import { DataProcessor } from './data-processor.js';
+import { collectHostedModels } from './hosted-models.js';
 import { I18nService } from './i18n-service.js';
 import { NativeFilter } from './native-filter.js';
 
@@ -33,6 +34,8 @@ export interface Catalog {
   nativeFilter: NativeFilter;
   /** 经覆写、注入与原生过滤后的最终数据集 */
   data: NormalizedData;
+  /** 归属原生厂商的第三方托管开放权重模型（不含价格），仅用于 NewAPI 元数据同步 */
+  hosted: NormalizedData;
   excludedProviders: number;
   excludedModels: number;
   warnings: string[];
@@ -81,6 +84,11 @@ export async function loadCatalog(paths: CatalogPaths): Promise<Catalog> {
     `Native filter: kept ${Object.keys(filtered.data.providers).length} provider(s), ` +
       `excluded ${filtered.excludedProviders} provider(s) and ${filtered.excludedModels} hosted model(s)`,
   );
+  const hosted = processor.processAllData(
+    collectHostedModels(source, filtered.data, nativeFilter.getHfOrgOwners()),
+    {},
+    new Set(),
+  );
 
   return {
     source,
@@ -89,6 +97,7 @@ export async function loadCatalog(paths: CatalogPaths): Promise<Catalog> {
     nativeConfig,
     nativeFilter,
     data: filtered.data,
+    hosted,
     excludedProviders: filtered.excludedProviders,
     excludedModels: filtered.excludedModels,
     warnings: [...processor.coverageWarnings(source, overrides), ...filtered.warnings],
