@@ -41,10 +41,13 @@ one command at a time.
    under another ID, such as an alias or a dated snapshot. Check that against
    `.cache/api.json`.
 4. Collect a missing model's fields from the official pages only:
-   - **required**: `name`, `modalities.input`, `modalities.output`, `limit.context`, and
-     `cost` in the endpoint's billing currency. When `currency` is set for the provider
-     in `data/native-providers.json`, the cost declares the same `cost.currency`, as the
-     README's override rules describe.
+   - **required**: `name`, `modalities.input`, `modalities.output`, and a price the build
+     can express, in the endpoint's billing currency. That is either per-token prices in
+     the families of `src/billing/cost-families.ts`, plus `limit.context`, or `per_image`
+     for image generation. When `currency` is set for the provider in
+     `data/native-providers.json`, the cost declares the same `cost.currency`, as the
+     README's override rules describe. Models priced only in other units (per second,
+     per minute, per character, image tokens) aren't added; list them in the report.
    - **when stated**: `limit.output`, `release_date`, `knowledge`, `family`, `reasoning`,
      `tool_call`, `structured_output`, `attachment`, `temperature`, `open_weights`, and
      `status` (`beta` for previews, `deprecated` once retired).

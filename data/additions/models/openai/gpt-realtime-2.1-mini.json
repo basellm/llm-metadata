@@ -1,0 +1,23 @@
+{
+  "$comment": "OpenAI official model page https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini (modalities, 128,000 context, 32,000 max output, Sep 30, 2024 knowledge cutoff, reasoning tokens, function calling; USD per 1M tokens). Text: input 0.6, cached input 0.06, output 2.4. Audio: input 10, output 20; audio cached input 0.3 and image input 0.8 (cached 0.08) have no field in the cost schema. Realtime API only. verified 2026-12-07",
+  "name": "GPT-Realtime-2.1 mini",
+  "description": "Distilled realtime reasoning model for faster, lower-cost voice interactions",
+  "reasoning": true,
+  "tool_call": true,
+  "knowledge": "2024-09-30",
+  "modalities": {
+    "input": ["text", "audio", "image"],
+    "output": ["text", "audio"]
+  },
+  "limit": {
+    "context": 128000,
+    "output": 32000
+  },
+  "cost": {
+    "input": 0.6,
+    "output": 2.4,
+    "cache_read": 0.06,
+    "input_audio": 10,
+    "output_audio": 20
+  }
+}
