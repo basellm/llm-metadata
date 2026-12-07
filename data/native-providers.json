@@ -20,11 +20,6 @@
     },
     "google": { "lobeIcon": "Gemini.Color", "hfOrgs": ["google"] },
     "meta": { "lobeIcon": "Meta.Color", "hfOrgs": ["meta-llama"] },
-    "llama": {
-      "owner": "meta",
-      "lobeIcon": "Meta.Color",
-      "notes": "Meta's first-party Llama API (api.llama.com)."
-    },
     "xai": { "lobeIcon": "XAI" },
     "mistral": {
       "lobeIcon": "Mistral.Color",
@@ -188,8 +183,14 @@
       "cacheWrite1h": 2,
       "notes": "kimi-k3 1-hour prompt cache writes cost 2x base input (5-minute writes are the cache_write price). new-api splits out 1-hour writes only from Anthropic-format usage."
     },
-    "kimi-for-coding": {
+    "kimi-code-plan-global": {
       "priority": 5,
+      "owner": "moonshotai",
+      "lobeIcon": "Kimi.Color",
+      "subscription": true
+    },
+    "kimi-code-plan-cn": {
+      "priority": 4,
       "owner": "moonshotai",
       "lobeIcon": "Kimi.Color",
       "subscription": true
@@ -339,7 +340,6 @@
       "lobeIcon": "Arcee",
       "excludeModels": ["^[^/]+/"],
       "notes": "Arcee's own Trinity models; namespaced third-party IDs (vendor/model) are hosted models."
-    },
-    "v0": { "lobeIcon": "V0", "notes": "Vercel's own v0 models (not the AI Gateway)." }
+    }
   }
 }
