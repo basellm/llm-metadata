@@ -25,6 +25,8 @@ npm run build
 - `npm run build` — TypeScript をコンパイルし、API を構築（変更がなければ無変更）
 - `npm run build:force` — すべてのファイルを強制再生成
 - `npm run check` — 変更検出のみ（CI 用）
+- `npm test` — TypeScript をコンパイルし、単体テストを実行
+- `npm run price-diff -- <base> <head>` — 2 つの `dist/api/newapi` ディレクトリを比較し、変化した NewAPI 価格とベンダー帰属を一覧表示（プルリクエストでは PR チェックのサマリーに出力）
 - `npm run translate` — 非英語ロケール向けにモデル説明の翻訳メモリを補完（[国際化](#国際化api) を参照）
 - `npm run clean` — `.cache` と `dist` を削除
 - `npm run compile` — TypeScript のみコンパイル
