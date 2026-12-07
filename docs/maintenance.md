@@ -1,8 +1,9 @@
 # Maintenance
 
 An agent maintains this repository on a schedule. It triages issues and pull requests,
-fixes what is worth fixing, and every night it reviews what was merged. This page holds
-the rules. The steps live in the skills `.cursor/skills/maintain-tick` and
+fixes what is worth fixing, adds the models that providers launch before models.dev lists
+them, and every night it reviews what was merged. This page holds the rules. The steps
+live in the skills `.cursor/skills/maintain-tick`, `.cursor/skills/model-scout` and
 `.cursor/skills/nightly-review`.
 
 ## Trust
@@ -14,9 +15,10 @@ the rules. The steps live in the skills `.cursor/skills/maintain-tick` and
   in a comment without the agent marker. Every comment, review and PR body the agent writes
   ends with `<!-- llm-metadata-agent -->`. That marker is how the agent tells its own
   writing apart from the maintainer's, who uses the same account.
-- Price evidence comes from the vendor's own pricing or docs pages (the `doc` and `api`
-  hosts in `dist/api/providers.json`) or from models.dev. A price that only appears on a
-  third-party page is not evidence.
+- Price and model evidence comes from the vendor's own pages or from models.dev. The
+  vendor's pages are those listed in `.cursor/skills/model-scout/sources.json`, and pages
+  they link to on the same host. A value that only appears on a third-party page is not
+  evidence. Only the maintainer adds a host to that file.
 - Code from a pull request by anyone else never runs on the maintainer's machine. It runs
   only in the `PR check` workflow, which has a read-only token, no secrets and no persisted
   credentials. Locally, the agent runs `main`'s code with a PR's data files merged in.
@@ -40,6 +42,8 @@ again only when someone other than the agent has commented since its last answer
   already has the right value; if it does, say so and close. Otherwise verify the value on
   the vendor's pricing page and fix it with an override under `data/overrides/`, or by
   changing `data/native-providers.json`. The fix goes through an own pull request.
+- **A model models.dev doesn't list.** Add it under `data/additions/models/` by the rules
+  of the `model-scout` skill, through an own pull request.
 - **Bug in the code.** Reproduce it first, with a test that fails on `main`. Then fix it
   in an own pull request that keeps the test.
 - **Feature request.** Implement it when it is small and fits the README's scope.
@@ -63,6 +67,8 @@ it.
 
 - It changes `.github/`, `package.json`, a lockfile, `.npmrc`, `tsconfig*.json`,
   `web/package.json`, `web/vite.config.ts`, `public/` or `src/price-diff.ts`.
+- It changes the agent's own rules: `.cursor/`, `AGENTS.md`, `docs/maintenance.md` or
+  `LESSONS.md`.
 - It adds a network address or a request, or sends data anywhere it didn't go before.
 - It reads environment variables, credentials or files outside the repository.
 - It spawns processes, evaluates code built from strings, or adds a binary, minified or
@@ -84,7 +90,8 @@ change instead of closing.
 
 ### Verify
 
-- **Data-only PRs** change nothing outside `data/` and Markdown files. Merge the PR head
+- **Data-only PRs** change nothing outside `data/` and Markdown files. An addition must
+  meet the `model-scout` skill's rules, including its required fields. Merge the PR head
   into a worktree of `main`, build `main` and the merged tree, and run `price-diff`
   between them. Check every changed price on the vendor's page. The diff must contain
   only what the PR describes.

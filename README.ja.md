@@ -237,6 +237,9 @@ data/
     i18n/
       providers/<providerId>.json  # 任意: プロバイダーの名前/説明のローカライズ
       models/<providerId>/<modelId>.json  # 任意: モデルの名前/説明のローカライズ
+  additions/
+    models/
+      <providerId>/<modelId>.json  # models.dev が未収録のモデル（完全なエントリ）
 ```
 
 例:
@@ -326,4 +329,6 @@ data/
 
 - 深いマージを適用。未指定のフィールドは保持されます。上書きでは依存するすべての価格（`reasoning` を含む）を固定し、上流の変更でウィンドウ価格と基本価格が食い違わないようにしてください。唯一の例外は `cost` に `currency` を宣言したオーバーライドで、上流の `cost` を丸ごと置き換えます。
 - モデル上書きの許可キー（サニタイズ対象）: `id`, `name`, `description`, `family`, `status`, `reasoning`, `tool_call`, `structured_output`, `attachment`, `temperature`, `knowledge`, `release_date`, `last_updated`, `open_weights`, `modalities`, `limit`, `cost`。`$comment` などのキーは破棄されるため、メンテナー用メモとして安全に使えます。
-- 参照元は `data/overrides/**` のみ。
+- オーバーライドは models.dev が収録しているモデルを修正するものです。models.dev が収録していないモデル ID へのオーバーライドは無視され、`manifest.json` の警告に記録されます。
+- models.dev が収録していないモデルは、`data/additions/models/<provider>/<model>.json` に完全なエントリとして記述します。許可キーは同じです（例: `data/additions/models/minimax/MiniMax-H3.json`）。models.dev がそのモデル ID を収録していない間だけ公開され、収録後は models.dev のエントリが優先されます。その際、ビルドはこの追加ファイルを削除できると警告します。
+- オーバーライドは `data/overrides/**`、追加モデルは `data/additions/models/**` から読み込みます。

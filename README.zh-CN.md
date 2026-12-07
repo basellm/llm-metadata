@@ -236,6 +236,9 @@ data/
     i18n/
       providers/<providerId>.json  # 可选：提供商名称/描述本地化
       models/<providerId>/<modelId>.json  # 可选：模型名称/描述本地化
+  additions/
+    models/
+      <providerId>/<modelId>.json  # models.dev 尚未收录的模型（完整条目）
 ```
 
 示例：
@@ -325,4 +328,6 @@ data/
 
 - 使用深度合并；未声明字段会保持原值。覆写中请固定所有依赖的价格（含 `reasoning`），避免上游变动导致窗口价与基础价不一致。唯一例外：`cost` 声明了 `currency` 的覆写会整体替换上游 `cost`。
 - 模型覆写字段白名单（会进行清洗）：`id`、`name`、`description`、`family`、`status`、`reasoning`、`tool_call`、`structured_output`、`attachment`、`temperature`、`knowledge`、`release_date`、`last_updated`、`open_weights`、`modalities`、`limit`、`cost`。`$comment` 等键会被丢弃，可安全用作维护备注。
-- 仅从 `data/overrides/**` 读取。
+- 覆写只修正 models.dev 已收录的模型。指向 models.dev 未收录模型 ID 的覆写会被忽略，并列入 `manifest.json` 的警告。
+- models.dev 未收录的模型写入 `data/additions/models/<provider>/<model>.json`，作为完整条目，字段白名单相同（例如 `data/additions/models/minimax/MiniMax-H3.json`）。它只在 models.dev 未收录该模型 ID 时发布；models.dev 一旦收录，以 models.dev 的条目为准，构建会提示该新增文件可以删除。
+- 覆写从 `data/overrides/**` 读取，新增模型从 `data/additions/models/**` 读取。

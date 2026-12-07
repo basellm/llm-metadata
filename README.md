@@ -236,6 +236,9 @@ data/
     i18n/
       providers/<providerId>.json  # optional: localized name/description for providers
       models/<providerId>/<modelId>.json  # optional: localized name/description for models
+  additions/
+    models/
+      <providerId>/<modelId>.json  # complete entries for models that models.dev doesn't list yet
 ```
 
 Examples
@@ -327,4 +330,6 @@ Notes
 
 - Deep-merge applies; unspecified fields are preserved. Pin every price you depend on inside the override (including `reasoning`) so upstream changes cannot make the window prices inconsistent with the base. The one exception is an override whose `cost` declares a `currency`: it replaces the upstream `cost` entirely.
 - Model override allowlist (sanitization): `id`, `name`, `description`, `family`, `status`, `reasoning`, `tool_call`, `structured_output`, `attachment`, `temperature`, `knowledge`, `release_date`, `last_updated`, `open_weights`, `modalities`, `limit`, `cost`. Keys such as `$comment` are dropped, so they are safe for maintainer notes.
-- Build reads overrides from `data/overrides/**`.
+- Overrides correct models that models.dev lists. An override for a model ID models.dev doesn't list is ignored and reported in the `manifest.json` warnings.
+- A model that models.dev doesn't list goes in `data/additions/models/<provider>/<model>.json` as a complete entry, with the same allowlist (for example `data/additions/models/minimax/MiniMax-H3.json`). It is published only while models.dev doesn't list that model ID. Once models.dev lists it, the models.dev entry wins, and the build warns that the addition can be deleted.
+- Build reads overrides from `data/overrides/**` and additions from `data/additions/models/**`.
