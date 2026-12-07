@@ -7,6 +7,13 @@ three days becomes a rule in [docs/maintenance.md](docs/maintenance.md) and move
 
 ## Active
 
+**Check the squash message you write, not only the commits you replace.**
+- A squash avoids the release trigger only when its own subject and body avoid the word.
+- #78's squash body said "release notes reviewed", and `build.yml` cut
+  v2026.12.07.1138. The PR's commits had been checked; the message written for the
+  merge had not. The maintainer kept the version.
+- Seen 1× (2026-12-07).
+
 **Check upstream before adding an override.**
 - An override that repeats a value models.dev already has hides the next upstream change.
 - #65 (opened 2026-12-01) added overrides for Gemini 4 Argon and Carbon. models.dev had

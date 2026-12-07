@@ -91,7 +91,9 @@ For each PR:
 6. To merge, first post a comment that names `<sha>` and what was checked, with the
    price-diff summary. `gh pr checks <n>` must show every check passed. Then merge as
    "Merge" in docs/maintenance.md describes: `--merge --match-head-commit <sha>`, or a
-   squash with an explicit message when the PR's commits mention a release.
+   squash with an explicit message when the PR's commits mention a release. Before a
+   squash, write the subject and body to a file and check that file for the word too,
+   the same as the PR's commits.
 
 ## 5. Issues
 
