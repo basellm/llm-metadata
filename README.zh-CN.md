@@ -25,6 +25,8 @@ npm run build
 - `npm run build`：编译 TypeScript 并构建 API（如无变化则不改写文件）
 - `npm run build:force`：强制重建所有文件
 - `npm run check`：仅检查是否会产生输出变更（CI 可用）
+- `npm test`：编译 TypeScript 并运行单元测试
+- `npm run price-diff -- <base> <head>`：对比两个 `dist/api/newapi` 目录，列出 NewAPI 价格与厂商归属的变化（PR 检查会把结果写进检查摘要）
 - `npm run translate`：为非英文语言补齐模型简介的翻译记忆（见[国际化](#国际化api)）
 - `npm run clean`：清理 `.cache` 与 `dist`
 - `npm run compile`：仅编译 TypeScript

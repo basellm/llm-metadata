@@ -25,6 +25,8 @@ Scripts:
 - `npm run build` — Compile TypeScript and build API (no-op if nothing changes)
 - `npm run build:force` — Force rebuild all files
 - `npm run check` — Dry-run for change detection (CI use)
+- `npm test` — Compile TypeScript and run the unit tests
+- `npm run price-diff -- <base> <head>` — Compare two `dist/api/newapi` directories and list the NewAPI prices and vendor attributions that changed (pull requests post it in the PR check summary)
 - `npm run translate` — Fill the model-description translation memory for non-English locales (see [Internationalization](#internationalization-api))
 - `npm run clean` — Remove `.cache` and `dist`
 - `npm run compile` — Compile TypeScript only
