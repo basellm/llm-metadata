@@ -71,13 +71,13 @@ export interface BillingExprOptions {
  * 价格 = 同档 input × 倍数，仅对定义了 cache_write（短效写入价）的模型生效。
  */
 export declare const LONG_CACHE_WRITES: readonly [{
-    readonly option: "cacheWrite1h";
-    readonly variable: "cc1h";
-    readonly ttl: "1h";
+    readonly option: 'cacheWrite1h';
+    readonly variable: 'cc1h';
+    readonly ttl: '1h';
 }, {
-    readonly option: "cacheWrite12h";
-    readonly variable: "cc12h";
-    readonly ttl: "12h";
+    readonly option: 'cacheWrite12h';
+    readonly variable: 'cc12h';
+    readonly ttl: '12h';
 }];
 /**
  * 供应商级计费规则（native-providers.json），随供应商数据以 provider.billing 输出，
