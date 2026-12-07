@@ -7,6 +7,13 @@ three days becomes a rule in [docs/maintenance.md](docs/maintenance.md) and move
 
 ## Active
 
+**A build warning that names our own config is a finding, even when it is old.**
+- `native-providers: "kimi-for-coding" not found in source data` was in every build
+  after models.dev renamed the provider to `kimi-code-plan-cn` and added
+  `kimi-code-plan-global` (anomalyco/models.dev@ae065079d, 2026-09-18). For about 80 days
+  the Kimi For Coding plan was missing from the site and the NewAPI outputs.
+- Seen 1× (2026-12-07).
+
 **Check the squash message you write, not only the commits you replace.**
 - A squash avoids the release trigger only when its own subject and body avoid the word.
 - #78's squash body said "release notes reviewed", and `build.yml` cut

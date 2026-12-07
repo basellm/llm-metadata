@@ -71,6 +71,10 @@ docs/maintenance.md and moves to "Promoted".
   additions that models.dev now lists and overrides for models it dropped. Delete the
   former; move the latter to `data/additions/models/` when the model is still offered, or
   delete them.
+- Stale provider rules: a `native-providers: "<id>" not found in source data` warning
+  means models.dev renamed or removed that provider. Find the commit with
+  `gh api "repos/anomalyco/models.dev/commits?path=providers/<id>"`, then move the rule to
+  the new ID or delete it.
 - Dead code, duplicated logic, and tests that no longer test anything.
 
 Each topic is one own change, through step 6 of `maintain-tick`.
