@@ -20,8 +20,7 @@ const ITEM_BUTTON =
 const HINT = 'text-muted-foreground px-2 py-4 text-center text-sm';
 
 type ModelIndexState =
-  | { status: 'idle' | 'loading' | 'error' }
-  | { status: 'ready'; models: ModelIndexItem[] };
+  { status: 'idle' | 'loading' | 'error' } | { status: 'ready'; models: ModelIndexItem[] };
 
 /** 全局模型索引：仅在 locale 非空（用户开始搜索）时加载；`attempt` 变化触发重试 */
 function useModelIndex(locale: Locale | null, attempt: number): ModelIndexState {
