@@ -1,8 +1,11 @@
 {
-  "$comment": "Maps the grok-4.7-build-fast identifier to the official Grok 4.7 Fast USD/1M token rates at https://docs.x.ai/developers/pricing#grok-47-fast-pricing-cursor-and-grok-build-only (verified 2026-10-25). Fast is available only in Grok Build and Cursor, not on the public xAI API. Long-context rates apply above 200000 prompt tokens.",
+  "$comment": "Maps the grok-4.7-build-fast identifier to the official Grok 4.7 Fast USD/1M token rates at https://docs.grok.com/developers/pricing (section 'Grok 4.7 Fast pricing (Cursor and Grok Build only)'). Fast is the same Grok 4.7 model on faster infrastructure, so its 500k context is grok-4.7's on the same page. Available only in Grok Build and Cursor, not on the public xAI API. Long-context rates apply from 200000 prompt tokens. verified 2026-12-07",
   "name": "Grok 4.7 Build Fast",
   "description": "Grok 4.7 served on faster infrastructure for Grok Build; not available on the public xAI API.",
   "family": "grok",
+  "limit": {
+    "context": 500000
+  },
   "cost": {
     "currency": "USD",
     "input": 4,
