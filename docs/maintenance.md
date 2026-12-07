@@ -109,6 +109,25 @@ Merge with `gh pr merge <n> --merge --match-head-commit <reviewed sha>`. If the 
 review again. The contributor's commits are kept as they are. A follow-up of our own goes
 on top in a separate PR.
 
+`build.yml` cuts a GitHub release when any commit message in a push contains "release",
+and a merge commit brings every commit of the PR into the push. So first read
+`git log --format=%B origin/main..<reviewed sha>`. If the word appears there, in the PR
+title or in the branch name, squash instead, with a subject and body that don't contain
+it: `gh pr merge <n> --squash --match-head-commit <reviewed sha> --subject "<subject> (#<n>)" --body "<body>"`.
+
+## Dependabot
+
+Dependabot opens grouped updates every month: one PR for GitHub Actions, and one for npm
+minor and patch versions in each of `/` and `web/`. For PRs from `dependabot[bot]`, the
+harm check skips only the items about `.github/`, `package.json` and lockfiles. All the
+other items still apply.
+
+- Read the release notes for every version in the range, then merge once `PR check` is
+  green. Dependabot's commit messages link to "Release notes", so always squash as
+  described above.
+- A new major version goes to the maintainer, with a summary of its breaking changes and
+  whether any of them touch this repository.
+
 ## Own changes
 
 - Work on a branch `agent/<issue number or topic>`, cut from `origin/main`, in a worktree

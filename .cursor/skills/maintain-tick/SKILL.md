@@ -89,8 +89,9 @@ For each PR:
      full.
 5. Decide: merge, request one specific change, close, or hand to the maintainer.
 6. To merge, first post a comment that names `<sha>` and what was checked, with the
-   price-diff summary. `gh pr checks <n>` must show every check passed. Then run
-   `gh pr merge <n> --merge --match-head-commit <sha>`.
+   price-diff summary. `gh pr checks <n>` must show every check passed. Then merge as
+   "Merge" in docs/maintenance.md describes: `--merge --match-head-commit <sha>`, or a
+   squash with an explicit message when the PR's commits mention a release.
 
 ## 5. Issues
 
