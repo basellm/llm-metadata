@@ -67,7 +67,10 @@ docs/maintenance.md and moves to "Promoted".
 - Stale overrides: an override in `data/overrides/` whose values models.dev now carries.
   Run `npm run build` in `review-new` after step 3; it saves the raw models.dev data to
   `.cache/api.json`, and the upstream entry there is what the override is compared with.
-  Remove the stale ones.
+  Remove the stale ones. The same build lists, as `additions:` and `overrides:` warnings,
+  additions that models.dev now lists and overrides for models it dropped. Delete the
+  former; move the latter to `data/additions/models/` when the model is still offered, or
+  delete them.
 - Dead code, duplicated logic, and tests that no longer test anything.
 
 Each topic is one own change, through step 6 of `maintain-tick`.
