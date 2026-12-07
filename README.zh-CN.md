@@ -11,7 +11,7 @@
 
 ## 快速开始
 
-要求：Node.js 20.19+（API 构建兼容 18+；web UI 工具链需要 20.19+）
+要求：Node.js 22.12+
 
 ```bash
 npm install

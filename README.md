@@ -11,7 +11,7 @@ Sources: [models.dev/api.json](https://models.dev/api.json) + basellm community 
 
 ## Quick Start
 
-Requirement: Node.js 20.19+ (API build works on 18+; the web UI toolchain requires 20.19+).
+Requirement: Node.js 22.12+.
 
 ```bash
 npm install
