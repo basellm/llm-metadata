@@ -2875,6 +2875,66 @@
       "tool_call": false,
       "type": "image"
     },
+    "gpt-realtime-2.1": {
+      "cost": {
+        "cache_read": 0.4,
+        "input": 4,
+        "input_audio": 32,
+        "output": 24,
+        "output_audio": 64
+      },
+      "description": "推論の強度とツール利用を設定可能な音声エージェント向けリアルタイム音声対音声モデル",
+      "id": "gpt-realtime-2.1",
+      "knowledge": "2024-09-30",
+      "limit": {
+        "context": 128000,
+        "output": 32000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "audio",
+          "image"
+        ],
+        "output": [
+          "text",
+          "audio"
+        ]
+      },
+      "name": "GPT-Realtime-2.1",
+      "reasoning": true,
+      "tool_call": true
+    },
+    "gpt-realtime-2.1-mini": {
+      "cost": {
+        "cache_read": 0.06,
+        "input": 0.6,
+        "input_audio": 10,
+        "output": 2.4,
+        "output_audio": 20
+      },
+      "description": "より高速かつ低コストの音声インタラクション向けに蒸留されたリアルタイム推論モデル",
+      "id": "gpt-realtime-2.1-mini",
+      "knowledge": "2024-09-30",
+      "limit": {
+        "context": 128000,
+        "output": 32000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "audio",
+          "image"
+        ],
+        "output": [
+          "text",
+          "audio"
+        ]
+      },
+      "name": "GPT-Realtime-2.1 mini",
+      "reasoning": true,
+      "tool_call": true
+    },
     "o3": {
       "attachment": true,
       "cost": {

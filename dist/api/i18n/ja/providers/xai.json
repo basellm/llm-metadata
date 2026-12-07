@@ -433,6 +433,9 @@
       "description": "Grok Build向けに、より高速なインフラで提供されるGrok 4.7。公開xAI APIでは利用できません。",
       "family": "grok",
       "id": "grok-4.7-build-fast",
+      "limit": {
+        "context": 500000
+      },
       "name": "Grok 4.7 Build Fast"
     },
     "grok-imagine-image": {
@@ -462,6 +465,23 @@
       "temperature": false,
       "tool_call": false,
       "type": "image"
+    },
+    "grok-imagine-image-2.0": {
+      "cost": {
+        "per_image": 0.04
+      },
+      "description": "Grok Imagine Image 2.0 は xai によって提供される AI モデルです。",
+      "id": "grok-imagine-image-2.0",
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "name": "Grok Imagine Image 2.0"
     },
     "grok-imagine-video": {
       "attachment": true,

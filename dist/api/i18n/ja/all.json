@@ -16381,6 +16381,66 @@
         "tool_call": false,
         "type": "image"
       },
+      "gpt-realtime-2.1": {
+        "cost": {
+          "cache_read": 0.4,
+          "input": 4,
+          "input_audio": 32,
+          "output": 24,
+          "output_audio": 64
+        },
+        "description": "推論の強度とツール利用を設定可能な音声エージェント向けリアルタイム音声対音声モデル",
+        "id": "gpt-realtime-2.1",
+        "knowledge": "2024-09-30",
+        "limit": {
+          "context": 128000,
+          "output": 32000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "audio",
+            "image"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        },
+        "name": "GPT-Realtime-2.1",
+        "reasoning": true,
+        "tool_call": true
+      },
+      "gpt-realtime-2.1-mini": {
+        "cost": {
+          "cache_read": 0.06,
+          "input": 0.6,
+          "input_audio": 10,
+          "output": 2.4,
+          "output_audio": 20
+        },
+        "description": "より高速かつ低コストの音声インタラクション向けに蒸留されたリアルタイム推論モデル",
+        "id": "gpt-realtime-2.1-mini",
+        "knowledge": "2024-09-30",
+        "limit": {
+          "context": 128000,
+          "output": 32000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "audio",
+            "image"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        },
+        "name": "GPT-Realtime-2.1 mini",
+        "reasoning": true,
+        "tool_call": true
+      },
       "o3": {
         "attachment": true,
         "cost": {
@@ -22351,6 +22411,9 @@
         "description": "Grok Build向けに、より高速なインフラで提供されるGrok 4.7。公開xAI APIでは利用できません。",
         "family": "grok",
         "id": "grok-4.7-build-fast",
+        "limit": {
+          "context": 500000
+        },
         "name": "Grok 4.7 Build Fast"
       },
       "grok-imagine-image": {
@@ -22380,6 +22443,23 @@
         "temperature": false,
         "tool_call": false,
         "type": "image"
+      },
+      "grok-imagine-image-2.0": {
+        "cost": {
+          "per_image": 0.04
+        },
+        "description": "Grok Imagine Image 2.0 は xai によって提供される AI モデルです。",
+        "id": "grok-imagine-image-2.0",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "name": "Grok Imagine Image 2.0"
       },
       "grok-imagine-video": {
         "attachment": true,

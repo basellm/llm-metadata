@@ -8,7 +8,8 @@
       "grok-4.5": "len <= 200000 ? tier(\"0_200k\", p * 2 + cr * 0.3 + c * 6) : tier(\"200k_plus\", p * 4 + cr * 0.6 + c * 12)",
       "grok-4.6": "len <= 200000 ? tier(\"0_200k\", p * 2 + cr * 0.5 + c * 6) : tier(\"200k_plus\", p * 4 + cr * 1 + c * 12)",
       "grok-4.7": "len <= 200000 ? tier(\"0_200k\", p * 2 + cr * 0.5 + c * 6) : tier(\"200k_plus\", p * 4 + cr * 1 + c * 12)",
-      "grok-4.7-build-fast": "len <= 200000 ? tier(\"0_200k\", p * 4 + cr * 1 + c * 12) : tier(\"200k_plus\", p * 6 + cr * 1.5 + c * 18)"
+      "grok-4.7-build-fast": "len <= 200000 ? tier(\"0_200k\", p * 4 + cr * 1 + c * 12) : tier(\"200k_plus\", p * 6 + cr * 1.5 + c * 18)",
+      "grok-imagine-image-2.0": "tier(\"image\", fixed(0.04)) * image_count"
     },
     "billing_mode": {
       "grok-4.20-0309-non-reasoning": "tiered_expr",
@@ -18,7 +19,8 @@
       "grok-4.5": "tiered_expr",
       "grok-4.6": "tiered_expr",
       "grok-4.7": "tiered_expr",
-      "grok-4.7-build-fast": "tiered_expr"
+      "grok-4.7-build-fast": "tiered_expr",
+      "grok-imagine-image-2.0": "tiered_expr"
     }
   },
   "message": "",

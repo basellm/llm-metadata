@@ -433,6 +433,9 @@
       "description": "运行在更快基础设施上的 Grok 4.7，供 Grok Build 使用；不在公开的 xAI API 上提供。",
       "family": "grok",
       "id": "grok-4.7-build-fast",
+      "limit": {
+        "context": 500000
+      },
       "name": "Grok 4.7 Build Fast"
     },
     "grok-imagine-image": {
@@ -462,6 +465,23 @@
       "temperature": false,
       "tool_call": false,
       "type": "image"
+    },
+    "grok-imagine-image-2.0": {
+      "cost": {
+        "per_image": 0.04
+      },
+      "description": "Grok Imagine Image 2.0 是由 xai 提供的人工智能模型。",
+      "id": "grok-imagine-image-2.0",
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "name": "Grok Imagine Image 2.0"
     },
     "grok-imagine-video": {
       "attachment": true,
