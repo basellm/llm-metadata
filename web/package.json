@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "prebuild": "rimraf ../dist/app ../dist/index.html",
+    "prebuild": "node -e \"for (const p of ['../dist/app', '../dist/index.html']) require('node:fs').rmSync(p, { recursive: true, force: true })\"",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview"
   },
@@ -28,7 +28,6 @@
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.4",
     "@vitejs/plugin-react": "^6.0.5",
-    "rimraf": "^6.1.3",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
     "vite": "^8.2.0"
