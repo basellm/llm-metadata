@@ -22133,6 +22133,53 @@
     "id": "upstage",
     "lobeIcon": "Upstage.Color",
     "models": {
+      "solar-mini-4-5": {
+        "attachment": false,
+        "canonical_model_id": "upstage/solar-mini-4-5",
+        "cost": {
+          "cache_read": 0.01,
+          "input": 0.1,
+          "output": 0.4
+        },
+        "description": "Upstageのエージェント用途向け、コスト効率に優れたコンパクトモデル",
+        "family": "solar-mini",
+        "id": "solar-mini-4-5",
+        "knowledge": "2026-08",
+        "last_updated": "2026-12-03",
+        "limit": {
+          "context": 524288,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Solar Mini 4.5",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-03",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "solar-mini4": {
         "attachment": false,
         "canonical_model_id": "upstage/solar-mini4",
@@ -22473,8 +22520,9 @@
         },
         "last_updated": "2026-09-15",
         "limit": {
-          "context": 1024000,
-          "output": 256000
+          "context": 1048576,
+          "input": 1048576,
+          "output": 262144
         },
         "modalities": {
           "input": [
@@ -22524,9 +22572,9 @@
         },
         "last_updated": "2026-06-23",
         "limit": {
-          "context": 256000,
-          "input": 256000,
-          "output": 256000
+          "context": 262144,
+          "input": 262144,
+          "output": 262144
         },
         "modalities": {
           "input": [
@@ -22574,8 +22622,9 @@
         },
         "last_updated": "2026-06-23",
         "limit": {
-          "context": 1024000,
-          "output": 256000
+          "context": 1048576,
+          "input": 1048576,
+          "output": 262144
         },
         "modalities": {
           "input": [
@@ -22684,9 +22733,9 @@
         },
         "last_updated": "2026-06-23",
         "limit": {
-          "context": 128000,
-          "input": 128000,
-          "output": 32000
+          "context": 131072,
+          "input": 131072,
+          "output": 32768
         },
         "modalities": {
           "input": [
@@ -22735,8 +22784,9 @@
         },
         "last_updated": "2026-06-23",
         "limit": {
-          "context": 1024000,
-          "output": 256000
+          "context": 1048576,
+          "input": 1048576,
+          "output": 262144
         },
         "modalities": {
           "input": [
@@ -22886,8 +22936,8 @@
         },
         "last_updated": "2026-09-15",
         "limit": {
-          "context": 1024000,
-          "output": 256000
+          "context": 1048576,
+          "output": 262144
         },
         "modalities": {
           "input": [
@@ -22934,8 +22984,8 @@
         },
         "last_updated": "2026-06-23",
         "limit": {
-          "context": 1024000,
-          "output": 256000
+          "context": 1048576,
+          "output": 262144
         },
         "modalities": {
           "input": [
@@ -22981,8 +23031,8 @@
         },
         "last_updated": "2026-06-23",
         "limit": {
-          "context": 1024000,
-          "output": 256000
+          "context": 1048576,
+          "output": 262144
         },
         "modalities": {
           "input": [
@@ -23929,6 +23979,49 @@
           ]
         },
         "name": "MiMo-V2.6-Pro",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
+        "release_date": "2026-09-22",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "mimo-v2.6-pro-ultraspeed": {
+        "attachment": true,
+        "canonical_model_id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+        "cost": {
+          "cache_read": 0,
+          "input": 0,
+          "output": 0
+        },
+        "description": "強力なマルチモーダル推論とエージェント実行向けの MiMo Pro モデル",
+        "family": "mimo-pro",
+        "id": "mimo-v2.6-pro-ultraspeed",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-09-22",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "MiMo-V2.6-Pro-UltraSpeed",
         "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
