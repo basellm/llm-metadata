@@ -1,0 +1,33 @@
+{
+  "$comment": "Zhipu BigModel (China) official pages https://docs.bigmodel.cn/cn/guide/models/text/glm-5-turbo (input and output text, 200K context window, 128K max output, thinking modes, function calling, structured output) and https://docs.bigmodel.cn/cn/guide/start/pricing (CNY per 1M tokens: input < 32K 5 / output 22 / cache hit 1.2; input >= 32K 7 / 26 / 1.8; cache storage free for now). verified 2026-12-08",
+  "name": "GLM-5-Turbo",
+  "reasoning": true,
+  "tool_call": true,
+  "structured_output": true,
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "limit": {
+    "context": 200000,
+    "output": 128000
+  },
+  "cost": {
+    "currency": "CNY",
+    "input": 5,
+    "output": 22,
+    "cache_read": 1.2,
+    "cache_write": 0,
+    "tiers": [
+      {
+        "tier": {
+          "size": 32000,
+          "type": "context"
+        },
+        "input": 7,
+        "output": 26,
+        "cache_read": 1.8
+      }
+    ]
+  }
+}
