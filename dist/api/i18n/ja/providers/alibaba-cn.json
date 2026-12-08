@@ -852,6 +852,81 @@
       "temperature": true,
       "tool_call": true
     },
+    "qwen3.5-omni-flash": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.5-omni-flash",
+      "cost": {
+        "input": 0.32931,
+        "input_audio": 2.694357,
+        "output": 1.99083,
+        "output_audio": 10.777427
+      },
+      "description": "テキスト、画像、音声、動画の理解とテキスト・音声出力に対応する、より高速で低コストなQwen3.5オムニモデル",
+      "family": "qwen-omni-flash",
+      "id": "qwen3.5-omni-flash",
+      "last_updated": "2026-03-30",
+      "limit": {
+        "context": 262144,
+        "input": 196608,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text",
+          "audio"
+        ]
+      },
+      "name": "Qwen3.5 Omni Flash",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-03-30",
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen3.5-omni-plus": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.5-omni-plus",
+      "cost": {
+        "input": 1.047805,
+        "input_audio": 7.933384,
+        "output": 5.987459,
+        "output_audio": 31.883221
+      },
+      "description": "テキスト、画像、音声、動画の理解とテキスト・音声出力に対応するQwen3.5オムニモデル",
+      "family": "qwen-omni",
+      "id": "qwen3.5-omni-plus",
+      "last_updated": "2026-03-30",
+      "limit": {
+        "context": 262144,
+        "input": 196608,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text",
+          "audio"
+        ]
+      },
+      "name": "Qwen3.5 Omni Plus",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-03-30",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "qwen3.5-plus": {
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-plus",
@@ -1193,6 +1268,73 @@
       "temperature": true,
       "tool_call": true
     },
+    "qwen3.7-flash-2026-07-15": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.7-flash",
+      "cost": {
+        "cache_read": 0.005924,
+        "cache_write": 0.03703,
+        "input": 0.02962,
+        "output": 0.1185,
+        "tiers": [
+          {
+            "cache_read": 0.017774,
+            "cache_write": 0.11109,
+            "input": 0.08887,
+            "output": 0.35549,
+            "tier": {
+              "size": 32000,
+              "type": "context"
+            }
+          },
+          {
+            "cache_read": 0.035548,
+            "cache_write": 0.22218,
+            "input": 0.17774,
+            "output": 0.71098,
+            "tier": {
+              "size": 256000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "高スループットのテキスト、画像、動画タスク向けの軽量マルチモーダル Qwen モデル",
+      "family": "qwen-flash",
+      "id": "qwen3.7-flash-2026-07-15",
+      "last_updated": "2026-07-15",
+      "limit": {
+        "context": 1000000,
+        "input": 991808,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "qwen3.7-flash-2026-07-15",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "max": 262144,
+          "type": "budget_tokens"
+        }
+      ],
+      "release_date": "2026-07-15",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "qwen3.7-max": {
       "attachment": false,
       "canonical_model_id": "alibaba/qwen3.7-max",
@@ -1219,6 +1361,48 @@
         ]
       },
       "name": "Qwen3.7 Max",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "max": 262144,
+          "type": "budget_tokens"
+        }
+      ],
+      "release_date": "2026-05-21",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen3.7-max-2026-05-20": {
+      "attachment": false,
+      "canonical_model_id": "alibaba/qwen3.7-max",
+      "cost": {
+        "cache_read": 0.33,
+        "cache_write": 2.0625,
+        "input": 1.65,
+        "output": 4.951
+      },
+      "description": "エージェントフレームワーク、コーディングアシスタント、長期タスク向けに調整された Qwen フロンティアモデル",
+      "family": "qwen-max",
+      "id": "qwen3.7-max-2026-05-20",
+      "last_updated": "2026-05-21",
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "qwen3.7-max-2026-05-20",
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
@@ -1281,6 +1465,68 @@
         ]
       },
       "name": "Qwen3.7 Plus",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "max": 262144,
+          "type": "budget_tokens"
+        }
+      ],
+      "release_date": "2026-06-02",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen3.7-plus-2026-05-26": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.7-plus",
+      "cost": {
+        "cache_read": 0.04416,
+        "cache_write": 0.276,
+        "context_over_200k": {
+          "cache_read": 0.13216,
+          "cache_write": 0.826,
+          "input": 0.6608,
+          "output": 2.6408
+        },
+        "input": 0.2208,
+        "output": 0.8808,
+        "tiers": [
+          {
+            "cache_read": 0.13216,
+            "cache_write": 0.826,
+            "input": 0.6608,
+            "output": 2.6408,
+            "tier": {
+              "size": 256000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "長文コンテキストエージェント、視覚入力、コーディング向けのマルチモーダル Qwen 主力モデル",
+      "family": "qwen-plus",
+      "id": "qwen3.7-plus-2026-05-26",
+      "last_updated": "2026-06-02",
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "qwen3.7-plus-2026-05-26",
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
@@ -1597,6 +1843,151 @@
       "release_date": "2024-01",
       "temperature": true,
       "tool_call": false
+    },
+    "vanchin/deepseek-v4-pro": {
+      "attachment": false,
+      "canonical_model_id": "deepseek/deepseek-v4-pro",
+      "cost": {
+        "cache_read": 0.149686,
+        "input": 1.796238,
+        "output": 3.592476
+      },
+      "description": "Open MoE flagship with million-token context for coding and long agent runs",
+      "family": "deepseek-pro",
+      "id": "vanchin/deepseek-v4-pro",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2025-05",
+      "last_updated": "2026-04-24",
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "vanchin/deepseek-v4-pro",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-04-24",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "vanchin/deepseek-v4-pro-0813": {
+      "attachment": false,
+      "canonical_model_id": "deepseek/deepseek-v4-pro-0813",
+      "cost": {
+        "input": 1.347178,
+        "output": 4.041535
+      },
+      "description": "100 万トークンのコンテキストと思考／非思考モードに対応した DeepSeek V4 Pro のスナップショット",
+      "family": "deepseek-pro",
+      "id": "vanchin/deepseek-v4-pro-0813",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-08-22",
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "vanchin/deepseek-v4-pro-0813",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-08-13",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "vanchin/deepseek-v4.1-flash": {
+      "attachment": true,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash",
+      "cost": {
+        "cache_read": 0.005987,
+        "input": 0.299373,
+        "output": 1.197492
+      },
+      "description": "推論とエージェント型コーディング向けのDeepSeek V4.1 Flashモデル",
+      "family": "deepseek-flash",
+      "id": "vanchin/deepseek-v4.1-flash",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2025-05",
+      "last_updated": "2026-09-10",
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "vanchin/deepseek-v4.1-flash",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-09-10",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
     }
   },
   "name": "Alibaba (China)",

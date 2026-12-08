@@ -530,6 +530,44 @@
       "temperature": true,
       "tool_call": true
     },
+    "glm-5-turbo": {
+      "cost": {
+        "cache_read": 1.2,
+        "cache_write": 0,
+        "currency": "CNY",
+        "input": 5,
+        "output": 22,
+        "tiers": [
+          {
+            "cache_read": 1.8,
+            "input": 7,
+            "output": 26,
+            "tier": {
+              "size": 32000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "GLM-5-Turbo 是由 zhipuai 提供的人工智能模型。",
+      "id": "glm-5-turbo",
+      "limit": {
+        "context": 200000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-5-Turbo",
+      "reasoning": true,
+      "structured_output": true,
+      "tool_call": true
+    },
     "glm-5.1": {
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.1",

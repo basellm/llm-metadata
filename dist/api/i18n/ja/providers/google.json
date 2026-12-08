@@ -1075,6 +1075,59 @@
       "temperature": true,
       "tool_call": true
     },
+    "gemini-3.8-flash-tts": {
+      "cost": {
+        "input": 0.5,
+        "output": 9
+      },
+      "description": "Gemini 3.8 Flash TTS は google によって提供される AI モデルです。",
+      "id": "gemini-3.8-flash-tts",
+      "limit": {
+        "context": 8192,
+        "output": 16384
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "name": "Gemini 3.8 Flash TTS",
+      "reasoning": false,
+      "structured_output": false,
+      "tool_call": false
+    },
+    "gemini-3.8-live": {
+      "cost": {
+        "input": 0.75,
+        "input_audio": 3,
+        "output": 4.5,
+        "output_audio": 12
+      },
+      "description": "Gemini 3.8 Live は google によって提供される AI モデルです。",
+      "id": "gemini-3.8-live",
+      "limit": {
+        "context": 131072,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "audio"
+        ]
+      },
+      "name": "Gemini 3.8 Live",
+      "reasoning": true,
+      "structured_output": false,
+      "tool_call": true
+    },
     "gemini-4-argon": {
       "attachment": true,
       "canonical_model_id": "google/gemini-4-argon",

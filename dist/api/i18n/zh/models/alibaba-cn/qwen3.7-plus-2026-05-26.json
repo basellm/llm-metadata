@@ -1,0 +1,62 @@
+{
+  "attachment": true,
+  "canonical_model_id": "alibaba/qwen3.7-plus",
+  "cost": {
+    "cache_read": 0.04416,
+    "cache_write": 0.276,
+    "context_over_200k": {
+      "cache_read": 0.13216,
+      "cache_write": 0.826,
+      "input": 0.6608,
+      "output": 2.6408
+    },
+    "input": 0.2208,
+    "output": 0.8808,
+    "tiers": [
+      {
+        "cache_read": 0.13216,
+        "cache_write": 0.826,
+        "input": 0.6608,
+        "output": 2.6408,
+        "tier": {
+          "size": 256000,
+          "type": "context"
+        }
+      }
+    ]
+  },
+  "description": "多模态 Qwen 主力模型，面向长上下文智能体、视觉输入与编程",
+  "family": "qwen-plus",
+  "id": "qwen3.7-plus-2026-05-26",
+  "last_updated": "2026-06-02",
+  "limit": {
+    "context": 1000000,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "qwen3.7-plus-2026-05-26",
+  "open_weights": false,
+  "reasoning": true,
+  "reasoning_options": [
+    {
+      "type": "toggle"
+    },
+    {
+      "max": 262144,
+      "type": "budget_tokens"
+    }
+  ],
+  "release_date": "2026-06-02",
+  "structured_output": true,
+  "temperature": true,
+  "tool_call": true
+}

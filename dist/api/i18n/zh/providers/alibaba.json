@@ -1427,6 +1427,76 @@
       "temperature": true,
       "tool_call": true
     },
+    "qwen3.7-flash-2026-07-15": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.7-flash",
+      "cost": {
+        "cache_read": 0.006,
+        "cache_write": 0.0375,
+        "input": 0.03,
+        "output": 0.13,
+        "tiers": [
+          {
+            "cache_read": 0.02,
+            "cache_write": 0.125,
+            "input": 0.1,
+            "output": 0.4,
+            "tier": {
+              "size": 32000,
+              "type": "context"
+            }
+          },
+          {
+            "cache_read": 0.04,
+            "cache_write": 0.25,
+            "input": 0.2,
+            "output": 0.8,
+            "tier": {
+              "size": 256000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "轻量级多模态 Qwen 模型，面向高吞吐的文本、图像与视频任务",
+      "family": "qwen-flash",
+      "id": "qwen3.7-flash-2026-07-15",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-07-15",
+      "limit": {
+        "context": 1000000,
+        "input": 991808,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "qwen3.7-flash-2026-07-15",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "max": 262144,
+          "type": "budget_tokens"
+        }
+      ],
+      "release_date": "2026-07-15",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "qwen3.7-max": {
       "attachment": false,
       "cost": {
@@ -1452,6 +1522,46 @@
         ]
       },
       "name": "Qwen3.7 Max",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "budget_tokens"
+        }
+      ],
+      "release_date": "2026-05-21",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen3.7-max-2026-05-20": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0.5,
+        "cache_write": 3.125,
+        "input": 2.5,
+        "output": 7.5
+      },
+      "description": "Qwen 前沿模型，针对智能体框架、编程助手与长程任务调优",
+      "family": "qwen-max",
+      "id": "qwen3.7-max-2026-05-20",
+      "last_updated": "2026-05-21",
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "qwen3.7-max-2026-05-20",
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
@@ -1515,6 +1625,69 @@
         ]
       },
       "name": "Qwen3.7 Plus",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "budget_tokens"
+        }
+      ],
+      "release_date": "2026-06-02",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen3.7-plus-2026-05-26": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.08,
+        "cache_write": 0.5,
+        "context_over_200k": {
+          "cache_read": 0.24,
+          "cache_write": 1.5,
+          "input": 1.2,
+          "output": 4.8
+        },
+        "input": 0.4,
+        "output": 1.6,
+        "tiers": [
+          {
+            "cache_read": 0.24,
+            "cache_write": 1.5,
+            "input": 1.2,
+            "output": 4.8,
+            "tier": {
+              "size": 256000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "多模态 Qwen 主力模型，面向长上下文智能体、视觉输入与编程",
+      "family": "qwen-plus",
+      "id": "qwen3.7-plus-2026-05-26",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-06-04",
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "qwen3.7-plus-2026-05-26",
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
