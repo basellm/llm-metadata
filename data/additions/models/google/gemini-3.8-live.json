@@ -1,0 +1,21 @@
+{
+  "$comment": "Google official model page https://aistudio.google.com/docs/models/gemini-3.8-live (inputs text, images, audio; output text and audio; 131,072 input and 65,536 output token limits; function calling and thinking supported, structured outputs not supported; USD per 1M tokens, Paid Tier). Input: text 0.75, audio 3.00; output: text 4.50, audio 12.00. Image/video input 1.00 has no field in the cost schema. Same prices on https://aistudio.google.com/docs/pricing. verified 2026-12-08",
+  "name": "Gemini 3.8 Live",
+  "reasoning": true,
+  "tool_call": true,
+  "structured_output": false,
+  "modalities": {
+    "input": ["text", "image", "audio"],
+    "output": ["text", "audio"]
+  },
+  "limit": {
+    "context": 131072,
+    "output": 65536
+  },
+  "cost": {
+    "input": 0.75,
+    "output": 4.5,
+    "input_audio": 3,
+    "output_audio": 12
+  }
+}
