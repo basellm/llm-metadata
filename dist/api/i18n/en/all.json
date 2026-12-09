@@ -1390,22 +1390,22 @@
       "qwen3.7-plus": {
         "attachment": true,
         "cost": {
-          "cache_read": 0.08,
-          "cache_write": 0.5,
+          "cache_read": 0.056,
+          "cache_write": 0.344,
           "context_over_200k": {
-            "cache_read": 0.24,
-            "cache_write": 1.5,
-            "input": 1.2,
-            "output": 4.8
+            "cache_read": 0.166,
+            "cache_write": 1.032,
+            "input": 0.826,
+            "output": 3.301
           },
-          "input": 0.4,
-          "output": 1.6,
+          "input": 0.276,
+          "output": 1.101,
           "tiers": [
             {
-              "cache_read": 0.24,
-              "cache_write": 1.5,
-              "input": 1.2,
-              "output": 4.8,
+              "cache_read": 0.166,
+              "cache_write": 1.032,
+              "input": 0.826,
+              "output": 3.301,
               "tier": {
                 "size": 256000,
                 "type": "context"
@@ -1453,22 +1453,22 @@
       "qwen3.7-plus-2026-05-26": {
         "attachment": true,
         "cost": {
-          "cache_read": 0.08,
-          "cache_write": 0.5,
+          "cache_read": 0.056,
+          "cache_write": 0.344,
           "context_over_200k": {
-            "cache_read": 0.24,
-            "cache_write": 1.5,
-            "input": 1.2,
-            "output": 4.8
+            "cache_read": 0.166,
+            "cache_write": 1.032,
+            "input": 0.826,
+            "output": 3.301
           },
-          "input": 0.4,
-          "output": 1.6,
+          "input": 0.276,
+          "output": 1.101,
           "tiers": [
             {
-              "cache_read": 0.24,
-              "cache_write": 1.5,
-              "input": 1.2,
-              "output": 4.8,
+              "cache_read": 0.166,
+              "cache_write": 1.032,
+              "input": 0.826,
+              "output": 3.301,
               "tier": {
                 "size": 256000,
                 "type": "context"
@@ -1517,10 +1517,10 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.8-flash",
         "cost": {
-          "cache_read": 0.016,
-          "cache_write": 0.2,
-          "input": 0.15,
-          "output": 0.47
+          "cache_read": 0.014,
+          "cache_write": 0.177,
+          "input": 0.113,
+          "output": 0.382
         },
         "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
         "family": "qwen-flash",
@@ -10187,6 +10187,55 @@
           }
         ],
         "release_date": "2026-11-09",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "muse-ember-1.1": {
+        "attachment": true,
+        "canonical_model_id": "meta/muse-ember-1.1",
+        "cost": {
+          "cache_read": 0.002,
+          "input": 0.07,
+          "output": 0.35
+        },
+        "description": "Muse Ember 1.1 is Meta's efficient reasoning model for high-volume agent work: tool calls, coding subtasks, routing, extraction, and document and image understanding. It improves agentic task completion over Muse Ember 1.0.",
+        "family": "muse-ember",
+        "id": "muse-ember-1.1",
+        "last_updated": "2026-12-08",
+        "limit": {
+          "context": 1048576,
+          "output": 524288
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Muse Ember 1.1",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-08",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -20983,6 +21032,78 @@
         "temperature": true,
         "tool_call": true
       },
+      "Qwen/Qwen4-35B-A3B": {
+        "attachment": false,
+        "canonical_model_id": "alibaba/qwen4-35b-a3b",
+        "cost": {
+          "cache_read": 0.012,
+          "input": 0.12,
+          "output": 0.96
+        },
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "family": "qwen",
+        "id": "Qwen/Qwen4-35B-A3B",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 65536,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen4 35B-A3B",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
+        "release_date": "2026-12-04",
+        "temperature": true,
+        "tool_call": true
+      },
+      "Qwen/Qwen4-35B-A3B:peft:262144": {
+        "attachment": false,
+        "canonical_model_id": "alibaba/qwen4-35b-a3b",
+        "cost": {
+          "cache_read": 0.012,
+          "input": 0.12,
+          "output": 0.96
+        },
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "family": "qwen",
+        "id": "Qwen/Qwen4-35B-A3B:peft:262144",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 262144,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen4 35B-A3B",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
+        "release_date": "2026-12-04",
+        "temperature": true,
+        "tool_call": true
+      },
       "deepseek-ai/DeepSeek-V4.1-Flash-1017:peft:262144": {
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -22328,8 +22449,8 @@
         },
         "last_updated": "2026-02-14",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 131072
         },
         "modalities": {
@@ -22398,8 +22519,8 @@
         },
         "last_updated": "2026-02-14",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 131072
         },
         "modalities": {
@@ -22468,9 +22589,9 @@
         },
         "last_updated": "2026-02-14",
         "limit": {
-          "context": 256000,
-          "input": 224000,
-          "output": 128000
+          "context": 262144,
+          "input": 229376,
+          "output": 131072
         },
         "modalities": {
           "input": [
@@ -22673,8 +22794,8 @@
         },
         "last_updated": "2026-06-23",
         "limit": {
-          "context": 256000,
-          "output": 256000
+          "context": 262144,
+          "output": 262144
         },
         "modalities": {
           "input": [
@@ -22887,8 +23008,8 @@
         },
         "last_updated": "2026-02-14",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 131072
         },
         "modalities": {
@@ -23638,7 +23759,7 @@
         "type": "video"
       }
     },
-    "name": "xAI",
+    "name": "SpaceXSI",
     "npm": "@ai-sdk/xai"
   },
   "xiaomi": {
@@ -23874,6 +23995,49 @@
           ]
         },
         "name": "MiMo-V2.6-Pro",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
+        "release_date": "2026-09-22",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "mimo-v2.6-pro-ultraspeed": {
+        "attachment": true,
+        "canonical_model_id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+        "cost": {
+          "cache_read": 0,
+          "input": 0,
+          "output": 0
+        },
+        "description": "MiMo pro model for strong multimodal reasoning and agent execution",
+        "family": "mimo-pro",
+        "id": "mimo-v2.6-pro-ultraspeed",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-09-22",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "MiMo-V2.6-Pro-UltraSpeed",
         "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
@@ -24126,6 +24290,49 @@
           ]
         },
         "name": "MiMo-V2.6-Pro",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
+        "release_date": "2026-09-22",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "mimo-v2.6-pro-ultraspeed": {
+        "attachment": true,
+        "canonical_model_id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+        "cost": {
+          "cache_read": 0,
+          "input": 0,
+          "output": 0
+        },
+        "description": "MiMo pro model for strong multimodal reasoning and agent execution",
+        "family": "mimo-pro",
+        "id": "mimo-v2.6-pro-ultraspeed",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-09-22",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "MiMo-V2.6-Pro-UltraSpeed",
         "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
