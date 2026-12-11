@@ -6,9 +6,10 @@
     "input": 0.15,
     "output": 0.5
   },
-  "description": "Looped MoE reasoning model (26.4B total, 3.4B active) for agentic coding, vision, and knowledge work",
+  "description": "Looped MoE reasoning model (26.4B total, 5.4B active with looping) for agentic coding, vision, and knowledge work",
   "family": "inkling-mini",
   "id": "thinkingmachines/Inkling-2-Mini",
+  "knowledge": "2026-09",
   "last_updated": "2026-11-20",
   "limit": {
     "context": 1048576,
@@ -28,11 +29,9 @@
   "reasoning": true,
   "reasoning_options": [
     {
-      "type": "toggle"
-    },
-    {
       "type": "effort",
       "values": [
+        "none",
         "low",
         "medium",
         "high",

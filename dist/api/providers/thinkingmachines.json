@@ -390,6 +390,14 @@
       "reasoning_options": [
         {
           "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "xhigh"
+          ]
         }
       ],
       "release_date": "2026-08-14",
@@ -426,6 +434,14 @@
       "reasoning_options": [
         {
           "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "xhigh"
+          ]
         }
       ],
       "release_date": "2026-08-14",
@@ -462,6 +478,14 @@
       "reasoning_options": [
         {
           "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "xhigh"
+          ]
         }
       ],
       "release_date": "2026-12-04",
@@ -498,6 +522,14 @@
       "reasoning_options": [
         {
           "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "xhigh"
+          ]
         }
       ],
       "release_date": "2026-12-04",
@@ -535,6 +567,14 @@
       "reasoning_options": [
         {
           "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
         }
       ],
       "release_date": "2026-10-17",
@@ -1107,6 +1147,7 @@
       "description": "Multimodal MoE reasoning model (975B total, 41B active) for text, image, and audio",
       "family": "inkling",
       "id": "thinkingmachines/Inkling",
+      "knowledge": "2026-04",
       "last_updated": "2026-07-15",
       "limit": {
         "context": 65536,
@@ -1152,9 +1193,10 @@
         "input": 0.15,
         "output": 0.5
       },
-      "description": "Looped MoE reasoning model (26.4B total, 3.4B active) for agentic coding, vision, and knowledge work",
+      "description": "Looped MoE reasoning model (26.4B total, 5.4B active with looping) for agentic coding, vision, and knowledge work",
       "family": "inkling-mini",
       "id": "thinkingmachines/Inkling-2-Mini",
+      "knowledge": "2026-09",
       "last_updated": "2026-11-20",
       "limit": {
         "context": 1048576,
@@ -1174,11 +1216,9 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
+            "none",
             "low",
             "medium",
             "high",
@@ -1199,9 +1239,10 @@
         "input": 0.15,
         "output": 0.5
       },
-      "description": "Looped MoE reasoning model (26.4B total, 3.4B active) for agentic coding, vision, and knowledge work",
+      "description": "Looped MoE reasoning model (26.4B total, 5.4B active with looping) for agentic coding, vision, and knowledge work",
       "family": "inkling-mini",
       "id": "thinkingmachines/Inkling-2-Mini:peft:262144",
+      "knowledge": "2026-09",
       "last_updated": "2026-11-20",
       "limit": {
         "context": 1048576,
@@ -1221,11 +1262,9 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
+            "none",
             "low",
             "medium",
             "high",
@@ -1249,6 +1288,7 @@
       "description": "Multimodal MoE reasoning model (594B total, 17B active) for agentic coding, vision, and knowledge work",
       "family": "inkling-small",
       "id": "thinkingmachines/Inkling-2-Small",
+      "knowledge": "2026-09",
       "last_updated": "2026-11-12",
       "limit": {
         "context": 1048576,
@@ -1268,11 +1308,9 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
+            "none",
             "low",
             "medium",
             "high",
@@ -1296,6 +1334,7 @@
       "description": "Multimodal MoE reasoning model (594B total, 17B active) for agentic coding, vision, and knowledge work",
       "family": "inkling-small",
       "id": "thinkingmachines/Inkling-2-Small:peft:262144",
+      "knowledge": "2026-09",
       "last_updated": "2026-11-12",
       "limit": {
         "context": 1048576,
@@ -1315,11 +1354,9 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
+            "none",
             "low",
             "medium",
             "high",
@@ -1343,6 +1380,7 @@
       "description": "Multimodal MoE reasoning model (276B total, 12B active) for text, image, and audio",
       "family": "inkling-small",
       "id": "thinkingmachines/Inkling-Small",
+      "knowledge": "2026-04",
       "last_updated": "2026-07-30",
       "limit": {
         "context": 65536,
@@ -1390,6 +1428,7 @@
       "description": "Multimodal MoE reasoning model (276B total, 12B active) for text, image, and audio",
       "family": "inkling-small",
       "id": "thinkingmachines/Inkling-Small:peft:262144",
+      "knowledge": "2026-04",
       "last_updated": "2026-07-30",
       "limit": {
         "context": 262144,
@@ -1437,6 +1476,7 @@
       "description": "Multimodal MoE reasoning model (276B total, 12B active) for text, image, and audio",
       "family": "inkling-small",
       "id": "thinkingmachines/Inkling-Small:peft:262144:sampling-nvfp4",
+      "knowledge": "2026-04",
       "last_updated": "2026-07-30",
       "limit": {
         "context": 262144,
@@ -1470,6 +1510,7 @@
         }
       ],
       "release_date": "2026-07-30",
+      "status": "deprecated",
       "temperature": true,
       "tool_call": true
     },
@@ -1484,6 +1525,7 @@
       "description": "Multimodal MoE reasoning model (975B total, 41B active) for text, image, and audio",
       "family": "inkling",
       "id": "thinkingmachines/Inkling:peft:262144",
+      "knowledge": "2026-04",
       "last_updated": "2026-07-15",
       "limit": {
         "context": 262144,
@@ -1532,6 +1574,7 @@
       "description": "Multimodal MoE reasoning model (975B total, 41B active) for text, image, and audio",
       "family": "inkling",
       "id": "thinkingmachines/Inkling:peft:262144:sampling-nvfp4",
+      "knowledge": "2026-04",
       "last_updated": "2026-07-15",
       "limit": {
         "context": 262144,
@@ -1565,6 +1608,7 @@
         }
       ],
       "release_date": "2026-07-15",
+      "status": "deprecated",
       "temperature": true,
       "tool_call": true
     },
@@ -1597,7 +1641,12 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
         }
       ],
       "release_date": "2026-08-26",
@@ -1633,7 +1682,12 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
         }
       ],
       "release_date": "2026-08-14",
