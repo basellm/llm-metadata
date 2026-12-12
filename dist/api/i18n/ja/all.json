@@ -17467,6 +17467,93 @@
         "temperature": false,
         "tool_call": true
       },
+      "gpt-6.3-astra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "input_audio": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "複雑なコーディング、ビジュアルデザイン、リサーチ、専門業務向けのOpenAIのフラッグシップ推論モデル。ネイティブな音声理解に対応。",
+        "experimental": {
+          "modes": {
+            "fast": {
+              "cost": {
+                "cache_read": 0.8,
+                "cache_write": 20,
+                "input": 16,
+                "input_audio": 16,
+                "output": 80
+              },
+              "provider": {
+                "body": {
+                  "service_tier": "priority"
+                }
+              }
+            }
+          }
+        },
+        "family": "gpt-astra",
+        "id": "gpt-6.3-astra",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
       "gpt-daybreak-blue-latest": {
         "attachment": true,
         "canonical_model_id": "openai/gpt-5.6-sol",
@@ -18751,7 +18838,7 @@
           "input": 0.7,
           "output": 2.1
         },
-        "description": "StepFun flash lane for quick reasoning and coding assistance",
+        "description": "迅速な推論とコーディング支援向けのStepFun flash lane",
         "family": "step-flash",
         "id": "step-3.5-flash",
         "interleaved": {
@@ -18798,7 +18885,7 @@
           "input": 0.7,
           "output": 2.1
         },
-        "description": "StepFun flash model for efficient reasoning, coding, and tool use",
+        "description": "効率的な推論、コーディング、ツール利用向けのStepFun flashモデル",
         "family": "step-flash",
         "id": "step-3.5-flash-2603",
         "interleaved": {
@@ -19163,7 +19250,7 @@
           "input": 0.1,
           "output": 0.3
         },
-        "description": "StepFun flash lane for quick reasoning and coding assistance",
+        "description": "迅速な推論とコーディング支援向けのStepFun flash lane",
         "family": "step-flash",
         "id": "step-3.5-flash",
         "interleaved": {
@@ -19209,7 +19296,7 @@
           "input": 0.1,
           "output": 0.3
         },
-        "description": "StepFun flash model for efficient reasoning, coding, and tool use",
+        "description": "効率的な推論、コーディング、ツール利用向けのStepFun flashモデル",
         "family": "step-flash",
         "id": "step-3.5-flash-2603",
         "interleaved": {
@@ -19502,7 +19589,7 @@
       "step-3.5-flash": {
         "attachment": false,
         "canonical_model_id": "stepfun/step-3.5-flash",
-        "description": "StepFun flash lane for quick reasoning and coding assistance",
+        "description": "迅速な推論とコーディング支援向けのStepFun flash lane",
         "family": "step-flash",
         "id": "step-3.5-flash",
         "interleaved": {
@@ -19543,7 +19630,7 @@
       "step-3.5-flash-2603": {
         "attachment": false,
         "canonical_model_id": "stepfun/step-3.5-flash-2603",
-        "description": "StepFun flash model for efficient reasoning, coding, and tool use",
+        "description": "効率的な推論、コーディング、ツール利用向けのStepFun flashモデル",
         "family": "step-flash",
         "id": "step-3.5-flash-2603",
         "interleaved": {
@@ -19736,7 +19823,7 @@
       "step-3.5-flash": {
         "attachment": false,
         "canonical_model_id": "stepfun/step-3.5-flash",
-        "description": "StepFun flash lane for quick reasoning and coding assistance",
+        "description": "迅速な推論とコーディング支援向けのStepFun flash lane",
         "family": "step-flash",
         "id": "step-3.5-flash",
         "interleaved": {
@@ -19777,7 +19864,7 @@
       "step-3.5-flash-2603": {
         "attachment": false,
         "canonical_model_id": "stepfun/step-3.5-flash-2603",
-        "description": "StepFun flash model for efficient reasoning, coding, and tool use",
+        "description": "効率的な推論、コーディング、ツール利用向けのStepFun flashモデル",
         "family": "step-flash",
         "id": "step-3.5-flash-2603",
         "interleaved": {
@@ -21798,7 +21885,7 @@
           "input": 0.15,
           "output": 0.5
         },
-        "description": "Looped MoE reasoning model (26.4B total, 5.4B active with looping) for agentic coding, vision, and knowledge work",
+        "description": "エージェント型コーディング、ビジョン、知識業務向けのループ型MoE推論モデル（総計26.4B、ループ処理時のアクティブパラメータ5.4B）",
         "family": "inkling-mini",
         "id": "thinkingmachines/Inkling-2-Mini",
         "knowledge": "2026-09",
@@ -21836,6 +21923,68 @@
         "temperature": true,
         "tool_call": true
       },
+      "thinkingmachines/Inkling-2-Mini-Base": {
+        "attachment": false,
+        "canonical_model_id": "thinkingmachines/inkling-2-mini-base",
+        "cost": {
+          "cache_read": 0.015,
+          "input": 0.15,
+          "output": 0.5
+        },
+        "description": "ファインチューニングと研究向けの事前学習済みInkling 2 Miniベースチェックポイント。事後学習なし",
+        "family": "inkling-mini-base",
+        "id": "thinkingmachines/Inkling-2-Mini-Base",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 524288,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Inkling 2 Mini Base",
+        "open_weights": true,
+        "reasoning": false,
+        "release_date": "2026-12-11",
+        "temperature": true,
+        "tool_call": false
+      },
+      "thinkingmachines/Inkling-2-Mini-Base:peft:262144": {
+        "attachment": false,
+        "canonical_model_id": "thinkingmachines/inkling-2-mini-base",
+        "cost": {
+          "cache_read": 0.015,
+          "input": 0.15,
+          "output": 0.5
+        },
+        "description": "ファインチューニングと研究向けの事前学習済みInkling 2 Miniベースチェックポイント。事後学習なし",
+        "family": "inkling-mini-base",
+        "id": "thinkingmachines/Inkling-2-Mini-Base:peft:262144",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 524288,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Inkling 2 Mini Base",
+        "open_weights": true,
+        "reasoning": false,
+        "release_date": "2026-12-11",
+        "temperature": true,
+        "tool_call": false
+      },
       "thinkingmachines/Inkling-2-Mini:peft:262144": {
         "attachment": true,
         "canonical_model_id": "thinkingmachines/inkling-2-mini",
@@ -21844,7 +21993,7 @@
           "input": 0.15,
           "output": 0.5
         },
-        "description": "Looped MoE reasoning model (26.4B total, 5.4B active with looping) for agentic coding, vision, and knowledge work",
+        "description": "エージェント型コーディング、ビジョン、知識業務向けのループ型MoE推論モデル（総計26.4B、ループ処理時のアクティブパラメータ5.4B）",
         "family": "inkling-mini",
         "id": "thinkingmachines/Inkling-2-Mini:peft:262144",
         "knowledge": "2026-09",
@@ -23735,7 +23884,7 @@
       "grok-imagine-video": {
         "attachment": true,
         "canonical_model_id": "xai/grok-imagine-video",
-        "description": "Video model for text-to-video, image-to-video, video editing and extension with native synchronized audio",
+        "description": "テキストから動画、画像から動画、動画編集、動画延長に対応する、ネイティブな同期音声付き動画モデル",
         "family": "grok-imagine-video",
         "id": "grok-imagine-video",
         "last_updated": "2026-01-28",

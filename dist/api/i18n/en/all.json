@@ -17467,6 +17467,93 @@
         "temperature": false,
         "tool_call": true
       },
+      "gpt-6.3-astra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra",
+        "cost": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "input_audio": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+        "experimental": {
+          "modes": {
+            "fast": {
+              "cost": {
+                "cache_read": 0.8,
+                "cache_write": 20,
+                "input": 16,
+                "input_audio": 16,
+                "output": 80
+              },
+              "provider": {
+                "body": {
+                  "service_tier": "priority"
+                }
+              }
+            }
+          }
+        },
+        "family": "gpt-astra",
+        "id": "gpt-6.3-astra",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
       "gpt-daybreak-blue-latest": {
         "attachment": true,
         "canonical_model_id": "openai/gpt-5.6-sol",
@@ -21835,6 +21922,68 @@
         "release_date": "2026-11-20",
         "temperature": true,
         "tool_call": true
+      },
+      "thinkingmachines/Inkling-2-Mini-Base": {
+        "attachment": false,
+        "canonical_model_id": "thinkingmachines/inkling-2-mini-base",
+        "cost": {
+          "cache_read": 0.015,
+          "input": 0.15,
+          "output": 0.5
+        },
+        "description": "Pretrained Inkling 2 Mini base checkpoint for fine-tuning and research, without post-training",
+        "family": "inkling-mini-base",
+        "id": "thinkingmachines/Inkling-2-Mini-Base",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 524288,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Inkling 2 Mini Base",
+        "open_weights": true,
+        "reasoning": false,
+        "release_date": "2026-12-11",
+        "temperature": true,
+        "tool_call": false
+      },
+      "thinkingmachines/Inkling-2-Mini-Base:peft:262144": {
+        "attachment": false,
+        "canonical_model_id": "thinkingmachines/inkling-2-mini-base",
+        "cost": {
+          "cache_read": 0.015,
+          "input": 0.15,
+          "output": 0.5
+        },
+        "description": "Pretrained Inkling 2 Mini base checkpoint for fine-tuning and research, without post-training",
+        "family": "inkling-mini-base",
+        "id": "thinkingmachines/Inkling-2-Mini-Base:peft:262144",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 524288,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Inkling 2 Mini Base",
+        "open_weights": true,
+        "reasoning": false,
+        "release_date": "2026-12-11",
+        "temperature": true,
+        "tool_call": false
       },
       "thinkingmachines/Inkling-2-Mini:peft:262144": {
         "attachment": true,
