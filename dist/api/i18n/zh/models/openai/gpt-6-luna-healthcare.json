@@ -1,0 +1,85 @@
+{
+  "attachment": true,
+  "canonical_model_id": "openai/gpt-6-luna-healthcare",
+  "cost": {
+    "cache_read": 0.01,
+    "cache_write": 0.125,
+    "context_over_200k": {
+      "cache_read": 0.02,
+      "cache_write": 0.25,
+      "input": 0.2,
+      "output": 0.75
+    },
+    "input": 0.1,
+    "output": 0.5,
+    "tiers": [
+      {
+        "cache_read": 0.02,
+        "cache_write": 0.25,
+        "input": 0.2,
+        "output": 0.75,
+        "tier": {
+          "size": 272000,
+          "type": "context"
+        }
+      }
+    ]
+  },
+  "description": "GPT-6 Luna paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+  "experimental": {
+    "modes": {
+      "fast": {
+        "cost": {
+          "cache_read": 0.02,
+          "cache_write": 0.25,
+          "input": 0.2,
+          "output": 1
+        },
+        "provider": {
+          "body": {
+            "service_tier": "priority"
+          }
+        }
+      }
+    }
+  },
+  "family": "gpt-luna",
+  "id": "gpt-6-luna-healthcare",
+  "knowledge": "2026-05-18",
+  "last_updated": "2026-12-11",
+  "limit": {
+    "context": 1050000,
+    "input": 922000,
+    "output": 128000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "pdf"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "GPT-6 Luna Healthcare",
+  "open_weights": false,
+  "reasoning": true,
+  "reasoning_options": [
+    {
+      "type": "effort",
+      "values": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    }
+  ],
+  "release_date": "2026-12-11",
+  "structured_output": true,
+  "temperature": true,
+  "tool_call": true
+}

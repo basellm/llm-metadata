@@ -4885,7 +4885,7 @@
         "attachment": true,
         "audio": false,
         "image": true,
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "temperature": true,
         "tool_call": true
@@ -10502,7 +10502,7 @@
       "tags": []
     },
     {
-      "description": "透明性の高い分析、数学、複雑な意思決定向けの Mistral 推論モデル",
+      "description": "エンタープライズアシスタント、多言語業務、ツール利用向けのバランス型 Mistral モデル",
       "firm": "mistral",
       "flags": {
         "attachment": true,
@@ -10515,8 +10515,8 @@
       },
       "icon": "lb:mistral-color",
       "id": "magistral-medium-latest",
-      "knowledge": "2025-06",
-      "lastUpdated": "2025-03-20",
+      "knowledge": null,
+      "lastUpdated": "2026-04-28",
       "maxCtxTokens": 262144,
       "maxOutputTokens": 262144,
       "modalities": {
@@ -10536,7 +10536,7 @@
         "input": 1.5,
         "output": 7.5
       },
-      "releaseDate": "2025-03-17",
+      "releaseDate": "2026-04-28",
       "tags": []
     },
     {
@@ -12604,154 +12604,6 @@
       "tags": []
     },
     {
-      "description": "推論、コーディング、文章作成、ツールワークフロー向けの初代 GPT-5 主力モデル",
-      "firm": "openai",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": false,
-        "reasoning": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "icon": "lb:openai",
-      "id": "gpt-5",
-      "knowledge": "2024-09-30",
-      "lastUpdated": "2025-08-07",
-      "maxCtxTokens": 400000,
-      "maxOutputTokens": 128000,
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GPT-5",
-      "price": {
-        "cacheRead": 0.125,
-        "cacheWrite": null,
-        "input": 1.25,
-        "output": 10
-      },
-      "releaseDate": "2025-08-07",
-      "tags": []
-    },
-    {
-      "description": "応答性の高いエージェント、コーディング支援、日常の自動化向けの小型 GPT-5",
-      "firm": "openai",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": false,
-        "reasoning": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "icon": "lb:openai",
-      "id": "gpt-5-mini",
-      "knowledge": "2024-05-31",
-      "lastUpdated": "2025-08-07",
-      "maxCtxTokens": 400000,
-      "maxOutputTokens": 128000,
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GPT-5 Mini",
-      "price": {
-        "cacheRead": 0.025,
-        "cacheWrite": null,
-        "input": 0.25,
-        "output": 2
-      },
-      "releaseDate": "2025-08-07",
-      "tags": []
-    },
-    {
-      "description": "ルーティング、抽出、分類、バッチ処理向けの超小型 GPT-5",
-      "firm": "openai",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": false,
-        "reasoning": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "icon": "lb:openai",
-      "id": "gpt-5-nano",
-      "knowledge": "2024-05-31",
-      "lastUpdated": "2025-08-07",
-      "maxCtxTokens": 400000,
-      "maxOutputTokens": 128000,
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GPT-5 Nano",
-      "price": {
-        "cacheRead": 0.005,
-        "cacheWrite": null,
-        "input": 0.05,
-        "output": 0.4
-      },
-      "releaseDate": "2025-08-07",
-      "tags": []
-    },
-    {
-      "description": "難度の高い分析、コードレビュー、計画向けの高精度 GPT-5 ティア",
-      "firm": "openai",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": false,
-        "reasoning": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "icon": "lb:openai",
-      "id": "gpt-5-pro",
-      "knowledge": "2024-09-30",
-      "lastUpdated": "2025-10-06",
-      "maxCtxTokens": 400000,
-      "maxOutputTokens": 272000,
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GPT-5 Pro",
-      "price": {
-        "cacheRead": null,
-        "cacheWrite": null,
-        "input": 15,
-        "output": 120
-      },
-      "releaseDate": "2025-10-06",
-      "tags": []
-    },
-    {
       "description": "コーディング、プロダクト開発、ツール支援タスク向けに研ぎ澄まされた GPT-5 世代",
       "firm": "openai",
       "flags": {
@@ -13392,6 +13244,44 @@
       "tags": []
     },
     {
+      "description": "GPT-6 Luna paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "firm": "openai",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:openai",
+      "id": "gpt-6-luna-healthcare",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6 Luna Healthcare",
+      "price": {
+        "cacheRead": 0.01,
+        "cacheWrite": 0.125,
+        "input": 0.1,
+        "output": 0.5
+      },
+      "releaseDate": "2026-12-11",
+      "tags": []
+    },
+    {
       "description": "複雑なコーディングとエージェント型ワークフロー向けのOpenAIモデル",
       "firm": "openai",
       "flags": {
@@ -13541,6 +13431,44 @@
         "output": 5
       },
       "releaseDate": "2026-10-26",
+      "tags": []
+    },
+    {
+      "description": "GPT-6.1 Terra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "firm": "openai",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:openai",
+      "id": "gpt-6.1-terra-healthcare",
+      "knowledge": "2026-06-01",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.1 Terra Healthcare",
+      "price": {
+        "cacheRead": 0.05,
+        "cacheWrite": 1.25,
+        "input": 1,
+        "output": 5
+      },
+      "releaseDate": "2026-12-11",
       "tags": []
     },
     {
@@ -13725,6 +13653,45 @@
         ]
       },
       "name": "GPT-6.3 Astra",
+      "price": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "input": 8,
+        "output": 40
+      },
+      "releaseDate": "2026-12-11",
+      "tags": []
+    },
+    {
+      "description": "GPT-6.3 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "firm": "openai",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:openai",
+      "id": "gpt-6.3-astra-healthcare",
+      "knowledge": "2026-05-18",
+      "lastUpdated": "2026-12-11",
+      "maxCtxTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra Healthcare",
       "price": {
         "cacheRead": 0.4,
         "cacheWrite": 10,
@@ -13922,81 +13889,6 @@
         "output": 2.4
       },
       "releaseDate": null,
-      "tags": []
-    },
-    {
-      "description": "難解な数学、コーディング、多段階分析向けの熟考型 o シリーズ推論モデル",
-      "firm": "openai",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": false,
-        "reasoning": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "icon": "lb:openai",
-      "id": "o3",
-      "knowledge": "2024-06",
-      "lastUpdated": "2025-04-16",
-      "maxCtxTokens": 200000,
-      "maxOutputTokens": 100000,
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o3",
-      "price": {
-        "cacheRead": 0.5,
-        "cacheWrite": null,
-        "input": 2,
-        "output": 8
-      },
-      "releaseDate": "2025-04-16",
-      "tags": []
-    },
-    {
-      "description": "難度の高い技術的推論と慎重な回答向けの高強度 o3 ティア",
-      "firm": "openai",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": false,
-        "reasoning": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "icon": "lb:openai",
-      "id": "o3-pro",
-      "knowledge": "2024-06",
-      "lastUpdated": "2025-06-10",
-      "maxCtxTokens": 200000,
-      "maxOutputTokens": 100000,
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o3-pro",
-      "price": {
-        "cacheRead": null,
-        "cacheWrite": null,
-        "input": 20,
-        "output": 80
-      },
-      "releaseDate": "2025-06-10",
       "tags": []
     },
     {
@@ -16059,42 +15951,6 @@
       "tags": []
     },
     {
-      "description": "Agent 能力と複雑なタスク実行能力を大幅に強化した次世代の生産性モデル。",
-      "firm": "tencent-token-plan",
-      "flags": {
-        "attachment": false,
-        "audio": false,
-        "image": false,
-        "open_weights": true,
-        "reasoning": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:hunyuan-color",
-      "id": "hy4-preview",
-      "knowledge": null,
-      "lastUpdated": "2026-08-28",
-      "maxCtxTokens": 1048576,
-      "maxOutputTokens": 65536,
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Hy4 preview",
-      "price": {
-        "cacheRead": 0.044915,
-        "cacheWrite": null,
-        "input": 0.898298,
-        "output": 2.694894
-      },
-      "releaseDate": "2026-08-28",
-      "tags": []
-    },
-    {
       "description": "102言語に対応するTencent Hy第3世代の1.8B密モデル",
       "firm": "tencent-tokenhub",
       "flags": {
@@ -16310,42 +16166,6 @@
         "output": 0.281
       },
       "releaseDate": "2026-11-16",
-      "tags": []
-    },
-    {
-      "description": "Agent 能力と複雑なタスク実行能力を大幅に強化した次世代の生産性モデル。",
-      "firm": "tencent-tokenhub",
-      "flags": {
-        "attachment": false,
-        "audio": false,
-        "image": false,
-        "open_weights": true,
-        "reasoning": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:hunyuan-color",
-      "id": "hy4-preview",
-      "knowledge": null,
-      "lastUpdated": "2026-08-28",
-      "maxCtxTokens": 1048576,
-      "maxOutputTokens": 65536,
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Hy4 preview",
-      "price": {
-        "cacheRead": 0.042,
-        "cacheWrite": null,
-        "input": 0.834,
-        "output": 2.501
-      },
-      "releaseDate": "2026-08-28",
       "tags": []
     },
     {
@@ -18380,7 +18200,7 @@
       "icon": "lb:doubao-color",
       "id": "doubao-seed-evolving",
       "knowledge": null,
-      "lastUpdated": "2026-06-23",
+      "lastUpdated": "2026-11-05",
       "maxCtxTokens": 1048576,
       "maxOutputTokens": 262144,
       "modalities": {
@@ -18571,7 +18391,7 @@
       "icon": "lb:doubao-color",
       "id": "doubao-seed-evolving",
       "knowledge": null,
-      "lastUpdated": "2026-06-23",
+      "lastUpdated": "2026-11-05",
       "maxCtxTokens": 1048576,
       "maxOutputTokens": 262144,
       "modalities": {
@@ -20329,150 +20149,6 @@
       "tags": []
     },
     {
-      "description": "信頼性の高いコーディング、推論、構造化エージェントタスク向けの成熟した GLM モデル",
-      "firm": "zai-coding-plan",
-      "flags": {
-        "attachment": false,
-        "audio": false,
-        "image": false,
-        "open_weights": true,
-        "reasoning": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:zai",
-      "id": "glm-4.7",
-      "knowledge": "2025-04",
-      "lastUpdated": "2025-12-22",
-      "maxCtxTokens": 202752,
-      "maxOutputTokens": 131072,
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM-4.7",
-      "price": {
-        "cacheRead": null,
-        "cacheWrite": null,
-        "input": null,
-        "output": null
-      },
-      "releaseDate": "2025-12-22",
-      "tags": []
-    },
-    {
-      "description": "より低い遅延を求めるコーディングエージェント向けの高速版 GLM-5",
-      "firm": "zai-coding-plan",
-      "flags": {
-        "attachment": false,
-        "audio": false,
-        "image": false,
-        "open_weights": false,
-        "reasoning": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:zai",
-      "id": "glm-5-turbo",
-      "knowledge": null,
-      "lastUpdated": "2026-03-15",
-      "maxCtxTokens": 202752,
-      "maxOutputTokens": 131072,
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM-5-Turbo",
-      "price": {
-        "cacheRead": null,
-        "cacheWrite": null,
-        "input": null,
-        "output": null
-      },
-      "releaseDate": "2026-03-15",
-      "tags": []
-    },
-    {
-      "description": "長期コーディングエージェントと 100 万トークンコンテキスト作業向けのオープン GLM フラッグシップモデル",
-      "firm": "zai-coding-plan",
-      "flags": {
-        "attachment": false,
-        "audio": false,
-        "image": false,
-        "open_weights": true,
-        "reasoning": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:zai",
-      "id": "glm-5.2",
-      "knowledge": null,
-      "lastUpdated": "2026-06-16",
-      "maxCtxTokens": 1000000,
-      "maxOutputTokens": 131072,
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM-5.2",
-      "price": {
-        "cacheRead": null,
-        "cacheWrite": null,
-        "input": null,
-        "output": null
-      },
-      "releaseDate": "2026-06-16",
-      "tags": []
-    },
-    {
-      "description": "長期コーディングエージェントと 100 万トークンコンテキスト作業向けのオープン GLM フラッグシップモデル",
-      "firm": "zai-coding-plan",
-      "flags": {
-        "attachment": false,
-        "audio": false,
-        "image": false,
-        "open_weights": true,
-        "reasoning": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:zai",
-      "id": "glm-5.2-highspeed",
-      "knowledge": null,
-      "lastUpdated": "2026-06-16",
-      "maxCtxTokens": 1000000,
-      "maxOutputTokens": 131072,
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM-5.2 Highspeed",
-      "price": {
-        "cacheRead": null,
-        "cacheWrite": null,
-        "input": null,
-        "output": null
-      },
-      "releaseDate": "2026-06-16",
-      "tags": []
-    },
-    {
       "description": "長期コーディング、エージェント、複雑なプロジェクト遂行向けの GLM フラッグシップモデル",
       "firm": "zai-coding-plan",
       "flags": {
@@ -20545,42 +20221,6 @@
         "output": null
       },
       "releaseDate": "2026-08-26",
-      "tags": []
-    },
-    {
-      "description": "長期コーディング、エージェント、複雑なプロジェクト遂行向けの GLM フラッグシップモデル",
-      "firm": "zai-coding-plan",
-      "flags": {
-        "attachment": false,
-        "audio": false,
-        "image": false,
-        "open_weights": true,
-        "reasoning": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:zai",
-      "id": "glm-5.3-highspeed",
-      "knowledge": null,
-      "lastUpdated": "2026-08-14",
-      "maxCtxTokens": 1000000,
-      "maxOutputTokens": 131072,
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM-5.3 Highspeed",
-      "price": {
-        "cacheRead": null,
-        "cacheWrite": null,
-        "input": null,
-        "output": null
-      },
-      "releaseDate": "2026-08-14",
       "tags": []
     },
     {
