@@ -426,6 +426,57 @@
       "temperature": true,
       "tool_call": true
     },
+    "doubao-seed-2-2-turbo-261215": {
+      "attachment": true,
+      "canonical_model_id": "bytedance-seed/seed-2.2-turbo",
+      "cost": {
+        "cache_read": 0.02238,
+        "input": 0.44765,
+        "input_audio": 6.71468,
+        "output": 2.23823
+      },
+      "description": "Next-generation ByteDance Seed model with text, image, video, and audio understanding for agent, office, and knowledge work",
+      "family": "seed-turbo",
+      "id": "doubao-seed-2-2-turbo-261215",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-15",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Seed 2.2 Turbo",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-15",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "doubao-seed-character-260628": {
       "attachment": true,
       "canonical_model_id": "bytedance-seed/seed-character",
@@ -502,7 +553,7 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-11-05",
+      "last_updated": "2026-12-16",
       "limit": {
         "context": 1048576,
         "input": 1048576,
@@ -512,6 +563,7 @@
         "input": [
           "text",
           "image",
+          "audio",
           "video",
           "pdf"
         ],
@@ -528,8 +580,8 @@
           "values": [
             "none",
             "low",
-            "medium",
-            "high"
+            "high",
+            "max"
           ]
         }
       ],

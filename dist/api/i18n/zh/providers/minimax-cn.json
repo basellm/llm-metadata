@@ -13,6 +13,52 @@
   "id": "minimax-cn",
   "lobeIcon": "Minimax.Color",
   "models": {
+    "DeepSeek-Flash": {
+      "attachment": true,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "cost": {
+        "cache_read": 0.003,
+        "input": 0.1498,
+        "output": 0.5993
+      },
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+      "family": "deepseek-flash",
+      "id": "DeepSeek-Flash",
+      "knowledge": "2025-05",
+      "last_updated": "2026-12-14",
+      "limit": {
+        "context": 1000000,
+        "output": 393216
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1214",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-14",
+      "temperature": true,
+      "tool_call": true
+    },
     "MiniMax-H3": {
       "attachment": true,
       "cost": {
@@ -387,7 +433,8 @@
       "modalities": {
         "input": [
           "text",
-          "image"
+          "image",
+          "video"
         ],
         "output": [
           "text"
@@ -409,6 +456,52 @@
         }
       ],
       "release_date": "2026-12-03",
+      "structured_output": false,
+      "temperature": false,
+      "tool_call": true
+    },
+    "MiniMax-M4-Highspeed": {
+      "attachment": true,
+      "canonical_model_id": "minimax/MiniMax-M4-Highspeed",
+      "cost": {
+        "cache_read": 0.0899,
+        "input": 1.4981,
+        "output": 5.9925
+      },
+      "description": "High-speed MiniMax-M4 with the same performance and about 2-3x output speed",
+      "family": "minimax-m",
+      "id": "MiniMax-M4-Highspeed",
+      "last_updated": "2026-12-14",
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MiniMax-M4-Highspeed",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-14",
       "structured_output": false,
       "temperature": false,
       "tool_call": true

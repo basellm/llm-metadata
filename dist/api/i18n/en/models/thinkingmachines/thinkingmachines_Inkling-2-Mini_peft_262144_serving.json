@@ -1,0 +1,50 @@
+{
+  "attachment": true,
+  "canonical_model_id": "thinkingmachines/inkling-2-mini",
+  "cost": {
+    "cache_read": 0.015,
+    "input": 0.15,
+    "output": 0.5
+  },
+  "description": "Looped MoE reasoning model (26.4B total, 5.4B active with looping) for agentic coding, vision, and knowledge work",
+  "family": "inkling-mini",
+  "id": "thinkingmachines/Inkling-2-Mini:peft:262144:serving",
+  "knowledge": "2026-09",
+  "last_updated": "2026-11-20",
+  "limit": {
+    "context": 262144,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "Inkling 2 Mini",
+  "open_weights": true,
+  "provider": {
+    "api": "https://serving.thinkingmachines.dev/prod/anthropic/api/v1"
+  },
+  "reasoning": true,
+  "reasoning_options": [
+    {
+      "type": "effort",
+      "values": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    }
+  ],
+  "release_date": "2026-11-20",
+  "status": "beta",
+  "temperature": true,
+  "tool_call": true
+}
