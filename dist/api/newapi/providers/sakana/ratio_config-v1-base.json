@@ -1,11 +1,15 @@
 {
   "data": {
     "billing_expr": {
+      "fugu-max": "tier(\"standard\", p * 1 + cr * 0.1 + c * 4.5)",
+      "fugu-max-v2.0": "tier(\"standard\", p * 1 + cr * 0.1 + c * 4.5)",
       "fugu-ultra": "len <= 272000 ? tier(\"0_272k\", p * 5 + cr * 0.5 + c * 30) : tier(\"272k_plus\", p * 10 + cr * 1 + c * 45)",
       "fugu-ultra-20260615": "len <= 272000 ? tier(\"0_272k\", p * 5 + cr * 0.5 + c * 30) : tier(\"272k_plus\", p * 10 + cr * 1 + c * 45)",
       "sakana-namazu": "tier(\"standard\", p * 0.95 + cr * 0.15 + c * 4)"
     },
     "billing_mode": {
+      "fugu-max": "tiered_expr",
+      "fugu-max-v2.0": "tiered_expr",
       "fugu-ultra": "tiered_expr",
       "fugu-ultra-20260615": "tiered_expr",
       "sakana-namazu": "tiered_expr"
