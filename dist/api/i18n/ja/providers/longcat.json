@@ -90,6 +90,43 @@
       "release_date": "2026-11-02",
       "temperature": false,
       "tool_call": true
+    },
+    "LongCat-2.6-Flash-Preview": {
+      "attachment": true,
+      "canonical_model_id": "meituan/longcat-2.6-flash-preview",
+      "description": "エージェント型コーディング向けのMeituanの高速なマルチモーダル推論モデル（プレビュー）。視覚理解と1M-tokenのコンテキストウィンドウに対応",
+      "family": "longcat-flash",
+      "id": "LongCat-2.6-Flash-Preview",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-18",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "LongCat-2.6-Flash-Preview",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-12-18",
+      "status": "beta",
+      "temperature": false,
+      "tool_call": true
     }
   },
   "name": "LongCat",

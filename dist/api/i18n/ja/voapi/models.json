@@ -7118,6 +7118,46 @@
       "tags": []
     },
     {
+      "description": "高負荷ワークロード、並列サブエージェント、日常的なコーディング向けの高速・効率的なGoogleのGeminiモデル。5段階の思考レベルと1M-tokenのコンテキストウィンドウを備える",
+      "firm": "google",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:gemini-color",
+      "id": "gemini-helium",
+      "knowledge": null,
+      "lastUpdated": "2026-12-18",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 65536,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Gemini Helium",
+      "price": {
+        "cacheRead": 0.075,
+        "cacheWrite": null,
+        "input": 1.5,
+        "output": 7.5
+      },
+      "releaseDate": "2026-12-18",
+      "tags": []
+    },
+    {
       "description": "エージェント型コーディングと複雑な問題解決向けの推論重視 Gemini プレビュー版",
       "firm": "google",
       "flags": {
@@ -7980,6 +8020,44 @@
       "tags": []
     },
     {
+      "description": "エージェント型コーディング向けのMeituanの高速なマルチモーダル推論モデル（プレビュー）。視覚理解と1M-tokenのコンテキストウィンドウに対応",
+      "firm": "longcat",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:longcat-color",
+      "id": "LongCat-2.6-Flash-Preview",
+      "knowledge": null,
+      "lastUpdated": "2026-12-18",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 262144,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "LongCat-2.6-Flash-Preview",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-18",
+      "tags": []
+    },
+    {
       "description": "Muse EmberはMeta最小かつ最も効率的な推論モデルで、ツール呼び出し、コーディングのサブタスク、ルーティング、抽出、長文書の解析など、エージェントが日々繰り返す作業向けに構築されています。Muse WonderまたはMuse Sparkと組み合わせることで、これらが計画を立てる一方、Muse Emberが大量処理を担います。",
       "firm": "meta",
       "flags": {
@@ -8633,7 +8711,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -8671,7 +8749,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -9406,7 +9484,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -9444,7 +9522,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -10027,7 +10105,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -10065,7 +10143,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -10103,7 +10181,7 @@
         "image": true,
         "open_weights": false,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -10432,7 +10510,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -10470,7 +10548,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -10508,7 +10586,7 @@
         "image": true,
         "open_weights": false,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -10913,6 +10991,82 @@
         "output": 0.15
       },
       "releaseDate": "2025-12-02",
+      "tags": []
+    },
+    {
+      "description": "エージェント業務とコーディング向けの、422Bパラメータ（アクティブ24B）のMistralマルチモーダルMoE推論モデル",
+      "firm": "mistral",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:mistral-color",
+      "id": "mistral-5-flash",
+      "knowledge": null,
+      "lastUpdated": "2026-12-17",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 256000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral 5 Flash",
+      "price": {
+        "cacheRead": 0.025,
+        "cacheWrite": null,
+        "input": 0.21,
+        "output": 0.6
+      },
+      "releaseDate": "2026-12-17",
+      "tags": []
+    },
+    {
+      "description": "単一GPUで動作する、95Bパラメータ（アクティブ7B）のMistralコンパクトマルチモーダルMoE推論モデル",
+      "firm": "mistral",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:mistral-color",
+      "id": "mistral-5-nano",
+      "knowledge": null,
+      "lastUpdated": "2026-12-17",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 256000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral 5 Nano",
+      "price": {
+        "cacheRead": 0.0125,
+        "cacheWrite": null,
+        "input": 0.105,
+        "output": 0.3
+      },
+      "releaseDate": "2026-12-17",
       "tags": []
     },
     {
@@ -14920,7 +15074,7 @@
       "tags": []
     },
     {
-      "description": "SenseNova multimodal agent model for office work and visual creation, with deep thinking, tool calling and long context",
+      "description": "オフィス業務とビジュアル制作向けのSenseNovaマルチモーダルエージェントモデル。深い思考、ツール呼び出し、長いコンテキストに対応",
       "firm": "sensenova",
       "flags": {
         "attachment": true,
@@ -15326,6 +15480,43 @@
       "tags": []
     },
     {
+      "description": "音声またはテキストの発話を入力し、トーンと文脈を読み取り、ツールを呼び出してテキストで応答する音声理解チャットモデル",
+      "firm": "stepfun",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:stepfun",
+      "id": "stepaudio-3-chat",
+      "knowledge": null,
+      "lastUpdated": "2026-12-18",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "StepAudio 3 Chat",
+      "price": {
+        "cacheRead": 0.10427,
+        "cacheWrite": null,
+        "input": 0.4022,
+        "output": 3.2772
+      },
+      "releaseDate": "2026-12-18",
+      "tags": []
+    },
+    {
       "description": "画像と動画の理解、テキスト出力に対応した高速なStepFun visionモデル",
       "firm": "stepfun-ai",
       "flags": {
@@ -15659,6 +15850,43 @@
       "tags": []
     },
     {
+      "description": "音声またはテキストの発話を入力し、トーンと文脈を読み取り、ツールを呼び出してテキストで応答する音声理解チャットモデル",
+      "firm": "stepfun-ai",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:stepfun",
+      "id": "stepaudio-3-chat",
+      "knowledge": null,
+      "lastUpdated": "2026-12-18",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "StepAudio 3 Chat",
+      "price": {
+        "cacheRead": 0.1,
+        "cacheWrite": null,
+        "input": 0.5,
+        "output": 3.5
+      },
+      "releaseDate": "2026-12-18",
+      "tags": []
+    },
+    {
       "description": "迅速な推論とコーディング支援向けのStepFun flash lane",
       "firm": "stepfun-ai-step-plan",
       "flags": {
@@ -15807,44 +16035,6 @@
       "tags": []
     },
     {
-      "description": "ネイティブなテキスト、画像、動画入力と1M-tokenコンテキストウィンドウを備えた、コーディングおよび専門知識業務向けStepFunの次世代フラッグシップベースモデル",
-      "firm": "stepfun-ai-step-plan",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": true,
-        "reasoning": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:stepfun",
-      "id": "step-5-preview",
-      "knowledge": null,
-      "lastUpdated": "2026-09-20",
-      "maxCtxTokens": 1000000,
-      "maxOutputTokens": 65536,
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Step 5 Preview",
-      "price": {
-        "cacheRead": null,
-        "cacheWrite": null,
-        "input": null,
-        "output": null
-      },
-      "releaseDate": "2026-09-16",
-      "tags": []
-    },
-    {
       "description": "迅速な推論とコーディング支援向けのStepFun flash lane",
       "firm": "stepfun-step-plan",
       "flags": {
@@ -15990,44 +16180,6 @@
         "output": null
       },
       "releaseDate": "2026-12-01",
-      "tags": []
-    },
-    {
-      "description": "ネイティブなテキスト、画像、動画入力と1M-tokenコンテキストウィンドウを備えた、コーディングおよび専門知識業務向けStepFunの次世代フラッグシップベースモデル",
-      "firm": "stepfun-step-plan",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": true,
-        "reasoning": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:stepfun",
-      "id": "step-5-preview",
-      "knowledge": null,
-      "lastUpdated": "2026-09-20",
-      "maxCtxTokens": 1000000,
-      "maxOutputTokens": 65536,
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Step 5 Preview",
-      "price": {
-        "cacheRead": null,
-        "cacheWrite": null,
-        "input": null,
-        "output": null
-      },
-      "releaseDate": "2026-09-16",
       "tags": []
     },
     {
@@ -16589,6 +16741,42 @@
       },
       "icon": "",
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144",
+      "knowledge": "2025-05",
+      "lastUpdated": "2026-12-14",
+      "maxCtxTokens": 262144,
+      "maxOutputTokens": 262144,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1214",
+      "price": {
+        "cacheRead": 0.035,
+        "cacheWrite": null,
+        "input": 0.35,
+        "output": 1.4
+      },
+      "releaseDate": "2026-12-14",
+      "tags": []
+    },
+    {
+      "description": "長期的なエージェントタスク、コンピューター操作、プロジェクト構築を改善した12月14日版のDeepSeek V4.1 Flash",
+      "firm": "thinkingmachines",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144:serving",
       "knowledge": "2025-05",
       "lastUpdated": "2026-12-14",
       "maxCtxTokens": 262144,
@@ -18132,6 +18320,46 @@
       "tags": []
     },
     {
+      "description": "ByteDanceのCozeシリーズ初のモデル。企業の本番業務向けに調整され、コーディングとエージェント機能を強化し、token効率も向上",
+      "firm": "volcengine",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:doubao-color",
+      "id": "coze-2-2-turbo-261215",
+      "knowledge": null,
+      "lastUpdated": "2026-12-16",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 262144,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Coze 2.2 Turbo",
+      "price": {
+        "cacheRead": 0.02234,
+        "cacheWrite": null,
+        "input": 0.44689,
+        "output": 2.23446
+      },
+      "releaseDate": "2026-12-16",
+      "tags": []
+    },
+    {
       "description": "本番環境のチャット、分析、構造化生成向けのコスト効率に優れた ByteDance Seed 2.0 モデル",
       "firm": "volcengine",
       "flags": {
@@ -18422,7 +18650,7 @@
       "icon": "lb:doubao-color",
       "id": "doubao-seed-2-2-turbo-261215",
       "knowledge": null,
-      "lastUpdated": "2026-12-15",
+      "lastUpdated": "2026-12-16",
       "maxCtxTokens": 1048576,
       "maxOutputTokens": 262144,
       "modalities": {
@@ -18444,7 +18672,43 @@
         "input": 0.44765,
         "output": 2.23823
       },
-      "releaseDate": "2026-12-15",
+      "releaseDate": "2026-12-16",
+      "tags": []
+    },
+    {
+      "description": "ロールプレイとストーリーナレーション向けのByteDance Seedキャラクターモデル。長編の語りや複数キャラクター間のプロットのやり取りに対応",
+      "firm": "volcengine",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:doubao-color",
+      "id": "doubao-seed-character-251128",
+      "knowledge": null,
+      "lastUpdated": "2026-04",
+      "maxCtxTokens": 131072,
+      "maxOutputTokens": 32768,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Seed Character 251128",
+      "price": {
+        "cacheRead": 0.02383,
+        "cacheWrite": null,
+        "input": 0.11917,
+        "output": 0.29793
+      },
+      "releaseDate": "2026-04",
       "tags": []
     },
     {

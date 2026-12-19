@@ -13,6 +13,57 @@
   "id": "volcengine",
   "lobeIcon": "Doubao.Color",
   "models": {
+    "coze-2-2-turbo-261215": {
+      "attachment": true,
+      "canonical_model_id": "bytedance-seed/coze-2.2-turbo",
+      "cost": {
+        "cache_read": 0.02234,
+        "input": 0.44689,
+        "input_audio": 6.70339,
+        "output": 2.23446
+      },
+      "description": "ByteDance Coze 系列的首个模型，针对企业生产工作进行调优，具备更强的编程和智能体能力以及更高的 token 效率",
+      "family": "coze-turbo",
+      "id": "coze-2-2-turbo-261215",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-16",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Coze 2.2 Turbo",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-16",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "doubao-seed-2-0-lite-260428": {
       "attachment": true,
       "canonical_model_id": "bytedance-seed/seed-2.0-lite",
@@ -441,7 +492,7 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-12-15",
+      "last_updated": "2026-12-16",
       "limit": {
         "context": 1048576,
         "output": 262144
@@ -472,8 +523,51 @@
           ]
         }
       ],
-      "release_date": "2026-12-15",
+      "release_date": "2026-12-16",
       "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "doubao-seed-character-251128": {
+      "attachment": false,
+      "canonical_model_id": "bytedance-seed/seed-character-251128",
+      "cost": {
+        "cache_read": 0.02383,
+        "input": 0.11917,
+        "output": 0.29793,
+        "tiers": [
+          {
+            "cache_read": 0.02383,
+            "input": 0.17876,
+            "output": 0.89378,
+            "tier": {
+              "size": 32768,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "ByteDance Seed 角色模型，适用于角色扮演和故事叙述，支持长篇故事叙述与多角色剧情互动",
+      "family": "seed",
+      "id": "doubao-seed-character-251128",
+      "last_updated": "2026-04",
+      "limit": {
+        "context": 131072,
+        "input": 98304,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Seed Character 251128",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-04",
       "temperature": true,
       "tool_call": true
     },
