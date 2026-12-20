@@ -198,6 +198,7 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2025-10-02",
+      "status": "deprecated",
       "temperature": true,
       "tool_call": false,
       "type": "image"
@@ -285,9 +286,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemini-2.5-pro",
       "cost": {
-        "cache_read": 0.075,
-        "input": 0.75,
-        "output": 3.75
+        "cache_read": 0.15,
+        "input": 1.5,
+        "output": 7.5
       },
       "description": "コーディング、数学、マルチモーダル分析で実績のある Google の推論モデル",
       "family": "gemini-pro",
@@ -587,7 +588,7 @@
       "release_date": "2026-06-30",
       "structured_output": false,
       "temperature": true,
-      "tool_call": true,
+      "tool_call": false,
       "type": "image"
     },
     "gemini-3.1-flash-live-preview": {
@@ -667,8 +668,7 @@
       },
       "name": "Gemini 3.1 Flash TTS Preview",
       "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [],
+      "reasoning": false,
       "release_date": "2026-04-15",
       "status": "beta",
       "temperature": true,
@@ -939,10 +939,10 @@
       "attachment": true,
       "canonical_model_id": "google/gemini-3.6-flash",
       "cost": {
-        "cache_read": 0.075,
-        "input": 0.75,
-        "input_audio": 0.75,
-        "output": 3.75
+        "cache_read": 0.15,
+        "input": 1.5,
+        "input_audio": 1.5,
+        "output": 7.5
       },
       "description": "マルチモーダル推論、ツール利用、コストのバランスを取った高速 Gemini モデル",
       "family": "gemini-flash",
@@ -988,10 +988,10 @@
       "attachment": true,
       "canonical_model_id": "google/gemini-3.7-flash",
       "cost": {
-        "cache_read": 0.075,
-        "input": 0.75,
-        "input_audio": 0.75,
-        "output": 3.75
+        "cache_read": 0.15,
+        "input": 1.5,
+        "input_audio": 1.5,
+        "output": 7.5
       },
       "description": "エージェントワークフロー、コーディング、マルチモーダル推論向けの高効率 Gemini モデル",
       "family": "gemini-flash",
@@ -1037,10 +1037,10 @@
       "attachment": true,
       "canonical_model_id": "google/gemini-3.8-flash",
       "cost": {
-        "cache_read": 0.075,
-        "input": 0.75,
-        "input_audio": 0.75,
-        "output": 3.75
+        "cache_read": 0.15,
+        "input": 1.5,
+        "input_audio": 1.5,
+        "output": 7.5
       },
       "description": "長期のソフトウェアエンジニアリング、自律エージェント、複雑なエンタープライズワークフロー向けに設計された、Google で最も高性能な Flash モデル",
       "family": "gemini-flash",
@@ -1399,10 +1399,10 @@
     "gemini-flash-latest": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.075,
-        "input": 0.75,
-        "input_audio": 0.75,
-        "output": 3.75
+        "cache_read": 0.15,
+        "input": 1.5,
+        "input_audio": 1.5,
+        "output": 7.5
       },
       "description": "長期のソフトウェアエンジニアリング、自律エージェント、複雑なエンタープライズワークフロー向けに設計された、Google で最も高性能な Flash モデル",
       "family": "gemini-flash",
@@ -1647,6 +1647,7 @@
       "description": "オープンでセルフホスト可能なチャットと推論向けの最大規模 Gemma 4 指示追従モデル",
       "family": "gemma",
       "id": "gemma-4-31b-it",
+      "knowledge": "2025-01",
       "last_updated": "2026-04-02",
       "limit": {
         "context": 262144,
