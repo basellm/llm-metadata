@@ -8,7 +8,7 @@
       "qwen-max": "tier(\"standard\", p * 0.345 + c * 1.377)",
       "qwen-mt-plus": "tier(\"standard\", p * 0.259 + c * 0.775)",
       "qwen-plus": "param(\"enable_thinking\") == true ? (len <= 128000 ? tier(\"thinking_0_128k\", p * 0.115 + cr * 0.023 + cc * 0.144 + c * 1.147) : len <= 256000 ? tier(\"thinking_128k_256k\", p * 0.345 + cr * 0.069 + cc * 0.43125 + c * 3.441) : tier(\"thinking_256k_plus\", p * 0.689 + cr * 0.1378 + cc * 0.86125 + c * 9.175)) : (len <= 128000 ? tier(\"0_128k\", p * 0.115 + cr * 0.023 + cc * 0.144 + c * 0.287) : len <= 256000 ? tier(\"128k_256k\", p * 0.345 + cr * 0.069 + cc * 0.43125 + c * 2.868) : tier(\"256k_plus\", p * 0.689 + cr * 0.1378 + cc * 0.86125 + c * 6.881))",
-      "qwen-plus-character": "tier(\"standard\", p * 0.115 + c * 0.287)",
+      "qwen-plus-character": "tier(\"standard\", p * 0.115 + cr * 0.023 + cc * 0.144 + c * 0.287)",
       "qwen-vl-ocr": "tier(\"standard\", p * 0.043 + c * 0.072)",
       "qwen3-coder-flash": "len <= 32000 ? tier(\"0_32k\", p * 0.144 + cr * 0.0288 + cc * 0.18 + c * 0.574) : len <= 128000 ? tier(\"32k_128k\", p * 0.216 + cr * 0.0432 + cc * 0.27 + c * 0.861) : len <= 256000 ? tier(\"128k_256k\", p * 0.359 + cr * 0.0718 + cc * 0.44875 + c * 1.434) : tier(\"256k_plus\", p * 0.717 + cr * 0.1434 + cc * 0.89625 + c * 3.584)",
       "qwen3-omni-flash": "tier(\"standard\", p * 0.258 + ai * 2.265 + c * 0.989 + ao * 8.974)",
