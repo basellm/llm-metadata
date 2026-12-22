@@ -207,6 +207,54 @@
       "temperature": false,
       "tool_call": true
     },
+    "k3.2-flash": {
+      "attachment": true,
+      "canonical_model_id": "moonshotai/kimi-k3.2-flash",
+      "cost": {
+        "cache_read": 0,
+        "cache_write": 0,
+        "input": 0,
+        "output": 0
+      },
+      "description": "更小巧、更快速的多模态 Kimi 模型，拥有 100 万 tokens 的上下文窗口，并始终开启推理，适用于日常编码、研究和智能体任务",
+      "family": "kimi-flash",
+      "id": "k3.2-flash",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-22",
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3.2 Flash",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-22",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "kimi-for-coding": {
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k2.8-preview",

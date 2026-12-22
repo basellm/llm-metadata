@@ -207,6 +207,54 @@
       "temperature": false,
       "tool_call": true
     },
+    "k3.2-flash": {
+      "attachment": true,
+      "canonical_model_id": "moonshotai/kimi-k3.2-flash",
+      "cost": {
+        "cache_read": 0,
+        "cache_write": 0,
+        "input": 0,
+        "output": 0
+      },
+      "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
+      "family": "kimi-flash",
+      "id": "k3.2-flash",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-22",
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3.2 Flash",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-22",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "kimi-for-coding": {
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k2.8-preview",
