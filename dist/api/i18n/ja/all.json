@@ -8027,7 +8027,7 @@
         "family": "gemini-tts-flash",
         "id": "gemini-2.5-flash-preview-tts",
         "knowledge": "2025-01",
-        "last_updated": "2025-05-01",
+        "last_updated": "2025-05-20",
         "limit": {
           "context": 8192,
           "output": 16384
@@ -8043,7 +8043,7 @@
         "name": "Gemini 2.5 Flash Preview TTS",
         "open_weights": false,
         "reasoning": false,
-        "release_date": "2025-05-01",
+        "release_date": "2025-05-20",
         "status": "beta",
         "temperature": true,
         "tool_call": false,
@@ -8055,6 +8055,7 @@
         "cost": {
           "cache_read": 0.15,
           "input": 1.5,
+          "input_audio": 1.5,
           "output": 7.5
         },
         "description": "コーディング、数学、マルチモーダル分析で実績のある Google の推論モデル",
@@ -8104,7 +8105,7 @@
         "family": "gemini-tts-pro",
         "id": "gemini-2.5-pro-preview-tts",
         "knowledge": "2025-01",
-        "last_updated": "2025-05-01",
+        "last_updated": "2025-05-20",
         "limit": {
           "context": 8192,
           "output": 16384
@@ -8120,7 +8121,7 @@
         "name": "Gemini 2.5 Pro Preview TTS",
         "open_weights": false,
         "reasoning": false,
-        "release_date": "2025-05-01",
+        "release_date": "2025-05-20",
         "status": "beta",
         "temperature": true,
         "tool_call": false,
@@ -8812,6 +8813,7 @@
         "description": "長期のソフトウェアエンジニアリング、自律エージェント、複雑なエンタープライズワークフロー向けに設計された、Google で最も高性能な Flash モデル",
         "family": "gemini-flash",
         "id": "gemini-3.8-flash",
+        "knowledge": "2026-03",
         "last_updated": "2026-09-02",
         "limit": {
           "context": 1048576,
@@ -9174,6 +9176,7 @@
         "description": "長期のソフトウェアエンジニアリング、自律エージェント、複雑なエンタープライズワークフロー向けに設計された、Google で最も高性能な Flash モデル",
         "family": "gemini-flash",
         "id": "gemini-flash-latest",
+        "knowledge": "2026-03",
         "last_updated": "2026-09-02",
         "limit": {
           "context": 1048576,
@@ -9269,6 +9272,7 @@
         "description": "高負荷ワークロード、並列サブエージェント、日常的なコーディング向けの高速・効率的なGoogleのGeminiモデル。5段階の思考レベルと1M-tokenのコンテキストウィンドウを備える",
         "family": "gemini",
         "id": "gemini-helium",
+        "knowledge": "2026-03",
         "last_updated": "2026-12-18",
         "limit": {
           "context": 1048576,
@@ -12236,7 +12240,7 @@
       "priority": 4
     },
     "currency": "CNY",
-    "doc": "https://platform.minimaxi.com/docs/m-plan/intro",
+    "doc": "https://platform.minimax.cn/docs/m-plan/intro",
     "env": [
       "MINIMAX_API_KEY"
     ],
@@ -19586,6 +19590,55 @@
     "id": "stepfun",
     "lobeIcon": "Stepfun",
     "models": {
+      "deepseek-v4.1-flash": {
+        "attachment": true,
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash",
+        "cost": {
+          "cache_read": 0.0029796,
+          "input": 0.14898,
+          "output": 0.59591
+        },
+        "description": "推論とエージェント型コーディング向けのDeepSeek V4.1 Flashモデル",
+        "family": "deepseek-flash",
+        "id": "deepseek-v4.1-flash",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "knowledge": "2025-05",
+        "last_updated": "2026-09-10",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "DeepSeek V4.1 Flash",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-09-10",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "step-1o-turbo-vision": {
         "attachment": true,
         "canonical_model_id": "stepfun/step-1o-turbo-vision",
@@ -20631,6 +20684,49 @@
     "id": "stepfun-step-plan",
     "lobeIcon": "Stepfun",
     "models": {
+      "deepseek-v4.1-flash": {
+        "attachment": true,
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash",
+        "description": "推論とエージェント型コーディング向けのDeepSeek V4.1 Flashモデル",
+        "family": "deepseek-flash",
+        "id": "deepseek-v4.1-flash",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "knowledge": "2025-05",
+        "last_updated": "2026-09-10",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "DeepSeek V4.1 Flash",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-09-10",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "step-3.5-flash": {
         "attachment": false,
         "canonical_model_id": "stepfun/step-3.5-flash",
@@ -24011,6 +24107,55 @@
     "id": "volcengine-coding-plan",
     "lobeIcon": "Doubao.Color",
     "models": {
+      "coze-2.2-turbo": {
+        "attachment": true,
+        "canonical_model_id": "bytedance-seed/coze-2.2-turbo",
+        "cost": {
+          "cache_read": 0,
+          "input": 0,
+          "output": 0
+        },
+        "description": "ByteDanceのCozeシリーズ初のモデル。企業の本番業務向けに調整され、コーディングとエージェント機能を強化し、token効率も向上",
+        "family": "coze-turbo",
+        "id": "coze-2.2-turbo",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-16",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Coze 2.2 Turbo",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-16",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
       "doubao-seed-2.0-mini": {
         "attachment": true,
         "canonical_model_id": "bytedance-seed/seed-2.0-mini",
@@ -24153,6 +24298,55 @@
         "release_date": "2026-06-23",
         "structured_output": true,
         "temperature": true,
+        "tool_call": true
+      },
+      "doubao-seed-2.2-turbo": {
+        "attachment": true,
+        "canonical_model_id": "bytedance-seed/seed-2.2-turbo",
+        "cost": {
+          "cache_read": 0,
+          "input": 0,
+          "output": 0
+        },
+        "description": "エージェント、オフィス、ナレッジワーク向けに、テキスト、画像、動画、音声を理解する次世代のByteDance Seedモデル",
+        "family": "seed-turbo",
+        "id": "doubao-seed-2.2-turbo",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-16",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Seed 2.2 Turbo",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-16",
+        "structured_output": true,
+        "temperature": false,
         "tool_call": true
       },
       "doubao-seed-evolving": {
@@ -26228,7 +26422,7 @@
           ]
         },
         "name": "GLM-5.4",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
           {
@@ -26433,7 +26627,7 @@
           ]
         },
         "name": "GLM-5.4",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
           {
@@ -27357,7 +27551,7 @@
           ]
         },
         "name": "GLM-5.4",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
           {
@@ -27575,7 +27769,7 @@
           ]
         },
         "name": "GLM-5.4",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
           {
