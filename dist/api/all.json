@@ -8967,7 +8967,7 @@
         "last_updated": "2026-11-10",
         "limit": {
           "context": 1048576,
-          "output": 32768
+          "output": 65536
         },
         "modalities": {
           "input": [
@@ -15119,6 +15119,54 @@
         "temperature": true,
         "tool_call": true
       },
+      "morph-glm54": {
+        "attachment": true,
+        "canonical_model_id": "zhipuai/glm-5.4",
+        "cost": {
+          "cache_read": 0.18,
+          "input": 1.4,
+          "output": 4.4
+        },
+        "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+        "family": "glm",
+        "id": "morph-glm54",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-11-23",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.4",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-23",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "morph-kimik3": {
         "attachment": true,
         "canonical_model_id": "moonshotai/kimi-k3",
@@ -20084,6 +20132,55 @@
     "id": "stepfun-ai",
     "lobeIcon": "Stepfun",
     "models": {
+      "deepseek-v4.1-flash": {
+        "attachment": true,
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash",
+        "cost": {
+          "cache_read": 0.003,
+          "input": 0.15,
+          "output": 0.6
+        },
+        "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
+        "family": "deepseek-flash",
+        "id": "deepseek-v4.1-flash",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "knowledge": "2025-05",
+        "last_updated": "2026-09-10",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "DeepSeek V4.1 Flash",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-09-10",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "step-1o-turbo-vision": {
         "attachment": true,
         "canonical_model_id": "stepfun/step-1o-turbo-vision",
@@ -20493,6 +20590,49 @@
     "id": "stepfun-ai-step-plan",
     "lobeIcon": "Stepfun",
     "models": {
+      "deepseek-v4.1-flash": {
+        "attachment": true,
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash",
+        "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
+        "family": "deepseek-flash",
+        "id": "deepseek-v4.1-flash",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "knowledge": "2025-05",
+        "last_updated": "2026-09-10",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "DeepSeek V4.1 Flash",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-09-10",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "step-3.5-flash": {
         "attachment": false,
         "canonical_model_id": "stepfun/step-3.5-flash",
@@ -21131,19 +21271,19 @@
       },
       "hy4-flash": {
         "attachment": true,
-        "canonical_model_id": "tencent/hy4-flash",
+        "canonical_model_id": "tencent/hy4.1-flash",
         "cost": {
           "cache_read": 0.002994,
           "input": 0.074858,
           "output": 0.299433
         },
-        "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window.",
+        "description": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token context window.",
         "family": "hy-flash",
         "id": "hy4-flash",
         "interleaved": {
           "field": "reasoning_content"
         },
-        "last_updated": "2026-11-16",
+        "last_updated": "2026-12-24",
         "limit": {
           "context": 1048576,
           "input": 983040,
@@ -21159,7 +21299,7 @@
             "text"
           ]
         },
-        "name": "Hy4 flash",
+        "name": "Hy4.1 flash",
         "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
@@ -21171,7 +21311,7 @@
             ]
           }
         ],
-        "release_date": "2026-11-16",
+        "release_date": "2026-12-24",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -21384,19 +21524,19 @@
       },
       "hy4-flash": {
         "attachment": true,
-        "canonical_model_id": "tencent/hy4-flash",
+        "canonical_model_id": "tencent/hy4.1-flash",
         "cost": {
           "cache_read": 0.003,
           "input": 0.07,
           "output": 0.281
         },
-        "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window.",
+        "description": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token context window.",
         "family": "hy-flash",
         "id": "hy4-flash",
         "interleaved": {
           "field": "reasoning_content"
         },
-        "last_updated": "2026-11-16",
+        "last_updated": "2026-12-24",
         "limit": {
           "context": 1048576,
           "input": 983040,
@@ -21412,7 +21552,7 @@
             "text"
           ]
         },
-        "name": "Hy4 flash",
+        "name": "Hy4.1 flash",
         "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
@@ -21424,7 +21564,7 @@
             ]
           }
         ],
-        "release_date": "2026-11-16",
+        "release_date": "2026-12-24",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
