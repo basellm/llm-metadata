@@ -14398,6 +14398,56 @@
         "structured_output": true,
         "temperature": false,
         "tool_call": true
+      },
+      "kimi-k3.2-flash": {
+        "attachment": true,
+        "canonical_model_id": "moonshotai/kimi-k3.2-flash",
+        "cost": {
+          "cache_read": 0.006,
+          "cache_write": 0.3,
+          "input": 0.3,
+          "output": 1.2
+        },
+        "description": "日常的なコーディング、リサーチ、エージェントタスク向けの、1Mトークンのコンテキストウィンドウと常時推論を備えた、より小型で高速なマルチモーダルKimiモデル",
+        "family": "kimi-flash",
+        "id": "kimi-k3.2-flash",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-22",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Kimi K3.2 Flash",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-22",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
       }
     },
     "name": "Moonshot AI",
@@ -14687,6 +14737,56 @@
           }
         ],
         "release_date": "2026-10-23",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "kimi-k3.2-flash": {
+        "attachment": true,
+        "canonical_model_id": "moonshotai/kimi-k3.2-flash",
+        "cost": {
+          "cache_read": 0.006,
+          "cache_write": 0.2991,
+          "input": 0.2991,
+          "output": 1.1966
+        },
+        "description": "日常的なコーディング、リサーチ、エージェントタスク向けの、1Mトークンのコンテキストウィンドウと常時推論を備えた、より小型で高速なマルチモーダルKimiモデル",
+        "family": "kimi-flash",
+        "id": "kimi-k3.2-flash",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-22",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Kimi K3.2 Flash",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-22",
         "structured_output": true,
         "temperature": false,
         "tool_call": true
@@ -20800,6 +20900,33 @@
         "structured_output": true,
         "temperature": true,
         "tool_call": true
+      },
+      "stepaudio-3-chat": {
+        "attachment": true,
+        "canonical_model_id": "stepfun/stepaudio-3-chat",
+        "description": "音声またはテキストの発話を入力し、トーンと文脈を読み取り、ツールを呼び出してテキストで応答する音声理解チャットモデル",
+        "family": "step-audio",
+        "id": "stepaudio-3-chat",
+        "last_updated": "2026-12-18",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "StepAudio 3 Chat",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-18",
+        "temperature": true,
+        "tool_call": true
       }
     },
     "name": "StepFun Step Plan (Global)",
@@ -21061,6 +21188,33 @@
         "release_date": "2026-05-09",
         "temperature": true,
         "tool_call": false
+      },
+      "stepaudio-3-chat": {
+        "attachment": true,
+        "canonical_model_id": "stepfun/stepaudio-3-chat",
+        "description": "音声またはテキストの発話を入力し、トーンと文脈を読み取り、ツールを呼び出してテキストで応答する音声理解チャットモデル",
+        "family": "step-audio",
+        "id": "stepaudio-3-chat",
+        "last_updated": "2026-12-18",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "StepAudio 3 Chat",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-18",
+        "temperature": true,
+        "tool_call": true
       }
     },
     "name": "StepFun Step Plan (China)",
